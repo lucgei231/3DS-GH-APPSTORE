@@ -64,6 +64,18 @@ class CatalogTests(unittest.TestCase):
         request = urlopen.call_args.args[0]
         self.assertEqual(request.get_header("Authorization"), "Bearer test-token")
 
+    def test_api_prefers_workflow_gh_token(self):
+        with patch.dict(
+            os.environ, {"GH_TOKEN": "workflow-token", "GITHUB_TOKEN": "fallback-token"}
+        ):
+            api = build_catalog.GitHubApi()
+        with patch(
+            "urllib.request.urlopen", return_value=io.BytesIO(b'{"ok": true}')
+        ) as urlopen:
+            api.get("https://api.github.com/test")
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.get_header("Authorization"), "Bearer workflow-token")
+
     def test_selects_only_releases_with_supported_assets(self):
         catalog = build_catalog.build_catalog(FakeApi())
         self.assertEqual(len(catalog["apps"]), 1)

@@ -27,7 +27,7 @@ RELEASE_CHECK_BATCH_SIZE = 40
 
 class GitHubApi:
     def __init__(self) -> None:
-        self.token = os.environ.get("GITHUB_TOKEN")
+        self.token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 
     def get(self, url: str) -> dict[str, Any]:
         headers = {
@@ -178,7 +178,21 @@ def write_catalog(catalog: dict[str, Any]) -> None:
 
 
 def main() -> None:
-    catalog = build_catalog(GitHubApi())
+    api = GitHubApi()
+    if not api.token:
+        raise RuntimeError(
+            "Set GH_TOKEN or GITHUB_TOKEN before building the catalog; "
+            "unauthenticated GitHub API limits are too low for a full scan."
+        )
+    limits = api.get(f"{API}/rate_limit").get("resources", {}).get("core", {})
+    limit = int(limits.get("limit", 0))
+    remaining = int(limits.get("remaining", 0))
+    if limit <= 60:
+        raise RuntimeError(
+            "GitHub API token is not being accepted (core quota is unauthenticated)."
+        )
+    print(f"GitHub API core quota: {remaining}/{limit} requests remaining.", flush=True)
+    catalog = build_catalog(api)
     write_catalog(catalog)
     print(f"Wrote {len(catalog['apps'])} apps to docs/catalog.json and docs/apps/.", flush=True)
 

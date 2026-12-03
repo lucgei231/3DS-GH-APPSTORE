@@ -52,8 +52,10 @@ latest release, and writes:
 - `docs/apps/<owner>-<repository>/app.json` — one record per qualifying app.
 
 The generated `docs/` directory is deployed to GitHub Pages by the same
-workflow. Enable GitHub Pages for the repository with **GitHub Actions** as
-the build and deployment source. The app's default catalog URL is
+workflow. The Pages root also contains a searchable HTML catalog at
+`https://lucgei231.github.io/3DS-GH-APPSTORE/`; downloads link directly to each
+project's GitHub release assets. Enable GitHub Pages for the repository with
+**GitHub Actions** as the build and deployment source. The app's default catalog URL is
 `https://lucgei231.github.io/3DS-GH-APPSTORE/`; the app reads
 `catalog.json` from that Pages root. To override it,
 place a plain-text URL in
@@ -65,7 +67,7 @@ Catalog generation uses only the Python standard library. Run its tests with:
 python -m unittest discover -s scripts -p "test_*.py"
 ```
 
-The workflow authenticates GitHub API requests with its built-in
-`GITHUB_TOKEN` and prints search/release-scan progress as it runs. For local
-catalog generation, set `GITHUB_TOKEN` to a GitHub token to avoid the much
-lower unauthenticated API rate limit.
+The workflow authenticates GitHub API requests with its built-in workflow token,
+checks the API quota before scanning, and prints search/release-scan progress as
+it runs. For local catalog generation, set `GH_TOKEN` or `GITHUB_TOKEN` to a
+GitHub token to avoid the much lower unauthenticated API rate limit.

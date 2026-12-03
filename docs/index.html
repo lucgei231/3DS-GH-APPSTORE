@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and download Nintendo 3DS homebrew releases from GitHub.">
+  <title>3DS GitHub App Store</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #0d1522;
+      color: #f3f7fc;
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { margin: 0; min-width: 320px; }
+
+    a { color: inherit; }
+
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      padding: 48px 0 32px;
+      border-top: 6px solid #4fdcaa;
+      background: linear-gradient(135deg, #192536, #0d1522 70%);
+    }
+
+    .eyebrow {
+      color: #4fdcaa;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 { margin: 10px 0; font-size: clamp(2rem, 5vw, 3.2rem); }
+
+    .intro { max-width: 620px; color: #a7b8ca; line-height: 1.6; }
+
+    main { padding: 24px 0 56px; }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    #search {
+      width: min(420px, 100%);
+      padding: 12px 14px;
+      border: 1px solid #35465a;
+      border-radius: 10px;
+      background: #192536;
+      color: #f3f7fc;
+      font: inherit;
+    }
+
+    #search:focus { outline: 2px solid #4fdcaa; outline-offset: 2px; }
+    #count, .muted { color: #97abbe; }
+
+    #message {
+      padding: 20px;
+      border: 1px solid #35465a;
+      border-radius: 12px;
+      background: #192536;
+      color: #c5d1dd;
+    }
+
+    #apps {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid #26384b;
+      border-radius: 14px;
+      background: #192536;
+    }
+
+    .card-head { display: flex; align-items: center; gap: 12px; }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      border-radius: 50%;
+      background: #35465a;
+      object-fit: cover;
+    }
+
+    h2 { overflow-wrap: anywhere; margin: 0; font-size: 1.08rem; }
+    .owner { margin-top: 3px; color: #4fdcaa; font-size: .9rem; }
+    .description { min-height: 2.8em; margin: 0; color: #c5d1dd; line-height: 1.45; }
+
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; color: #97abbe; font-size: .83rem; }
+
+    .tag {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #26384b;
+      color: #c5d1dd;
+      font-size: .75rem;
+    }
+
+    .assets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+
+    .button {
+      display: inline-block;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background: #4fdcaa;
+      color: #0d1522;
+      font-size: .86rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .button:hover { background: #7ce9c2; }
+
+    .button.secondary {
+      border: 1px solid #52657a;
+      background: transparent;
+      color: #f3f7fc;
+    }
+
+    .button.secondary:hover { background: #26384b; }
+
+    footer { padding: 20px 0 32px; color: #97abbe; font-size: .85rem; }
+
+    @media (max-width: 560px) {
+      header { padding-top: 32px; }
+      .toolbar { align-items: stretch; flex-direction: column; }
+      #search { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Community releases · GitHub powered</div>
+      <h1>3DS Homebrew App Store</h1>
+      <p class="intro">Browse Nintendo 3DS projects and download supported CIA or 3DSX files from their latest GitHub releases.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search apps or creators..." aria-label="Search apps or creators">
+      <div id="count" aria-live="polite">Loading catalog…</div>
+    </div>
+    <div id="message" role="status">Loading the latest catalog…</div>
+    <section id="apps" aria-label="Available 3DS apps"></section>
+  </main>
+  <footer class="wrap">Catalog updates automatically from GitHub. Downloads are hosted by each project's GitHub release.</footer>
+  <script>
+    const appGrid = document.querySelector("#apps");
+    const message = document.querySelector("#message");
+    const count = document.querySelector("#count");
+    const search = document.querySelector("#search");
+    let catalogApps = [];
+
+    function safeLink(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === "https:" ? url.href : "";
+      } catch {
+        return "";
+      }
+    }
+
+    function addText(parent, tag, className, value) {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      element.textContent = value || "";
+      parent.append(element);
+      return element;
+    }
+
+    function addLink(parent, label, href, secondary) {
+      const url = safeLink(href);
+      if (!url) return;
+      const link = document.createElement("a");
+      link.className = secondary ? "button secondary" : "button";
+      link.href = url;
+      link.textContent = label;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      parent.append(link);
+    }
+
+    function makeCard(app) {
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const head = document.createElement("div");
+      head.className = "card-head";
+      if (safeLink(app.owner_avatar)) {
+        const avatar = document.createElement("img");
+        avatar.className = "avatar";
+        avatar.src = safeLink(app.owner_avatar);
+        avatar.alt = "";
+        avatar.loading = "lazy";
+        head.append(avatar);
+      }
+      const title = document.createElement("div");
+      addText(title, "h2", "", app.name || app.slug || "Untitled app");
+      addText(title, "div", "owner", `by ${app.owner || "unknown creator"}`);
+      head.append(title);
+      card.append(head);
+
+      addText(card, "p", "description", app.description || "No description provided.");
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      addText(meta, "span", "", `★ ${Number(app.stars || 0).toLocaleString()}`);
+      if (app.release && app.release.tag_name)
+        addText(meta, "span", "", `Release ${app.release.tag_name}`);
+      card.append(meta);
+
+      if (Array.isArray(app.topics) && app.topics.length) {
+        const tags = document.createElement("div");
+        tags.className = "meta";
+        app.topics.slice(0, 5).forEach(topic => addText(tags, "span", "tag", topic));
+        card.append(tags);
+      }
+
+      const assets = document.createElement("div");
+      assets.className = "assets";
+      if (Array.isArray(app.assets)) {
+        app.assets.forEach(asset => {
+          const format = String(asset.format || "").toUpperCase();
+          if (format === "CIA" || format === "3DSX")
+            addLink(assets, `Download ${format}`, asset.download_url, false);
+        });
+      }
+      addLink(assets, "GitHub release", app.release && app.release.html_url, true);
+      addLink(assets, "Repository", app.html_url, true);
+      card.append(assets);
+      return card;
+    }
+
+    function render() {
+      const query = search.value.trim().toLowerCase();
+      const matches = catalogApps.filter(app =>
+        [app.name, app.owner, app.description, ...(app.topics || [])]
+          .some(value => String(value || "").toLowerCase().includes(query))
+      );
+      appGrid.replaceChildren(...matches.map(makeCard));
+      count.textContent = `${matches.length} of ${catalogApps.length} apps`;
+      message.hidden = matches.length > 0;
+      message.textContent = catalogApps.length
+        ? "No apps match that search."
+        : "The catalog is empty.";
+    }
+
+    search.addEventListener("input", render);
+
+    fetch("catalog.json", { cache: "no-store" })
+      .then(response => {
+        if (!response.ok) throw new Error(`Catalog request failed (${response.status}).`);
+        return response.json();
+      })
+      .then(catalog => {
+        if (!catalog || !Array.isArray(catalog.apps))
+          throw new Error("The catalog response has an invalid format.");
+        catalogApps = catalog.apps;
+        render();
+      })
+      .catch(error => {
+        count.textContent = "Catalog unavailable";
+        message.hidden = false;
+        message.textContent = `${error.message} Please try again later.`;
+      });
+  </script>
+</body>
+</html>

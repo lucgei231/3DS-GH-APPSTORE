@@ -268,14 +268,18 @@ void drawText(const std::string &value, float x, float y, float scale, u32 color
 	C2D_Text text;
 	if (!C2D_TextParse(&text, textBuffer, value.c_str())) return;
 	if (wrapWidth > 0.0f)
-		C2D_DrawText(&text, C2D_WithColor | C2D_WordWrap, x, y, 0.1f, scale, scale,
+		C2D_DrawText(&text, C2D_WithColor | C2D_WordWrap, x, y, 0.9f, scale, scale,
 		             color, wrapWidth);
 	else
-		C2D_DrawText(&text, C2D_WithColor, x, y, 0.1f, scale, scale, color);
+		C2D_DrawText(&text, C2D_WithColor, x, y, 0.9f, scale, scale, color);
 }
 
 void drawPanel(float x, float y, float width, float height, u32 color) {
 	C2D_DrawRectSolid(x, y, 0.7f, width, height, color);
+}
+
+void drawPanelFront(float x, float y, float width, float height, u32 color) {
+	C2D_DrawRectSolid(x, y, 0.8f, width, height, color);
 }
 
 void drawTopScreen() {
@@ -287,7 +291,7 @@ void drawTopScreen() {
 	drawPanel(17, 54, 366, 166, kPanel);
 
 	if (apps.empty() || selectedApp >= apps.size()) {
-		C2D_DrawCircleSolid(76, 115, 0.5f, 35, avatarColor(0));
+		C2D_DrawCircleSolid(76, 115, 0.8f, 35, avatarColor(0));
 		drawText("GH", 58, 103, 0.75f, kText);
 		drawText(catalogLoading ? "LOADING THE CATALOG" : "A HOME FOR 3DS HOMEBREW",
 		         125, 78, 0.46f, kAccent);
@@ -297,12 +301,12 @@ void drawTopScreen() {
 		         catalogLoading ? kAccent : kMuted);
 		drawPanel(125, 190, 238, 8, kTrack);
 		if (catalogLoading && downloadProgress > 0.0f)
-			drawPanel(125, 190, 238.0f * downloadProgress, 8, kAccent);
+			drawPanelFront(125, 190, 238.0f * downloadProgress, 8, kAccent);
 		drawText(catalogLoading ? "PLEASE WAIT" : "PRESS X TO LOAD / REFRESH",
 		         125, 205, 0.28f, kMuted);
 	} else {
 		const App &app = apps[selectedApp];
-		C2D_DrawCircleSolid(73, 115, 0.5f, 36, avatarColor(selectedApp));
+		C2D_DrawCircleSolid(73, 115, 0.8f, 36, avatarColor(selectedApp));
 		std::string initials = app.owner.empty() ? "?" : app.owner.substr(0, 1);
 		drawText(initials, 60, 98, 0.85f, kText);
 		drawText(app.name.substr(0, 21), 127, 73, 0.55f, kText);
@@ -325,7 +329,7 @@ void drawTopScreen() {
 }
 
 void drawAvatarBadge(const App &app, size_t index, float x, float y) {
-	C2D_DrawCircleSolid(x + 21, y + 20, 0.5f, 18, avatarColor(index));
+	C2D_DrawCircleSolid(x + 21, y + 20, 0.8f, 18, avatarColor(index));
 	std::string initials = app.owner.empty() ? "?" : app.owner.substr(0, 1);
 	drawText(initials, x + 14, y + 11, 0.47f, kText);
 }
@@ -351,7 +355,7 @@ void drawBrowseScreen() {
 	drawBottomTabs();
 	if (apps.empty()) {
 		drawPanel(12, 57, 296, 165, kPanel);
-		C2D_DrawCircleSolid(160, 105, 0.5f, 25, avatarColor(0));
+		C2D_DrawCircleSolid(160, 105, 0.8f, 25, avatarColor(0));
 		drawText("3DS", 139, 93, 0.55f, kText);
 		drawText(catalogLoading ? "FETCHING GITHUB CATALOG" : "YOUR NEXT FAVORITE APP",
 		         43, 139, 0.37f, catalogLoading ? kAccent : kText);
@@ -415,7 +419,7 @@ void drawDownloadsScreen() {
 	drawText("Current transfer and install", 16, 82, 0.30f, kMuted);
 	drawPanel(13, 111, 294, 10, kTrack);
 	if (downloadProgress > 0.0f) {
-		drawPanel(13, 111, 294.0f * downloadProgress, 10, kAccent);
+		drawPanelFront(13, 111, 294.0f * downloadProgress, 10, kAccent);
 	}
 	drawText(statusMessage.substr(0, 39), 16, 137, 0.31f, kText);
 	for (size_t i = 0; i < downloadLog.size() && i < 3; ++i)
@@ -806,6 +810,7 @@ int main() {
 	httpcInit(0);
 	mkdir("sdmc:/3ds/GH-App-Store", 0777);
 	draw();
+	loadCatalog();
 
 	while (aptMainLoop()) {
 		hidScanInput();
