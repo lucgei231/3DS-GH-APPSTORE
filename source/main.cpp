@@ -219,6 +219,7 @@ size_t selectedApp = 0;
 size_t selectedAsset = 0;
 std::string statusMessage = "Press X to refresh the catalog.";
 float downloadProgress = 0.0f;
+bool catalogLoading = false;
 
 const u32 kBackground = C2D_Color32(13, 21, 34, 255);
 const u32 kPanel = C2D_Color32(25, 37, 54, 255);
@@ -288,11 +289,17 @@ void drawTopScreen() {
 	if (apps.empty() || selectedApp >= apps.size()) {
 		C2D_DrawCircleSolid(76, 115, 0.5f, 35, avatarColor(0));
 		drawText("GH", 58, 103, 0.75f, kText);
-		drawText("A HOME FOR 3DS HOMEBREW", 125, 78, 0.52f, kAccent);
-		drawText("Discover community-made apps,", 125, 111, 0.43f, kText);
-		drawText("games and tools from GitHub.", 125, 133, 0.43f, kText);
-		drawText("Press X to load the live catalog", 125, 171, 0.36f, kMuted);
-		drawText("from GitHub Pages.", 125, 190, 0.36f, kMuted);
+		drawText(catalogLoading ? "LOADING THE CATALOG" : "A HOME FOR 3DS HOMEBREW",
+		         125, 78, 0.46f, kAccent);
+		drawText("Discover community-made apps,", 125, 108, 0.40f, kText);
+		drawText("games and tools from GitHub.", 125, 128, 0.40f, kText);
+		drawText(statusMessage.substr(0, 37), 125, 160, 0.31f,
+		         catalogLoading ? kAccent : kMuted);
+		drawPanel(125, 190, 238, 8, kTrack);
+		if (catalogLoading && downloadProgress > 0.0f)
+			drawPanel(125, 190, 238.0f * downloadProgress, 8, kAccent);
+		drawText(catalogLoading ? "PLEASE WAIT" : "PRESS X TO LOAD / REFRESH",
+		         125, 205, 0.28f, kMuted);
 	} else {
 		const App &app = apps[selectedApp];
 		C2D_DrawCircleSolid(73, 115, 0.5f, 36, avatarColor(selectedApp));
@@ -329,14 +336,14 @@ void drawBottomTabs() {
 	drawPanel(0, 0, 320, 240, kBackground);
 	drawPanel(0, 0, 320, 43, kPanel);
 	const char *labels[] = {"BROWSE", "DETAILS", "DOWNLOADS"};
-	const float left[] = {7.0f, 111.0f, 215.0f};
+	const float left[] = {5.0f, 109.0f, 213.0f};
 	for (int i = 0; i < 3; ++i) {
 		const bool active = static_cast<int>(activeTab) == i;
 		if (active) {
-			drawPanel(left[i], 4, 98, 34, kPanelLight);
-			drawPanel(left[i] + 8, 35, 82, 3, kAccent);
+			drawPanel(left[i], 4, 102, 34, kPanelLight);
+			drawPanel(left[i] + 7, 35, 88, 3, kAccent);
 		}
-		drawText(labels[i], left[i] + 13, 15, 0.36f, active ? kAccent : kMuted);
+		drawText(labels[i], left[i] + 9, 15, 0.34f, active ? kAccent : kMuted);
 	}
 }
 
@@ -346,8 +353,11 @@ void drawBrowseScreen() {
 		drawPanel(12, 57, 296, 165, kPanel);
 		C2D_DrawCircleSolid(160, 105, 0.5f, 25, avatarColor(0));
 		drawText("3DS", 139, 93, 0.55f, kText);
-		drawText("YOUR NEXT FAVORITE APP", 62, 143, 0.43f, kText);
-		drawText("Press X to fetch the GitHub catalog.", 38, 172, 0.32f, kMuted);
+		drawText(catalogLoading ? "FETCHING GITHUB CATALOG" : "YOUR NEXT FAVORITE APP",
+		         43, 139, 0.37f, catalogLoading ? kAccent : kText);
+		drawText(statusMessage.substr(0, 39), 20, 169, 0.29f, kMuted);
+		drawText(catalogLoading ? "Please wait..." : "Press X to load or refresh.",
+		         44, 196, 0.30f, kAccent);
 		return;
 	}
 
@@ -588,17 +598,25 @@ bool downloadFile(const std::string &url, const std::string &path) {
 
 void loadCatalog() {
 	activeTab = Browse;
+	catalogLoading = true;
+	downloadProgress = 0.0f;
 	setStatus("Connecting to the GitHub Pages catalog...");
 	std::string body;
-	if (!downloadString(readCatalogUrl(), body)) return;
+	if (!downloadString(readCatalogUrl(), body)) {
+		catalogLoading = false;
+		draw();
+		return;
+	}
 	Json root;
 	JsonParser parser(body);
 	if (!parser.parse(root) || root.type != Json::Object) {
+		catalogLoading = false;
 		setStatus("The catalog JSON is invalid.");
 		return;
 	}
 	const Json *appList = root.get("apps");
 	if (!appList || appList->type != Json::Array) {
+		catalogLoading = false;
 		setStatus("The catalog has no apps list.");
 		return;
 	}
@@ -629,6 +647,7 @@ void loadCatalog() {
 		if (!app.assets.empty()) loaded.push_back(app);
 	}
 	apps.swap(loaded);
+	catalogLoading = false;
 	selectedApp = 0;
 	selectedAsset = 0;
 	char message[80];
