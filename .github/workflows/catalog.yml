@@ -2,6 +2,8 @@ name: Build GitHub Pages catalog
 
 on:
   push:
+    branches:
+      - "**"
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
@@ -36,7 +38,7 @@ jobs:
           git add docs/catalog.json docs/apps
           if ! git diff --cached --quiet; then
             git commit -m "Update GitHub Pages app catalog"
-            git push
+            git push origin "HEAD:${GITHUB_REF}"
           fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

@@ -13,11 +13,11 @@ the app's catalog API; it is not the user interface.
 - Installs CIA files through the 3DS AM title-install service after download.
 - Copies 3DSX files directly into `/3ds/` for Homebrew Launcher.
 
-The app's browse screen uses a five-column grid. Use L/R to switch between
-Browse, Details, and Downloads; use the D-pad to select apps and release
-formats. A downloads CIA and installs it; a 3DSX is downloaded and copied to
-the `/3ds/` Homebrew Launcher folder. Y downloads and installs every supported asset
-in the selected release.
+The app's browse screen uses a five-column grid with GitHub profile avatars.
+Tap the bottom-screen tab labels or use L/R to switch between Browse, Details,
+and Downloads; use the D-pad to select apps and release formats. A downloads a CIA and installs it; a 3DSX is
+downloaded and copied directly to the `/3ds/` Homebrew Launcher folder. Y
+downloads and processes every supported asset in the selected release.
 
 ## Build the 3DS app
 

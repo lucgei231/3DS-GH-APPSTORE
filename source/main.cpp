@@ -1,4 +1,5 @@
 #include <3ds.h>
+#include <png.h>
 
 #include <algorithm>
 #include <cctype>
@@ -189,6 +190,8 @@ struct Asset {
 	std::string format;
 	std::string url;
 	unsigned long size;
+
+	Asset() : size(0) {}
 };
 
 struct App {
@@ -200,18 +203,24 @@ struct App {
 	std::string repository;
 	unsigned long stars;
 	std::vector<Asset> assets;
+
+	App() : stars(0) {}
 };
 
 enum Tab { Browse = 0, Details = 1, Downloads = 2 };
 
 std::vector<App> apps;
 std::vector<std::string> downloadLog;
+std::vector<u16> pageAvatars;
+size_t avatarPage = static_cast<size_t>(-1);
 PrintConsole *topConsole;
 PrintConsole *bottomConsole;
 Tab activeTab = Browse;
 size_t selectedApp = 0;
 size_t selectedAsset = 0;
 std::string statusMessage = "Press X to refresh the catalog.";
+
+void drawAvatar(size_t index, int x, int y);
 
 std::string safeComponent(const std::string &value) {
 	std::string result;
@@ -278,27 +287,16 @@ void draw() {
 				const size_t rowStart = pageStart + row * 5;
 				for (size_t col = 0; col < 5; ++col) {
 					const size_t index = rowStart + col;
-					if (index >= apps.size()) printf("        ");
-					else {
-						char cell[9];
-						const std::string label = apps[index].name.substr(0, 7);
-						snprintf(cell, sizeof(cell), "%c%-7.7s", index == selectedApp ? '>' : ' ', label.c_str());
-						printf("%-8s", cell);
-					}
+					if (index >= apps.size()) continue;
+					const int titleLine = row == 0 ? 11 : 24;
+					const int ownerLine = titleLine + 1;
+					printf("\x1b[%d;%dH%c%-7.7s", titleLine, static_cast<int>(col * 8 + 1),
+					       index == selectedApp ? '>' : ' ', apps[index].name.c_str());
+					printf("\x1b[%d;%dH%-8.8s", ownerLine, static_cast<int>(col * 8 + 1),
+					       apps[index].owner.c_str());
 				}
-				printf("\n");
-				for (size_t col = 0; col < 5; ++col) {
-					const size_t index = rowStart + col;
-					if (index >= apps.size()) printf("        ");
-					else {
-						const std::string owner = apps[index].owner.substr(0, 7);
-						printf("%-8s", owner.c_str());
-					}
-				}
-				printf("\n");
 			}
-			printf("\nD-pad: move  A: details\n");
-			printf("Y: install all release formats\n");
+			printf("\x1b[28;1HD-pad: move  A: details  Y: all");
 		}
 	} else if (activeTab == Details) {
 		if (!apps.empty() && selectedApp < apps.size()) {
@@ -318,6 +316,12 @@ void draw() {
 		for (size_t i = 0; i < downloadLog.size(); ++i)
 			printf("%s\n", downloadLog[i].c_str());
 		printf("\n%s\n", statusMessage.c_str());
+	}
+	if (activeTab == Browse && !apps.empty()) {
+		const size_t pageStart = (selectedApp / 10) * 10;
+		for (size_t i = 0; i < 10 && pageStart + i < apps.size(); ++i)
+			drawAvatar(i, static_cast<int>(i % 5) * 64 + 8,
+			           static_cast<int>(i / 5) * 100 + 32);
 	}
 	consoleSelect(topConsole);
 	gfxFlushBuffers();
@@ -455,6 +459,71 @@ bool downloadString(const std::string &url, std::string &out) {
 	return success;
 }
 
+void drawAvatar(size_t index, int x, int y) {
+	const size_t offset = index * 48 * 48;
+	if (pageAvatars.size() < offset + 48 * 48) return;
+	u8 *frame = gfxGetFramebuffer(GFX_BOTTOM, GFX_LEFT, NULL, NULL);
+	for (int py = 0; py < 48; ++py) {
+		for (int px = 0; px < 48; ++px) {
+			const u16 pixel = pageAvatars[offset + py * 48 + px];
+			const size_t position = (static_cast<size_t>(x + px) * 240 + 239 - (y + py)) * 3;
+			frame[position] = static_cast<u8>((pixel & 0x1f) << 3);
+			frame[position + 1] = static_cast<u8>(((pixel >> 5) & 0x3f) << 2);
+			frame[position + 2] = static_cast<u8>(((pixel >> 11) & 0x1f) << 3);
+		}
+	}
+}
+
+void loadVisibleAvatars() {
+	if (apps.empty()) return;
+	const size_t page = selectedApp / 10;
+	if (page == avatarPage) return;
+	avatarPage = page;
+	pageAvatars.assign(10 * 48 * 48, 0);
+	const size_t pageStart = page * 10;
+	for (size_t i = 0; i < 10 && pageStart + i < apps.size(); ++i) {
+		const std::string &avatarUrl = apps[pageStart + i].avatar;
+		if (avatarUrl.empty()) continue;
+		std::string url = avatarUrl;
+		url += url.find('?') == std::string::npos ? "?size=64" : "&size=64";
+		std::string encoded;
+		if (!downloadString(url, encoded)) continue;
+		png_image image;
+		memset(&image, 0, sizeof(image));
+		image.version = PNG_IMAGE_VERSION;
+		if (!png_image_begin_read_from_memory(&image, encoded.data(), encoded.size())) {
+			png_image_free(&image);
+			continue;
+		}
+		if (image.width == 0 || image.height == 0 || image.width > 512 || image.height > 512) {
+			png_image_free(&image);
+			continue;
+		}
+		image.format = PNG_FORMAT_RGBA;
+		std::vector<png_byte> rgba(PNG_IMAGE_SIZE(image));
+		if (!png_image_finish_read(&image, NULL, rgba.data(), 0, NULL)) {
+			png_image_free(&image);
+			continue;
+		}
+		for (int y = 0; y < 48; ++y) {
+			const png_uint_32 sourceY = static_cast<png_uint_32>(y) * image.height / 48;
+			for (int x = 0; x < 48; ++x) {
+				const png_uint_32 sourceX = static_cast<png_uint_32>(x) * image.width / 48;
+				const size_t source = (static_cast<size_t>(sourceY) * image.width + sourceX) * 4;
+				const size_t target = i * 48 * 48 + y * 48 + x;
+				const png_byte alpha = rgba[source + 3];
+				const png_byte red = static_cast<png_byte>((rgba[source] * alpha + 24 * (255 - alpha)) / 255);
+				const png_byte green = static_cast<png_byte>((rgba[source + 1] * alpha + 32 * (255 - alpha)) / 255);
+				const png_byte blue = static_cast<png_byte>((rgba[source + 2] * alpha + 48 * (255 - alpha)) / 255);
+				pageAvatars[target] = static_cast<u16>(((red >> 3) << 11) |
+					((green >> 2) << 5) | (blue >> 3));
+			}
+		}
+		png_image_free(&image);
+		draw();
+	}
+}
+
 bool downloadFile(const std::string &url, const std::string &path) {
 	FILE *file = fopen(path.c_str(), "wb");
 	if (!file) {
@@ -522,11 +591,13 @@ void loadCatalog() {
 	apps.swap(loaded);
 	selectedApp = 0;
 	selectedAsset = 0;
+	avatarPage = static_cast<size_t>(-1);
 	char message[80];
 	snprintf(message, sizeof(message), "Loaded %lu homebrew releases.",
 	         static_cast<unsigned long>(apps.size()));
 	setStatus(message);
 	activeTab = Browse;
+	loadVisibleAvatars();
 	draw();
 }
 
@@ -534,7 +605,7 @@ bool installCia(const std::string &path) {
 	FILE *file = fopen(path.c_str(), "rb");
 	if (!file) { setStatus("CIA file could not be opened."); return false; }
 	Handle ciaHandle;
-	Result result = AM_StartCiaInstall(FS_MEDIA_SD, &ciaHandle);
+	Result result = AM_StartCiaInstall(MEDIATYPE_SD, &ciaHandle);
 	if (R_FAILED(result)) {
 		fclose(file);
 		char message[80];
@@ -672,23 +743,36 @@ int main() {
 		if (down & KEY_START) break;
 		if (down & KEY_L) changeTab(-1);
 		if (down & KEY_R) changeTab(1);
+		if (down & KEY_TOUCH) {
+			touchPosition touch;
+			hidTouchRead(&touch);
+			if (touch.py < 24) {
+				activeTab = touch.px < 72 ? Browse : (touch.px < 144 ? Details : Downloads);
+				draw();
+			}
+		}
 		if (down & KEY_X) loadCatalog();
 		if (activeTab == Browse) {
+			const size_t oldPage = selectedApp / 10;
 			if (down & KEY_RIGHT) {
 				if (selectedApp + 1 < apps.size()) ++selectedApp;
 				draw();
+				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_LEFT) {
 				if (selectedApp > 0) --selectedApp;
 				draw();
+				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_DOWN) {
 				if (selectedApp + 5 < apps.size()) selectedApp += 5;
 				draw();
+				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_UP) {
 				if (selectedApp >= 5) selectedApp -= 5;
 				draw();
+				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_A) {
 				if (selectedApp < apps.size()) {

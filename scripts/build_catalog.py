@@ -65,9 +65,7 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
             )
             result = api.get(f"{API}/search/repositories?{query}")
             for repo in result.get("items", []):
-                repo_topics = {str(value).lower() for value in repo.get("topics", [])}
-                if topic in repo_topics:
-                    repositories[repo["full_name"].lower()] = repo
+                repositories[repo["full_name"].lower()] = repo
             if page * 100 >= result.get("total_count", 0) or len(result.get("items", [])) < 100:
                 break
     return sorted(

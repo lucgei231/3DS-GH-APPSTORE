@@ -27,8 +27,8 @@ CFLAGS   := -g -Wall -Wextra -O2 -mword-relocations -ffunction-sections $(ARCH)
 CFLAGS   += $(INCLUDE) -D__3DS__
 CXXFLAGS := $(CFLAGS) -fno-rtti -fno-exceptions -std=gnu++11
 LDFLAGS  = -specs=3dsx.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
-LIBS     := -lctru -lm
-LIBDIRS  := $(CTRULIB)
+LIBS     := -lctru -lpng -lz -lm
+LIBDIRS  := $(CTRULIB) $(PORTLIBS)
 
 ifeq ($(MAKELEVEL),0)
 
@@ -73,6 +73,8 @@ OUTPUT := ../$(TARGET)
 DEPSDIR := .
 VPATH := ../source
 INCLUDE := -I../include -I$(CTRULIB)/include
+CFLAGS := -g -Wall -Wextra -O2 -mword-relocations -ffunction-sections $(ARCH) -I../include -I$(CTRULIB)/include -I$(PORTLIBS)/include -I.
+CXXFLAGS := $(CFLAGS) -fno-rtti -fno-exceptions -std=gnu++11
 _3DSXDEPS := $(if $(NO_SMDH),,$(OUTPUT).smdh)
 .DEFAULT_GOAL := $(OUTPUT).3dsx
 
