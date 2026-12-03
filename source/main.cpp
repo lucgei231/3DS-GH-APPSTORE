@@ -18,6 +18,8 @@ const char *kAppRoot = "sdmc:/3ds/GH-App-Store";
 const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x1000;
 const u64 kHttpResponseTimeout = 30ULL * 1000 * 1000 * 1000;
+const u32 kHttpStateReadyToDownload = 0x8;
+const u32 kHttpStateFinished = 0xA;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
@@ -508,13 +510,15 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 				setStatus(message);
 				return false;
 			}
-			if (requestState == HTTPC_STATUS_DOWNLOAD_READY) break;
-			if (requestState != HTTPC_STATUS_REQUEST_IN_PROGRESS) {
+			const u32 stateValue = static_cast<u32>(requestState);
+			if (stateValue >= kHttpStateReadyToDownload &&
+			    stateValue <= kHttpStateFinished) break;
+			if (stateValue > kHttpStateFinished) {
 				httpcCancelConnection(&context);
 				httpcCloseContext(&context);
 				char message[80];
 				snprintf(message, sizeof(message), "Unexpected HTTP state: %lu",
-				         static_cast<unsigned long>(requestState));
+				         static_cast<unsigned long>(stateValue));
 				setStatus(message);
 				return false;
 			}
