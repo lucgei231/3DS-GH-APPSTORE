@@ -59,7 +59,7 @@ export _3DSXDEPS := $(if $(NO_SMDH),,$(OUTPUT).smdh)
 
 .PHONY: all clean
 all: $(BUILD)
-	@$(MAKE) --no-print-directory -C $(BUILD) -f "$(CURDIR)/Makefile"
+	@$(MAKE) --no-print-directory -C $(BUILD) -f ../Makefile
 
 $(BUILD):
 	@mkdir -p $@
