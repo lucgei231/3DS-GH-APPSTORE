@@ -495,8 +495,40 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 			setStatus(message);
 			return false;
 		}
+		const u64 requestStarted = osGetTime();
+		HTTPC_RequestStatus requestState;
+		do {
+			result = httpcGetRequestState(&context, &requestState);
+			if (R_FAILED(result)) {
+				httpcCancelConnection(&context);
+				httpcCloseContext(&context);
+				char message[80];
+				snprintf(message, sizeof(message), "HTTP state failed: %08lX",
+				         static_cast<unsigned long>(result));
+				setStatus(message);
+				return false;
+			}
+			if (requestState == HTTPC_STATUS_DOWNLOAD_READY) break;
+			if (requestState != HTTPC_STATUS_REQUEST_IN_PROGRESS) {
+				httpcCancelConnection(&context);
+				httpcCloseContext(&context);
+				char message[80];
+				snprintf(message, sizeof(message), "Unexpected HTTP state: %lu",
+				         static_cast<unsigned long>(requestState));
+				setStatus(message);
+				return false;
+			}
+			if (osGetTime() - requestStarted >= kHttpResponseTimeout / 1000000) {
+				httpcCancelConnection(&context);
+				httpcCloseContext(&context);
+				setStatus("Timed out waiting for the HTTP response.");
+				return false;
+			}
+			svcSleepThread(100000000);
+		} while (true);
+
 		u32 code = 0;
-		result = httpcGetResponseStatusCodeTimeout(&context, &code, kHttpResponseTimeout);
+		result = httpcGetResponseStatusCode(&context, &code);
 		if (R_FAILED(result)) {
 			httpcCancelConnection(&context);
 			httpcCloseContext(&context);
