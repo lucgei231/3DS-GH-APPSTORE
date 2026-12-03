@@ -1,5 +1,5 @@
 #include <3ds.h>
-#include <png.h>
+#include <citro2d.h>
 
 #include <algorithm>
 #include <cctype>
@@ -211,16 +211,25 @@ enum Tab { Browse = 0, Details = 1, Downloads = 2 };
 
 std::vector<App> apps;
 std::vector<std::string> downloadLog;
-std::vector<u16> pageAvatars;
-size_t avatarPage = static_cast<size_t>(-1);
-PrintConsole *topConsole;
-PrintConsole *bottomConsole;
+C3D_RenderTarget *topTarget;
+C3D_RenderTarget *bottomTarget;
+C2D_TextBuf textBuffer;
 Tab activeTab = Browse;
 size_t selectedApp = 0;
 size_t selectedAsset = 0;
 std::string statusMessage = "Press X to refresh the catalog.";
+float downloadProgress = 0.0f;
 
-void drawAvatar(size_t index, int x, int y);
+const u32 kBackground = C2D_Color32(13, 21, 34, 255);
+const u32 kPanel = C2D_Color32(25, 37, 54, 255);
+const u32 kPanelLight = C2D_Color32(35, 51, 70, 255);
+const u32 kAccent = C2D_Color32(79, 220, 170, 255);
+const u32 kGold = C2D_Color32(255, 197, 91, 255);
+const u32 kText = C2D_Color32(243, 247, 252, 255);
+const u32 kMuted = C2D_Color32(151, 171, 190, 255);
+const u32 kTrack = C2D_Color32(53, 70, 88, 255);
+
+void render();
 
 std::string safeComponent(const std::string &value) {
 	std::string result;
@@ -244,96 +253,189 @@ std::string readCatalogUrl() {
 	return url.empty() ? std::string(kPagesRoot) + "catalog.json" : url;
 }
 
-void draw() {
-	consoleSelect(topConsole);
-	consoleClear();
-	printf("GITHUB APP STORE\n");
-	printf("================\n\n");
-	if (!apps.empty() && selectedApp < apps.size()) {
+u32 avatarColor(size_t index) {
+	static const u32 colors[] = {
+		C2D_Color32(73, 139, 218, 255), C2D_Color32(207, 117, 128, 255),
+		C2D_Color32(111, 171, 133, 255), C2D_Color32(168, 126, 203, 255),
+		C2D_Color32(219, 151, 87, 255), C2D_Color32(63, 165, 170, 255)
+	};
+	return colors[index % (sizeof(colors) / sizeof(colors[0]))];
+}
+
+void drawText(const std::string &value, float x, float y, float scale, u32 color,
+              float wrapWidth = 0.0f) {
+	C2D_Text text;
+	if (!C2D_TextParse(&text, textBuffer, value.c_str())) return;
+	if (wrapWidth > 0.0f)
+		C2D_DrawText(&text, C2D_WithColor | C2D_WordWrap, x, y, 0.1f, scale, scale,
+		             color, wrapWidth);
+	else
+		C2D_DrawText(&text, C2D_WithColor, x, y, 0.1f, scale, scale, color);
+}
+
+void drawPanel(float x, float y, float width, float height, u32 color) {
+	C2D_DrawRectSolid(x, y, 0.7f, width, height, color);
+}
+
+void drawTopScreen() {
+	C2D_TargetClear(topTarget, kBackground);
+	C2D_SceneBegin(topTarget);
+	drawPanel(0, 0, 400, 7, kAccent);
+	drawText("GH  /  APP STORE", 19, 17, 0.48f, kText);
+	drawText("NINTENDO 3DS HOMEBREW", 267, 23, 0.31f, kMuted);
+	drawPanel(17, 54, 366, 166, kPanel);
+
+	if (apps.empty() || selectedApp >= apps.size()) {
+		C2D_DrawCircleSolid(76, 115, 0.5f, 35, avatarColor(0));
+		drawText("GH", 58, 103, 0.75f, kText);
+		drawText("A HOME FOR 3DS HOMEBREW", 125, 78, 0.52f, kAccent);
+		drawText("Discover community-made apps,", 125, 111, 0.43f, kText);
+		drawText("games and tools from GitHub.", 125, 133, 0.43f, kText);
+		drawText("Press X to load the live catalog", 125, 171, 0.36f, kMuted);
+		drawText("from GitHub Pages.", 125, 190, 0.36f, kMuted);
+	} else {
 		const App &app = apps[selectedApp];
-		printf("%s\n", app.name.c_str());
-		printf("%s  |  %lu stars\n\n", app.owner.c_str(), app.stars);
-		printf("%s\n\n", app.description.c_str());
-		printf("Repository: %s\n", app.repository.c_str());
-		printf("Release assets: %u\n", static_cast<unsigned int>(app.assets.size()));
-	} else {
-		printf("A community catalog of\n");
-		printf("Nintendo 3DS homebrew.\n\n");
-		printf("Catalog: %s\n\n", readCatalogUrl().c_str());
+		C2D_DrawCircleSolid(73, 115, 0.5f, 36, avatarColor(selectedApp));
+		std::string initials = app.owner.empty() ? "?" : app.owner.substr(0, 1);
+		drawText(initials, 60, 98, 0.85f, kText);
+		drawText(app.name.substr(0, 21), 127, 73, 0.55f, kText);
+		drawText("by " + app.owner.substr(0, 30), 128, 101, 0.38f, kAccent);
+		std::string description = app.description.empty()
+			? "A community-made Nintendo 3DS homebrew project."
+			: app.description;
+		description = description.substr(0, 120);
+		drawText(description, 128, 127, 0.34f, kMuted, 238.0f);
+		drawPanel(128, 180, 95, 25, kPanelLight);
+		drawText("STARRED  " + std::to_string(app.stars), 136, 186, 0.31f, kGold);
+		drawPanel(230, 180, 135, 25, kPanelLight);
+		drawText(std::to_string(app.assets.size()) + " RELEASE FILES",
+		         238, 186, 0.29f, kAccent);
 	}
-	printf("\n");
-	printf("A  Select / install\n");
-	printf("B  Back\n");
-	printf("X  Refresh catalog\n");
-	printf("L/R  Switch tabs\n");
-	printf("START  Exit\n");
 
-	consoleSelect(bottomConsole);
-	consoleClear();
-	printf("[%s] [%s] [%s]\n\n",
-	       activeTab == Browse ? "BROWSE" : "Browse",
-	       activeTab == Details ? "DETAILS" : "Details",
-	       activeTab == Downloads ? "DOWNLOADS" : "Downloads");
+	drawText("A  DETAILS", 22, 225, 0.30f, kMuted);
+	drawText("X  REFRESH", 143, 225, 0.30f, kMuted);
+	drawText("L / R  TABS", 286, 225, 0.30f, kMuted);
+}
 
-	if (activeTab == Browse) {
-		if (apps.empty()) {
-			printf("No apps loaded.\nPress X to fetch\ncatalog from GitHub Pages.\n");
-		} else {
-			const size_t pageStart = (selectedApp / 10) * 10;
-			printf("5-column grid  (%lu/%lu)\n\n",
-			       static_cast<unsigned long>(selectedApp + 1),
-			       static_cast<unsigned long>(apps.size()));
-			for (size_t row = 0; row < 2; ++row) {
-				const size_t rowStart = pageStart + row * 5;
-				for (size_t col = 0; col < 5; ++col) {
-					const size_t index = rowStart + col;
-					if (index >= apps.size()) continue;
-					const int titleLine = row == 0 ? 11 : 24;
-					const int ownerLine = titleLine + 1;
-					printf("\x1b[%d;%dH%c%-7.7s", titleLine, static_cast<int>(col * 8 + 1),
-					       index == selectedApp ? '>' : ' ', apps[index].name.c_str());
-					printf("\x1b[%d;%dH%-8.8s", ownerLine, static_cast<int>(col * 8 + 1),
-					       apps[index].owner.c_str());
-				}
-			}
-			printf("\x1b[28;1HD-pad: move  A: details  Y: all");
+void drawAvatarBadge(const App &app, size_t index, float x, float y) {
+	C2D_DrawCircleSolid(x + 21, y + 20, 0.5f, 18, avatarColor(index));
+	std::string initials = app.owner.empty() ? "?" : app.owner.substr(0, 1);
+	drawText(initials, x + 14, y + 11, 0.47f, kText);
+}
+
+void drawBottomTabs() {
+	C2D_TargetClear(bottomTarget, kBackground);
+	C2D_SceneBegin(bottomTarget);
+	drawPanel(0, 0, 320, 240, kBackground);
+	drawPanel(0, 0, 320, 43, kPanel);
+	const char *labels[] = {"BROWSE", "DETAILS", "DOWNLOADS"};
+	const float left[] = {7.0f, 111.0f, 215.0f};
+	for (int i = 0; i < 3; ++i) {
+		const bool active = static_cast<int>(activeTab) == i;
+		if (active) {
+			drawPanel(left[i], 4, 98, 34, kPanelLight);
+			drawPanel(left[i] + 8, 35, 82, 3, kAccent);
 		}
-	} else if (activeTab == Details) {
-		if (!apps.empty() && selectedApp < apps.size()) {
-			const App &app = apps[selectedApp];
-			printf("%s\nby %s\n\n", app.name.c_str(), app.owner.c_str());
-			printf("Choose release asset:\n");
-			for (size_t i = 0; i < app.assets.size(); ++i) {
-				printf("%c %s  %s  %lu KB\n", i == selectedAsset ? '>' : ' ',
-				       app.assets[i].format.c_str(), app.assets[i].name.c_str(),
-				       app.assets[i].size / 1024);
-			}
-			printf("\nA: download and install\n");
-			printf("Y: install all formats\n");
-		} else printf("Select an app from Browse.\n");
-	} else {
-		printf("Install activity\n\n");
-		for (size_t i = 0; i < downloadLog.size(); ++i)
-			printf("%s\n", downloadLog[i].c_str());
-		printf("\n%s\n", statusMessage.c_str());
+		drawText(labels[i], left[i] + 13, 15, 0.36f, active ? kAccent : kMuted);
 	}
-	if (activeTab == Browse && !apps.empty()) {
-		const size_t pageStart = (selectedApp / 10) * 10;
-		for (size_t i = 0; i < 10 && pageStart + i < apps.size(); ++i)
-			drawAvatar(i, static_cast<int>(i % 5) * 64 + 8,
-			           static_cast<int>(i / 5) * 100 + 32);
+}
+
+void drawBrowseScreen() {
+	drawBottomTabs();
+	if (apps.empty()) {
+		drawPanel(12, 57, 296, 165, kPanel);
+		C2D_DrawCircleSolid(160, 105, 0.5f, 25, avatarColor(0));
+		drawText("3DS", 139, 93, 0.55f, kText);
+		drawText("YOUR NEXT FAVORITE APP", 62, 143, 0.43f, kText);
+		drawText("Press X to fetch the GitHub catalog.", 38, 172, 0.32f, kMuted);
+		return;
 	}
-	consoleSelect(topConsole);
-	gfxFlushBuffers();
-	gfxSwapBuffers();
+
+	const size_t pageStart = (selectedApp / 10) * 10;
+	for (size_t cell = 0; cell < 10 && pageStart + cell < apps.size(); ++cell) {
+		const size_t index = pageStart + cell;
+		const size_t row = cell / 5;
+		const size_t column = cell % 5;
+		const float x = 5.0f + static_cast<float>(column) * 63.0f;
+		const float y = 50.0f + static_cast<float>(row) * 91.0f;
+		const bool selected = index == selectedApp;
+		drawPanel(x, y, 60, 86, selected ? kPanelLight : kPanel);
+		if (selected) {
+			drawPanel(x, y, 60, 3, kAccent);
+		}
+		drawAvatarBadge(apps[index], index, x + 9, y + 5);
+		drawText(apps[index].name.substr(0, 10), x + 3, y + 48, 0.29f,
+		         selected ? kText : kMuted);
+		drawText(apps[index].owner.substr(0, 9), x + 3, y + 64, 0.25f, kMuted);
+		drawText(std::to_string(apps[index].stars) + " stars", x + 3, y + 76, 0.22f, kGold);
+	}
+}
+
+void drawDetailsScreen() {
+	drawBottomTabs();
+	if (apps.empty() || selectedApp >= apps.size()) {
+		drawText("Choose an app in Browse first.", 24, 91, 0.38f, kMuted);
+		return;
+	}
+	const App &app = apps[selectedApp];
+	drawText(app.name.substr(0, 28), 14, 53, 0.44f, kText);
+	drawText("SELECT A RELEASE FILE", 15, 81, 0.28f, kMuted);
+	const size_t firstAsset = selectedAsset >= 3 ? selectedAsset - 2 : 0;
+	for (size_t row = 0; row < 3 && firstAsset + row < app.assets.size(); ++row) {
+		const size_t i = firstAsset + row;
+		const float y = 97.0f + static_cast<float>(row) * 36.0f;
+		const bool selected = i == selectedAsset;
+		drawPanel(10, y, 300, 32, selected ? kPanelLight : kPanel);
+		drawPanel(17, y + 5, 43, 22, selected ? kAccent : kTrack);
+		drawText(app.assets[i].format == "cia" ? "CIA" : "3DSX",
+		         23, y + 11, 0.27f, selected ? kBackground : kText);
+		drawText(app.assets[i].name.substr(0, 26), 68, y + 5, 0.30f, kText);
+		drawText(std::to_string(app.assets[i].size / 1024) + " KB",
+		         68, y + 18, 0.24f, kMuted);
+	}
+	if (!app.assets.empty()) {
+		drawPanel(10, 207, 300, 26, kAccent);
+		drawText("A  DOWNLOAD & INSTALL", 82, 214, 0.30f, kBackground);
+	}
+}
+
+void drawDownloadsScreen() {
+	drawBottomTabs();
+	drawText("DOWNLOAD QUEUE", 16, 57, 0.39f, kText);
+	drawText("Current transfer and install", 16, 82, 0.30f, kMuted);
+	drawPanel(13, 111, 294, 10, kTrack);
+	if (downloadProgress > 0.0f) {
+		drawPanel(13, 111, 294.0f * downloadProgress, 10, kAccent);
+	}
+	drawText(statusMessage.substr(0, 39), 16, 137, 0.31f, kText);
+	for (size_t i = 0; i < downloadLog.size() && i < 3; ++i)
+		drawText(downloadLog[i].substr(0, 43), 16, 165.0f + i * 18.0f, 0.25f, kMuted);
+}
+
+void draw() {
+	if (!textBuffer) return;
+	C2D_TextBufClear(textBuffer);
+	C3D_FrameBegin(C3D_FRAME_SYNCDRAW);
+	drawTopScreen();
+	if (activeTab == Browse) drawBrowseScreen();
+	else if (activeTab == Details) drawDetailsScreen();
+	else drawDownloadsScreen();
+	C3D_FrameEnd(0);
 	gspWaitForVBlank();
+}
+
+void render() {
+	draw();
 }
 
 void setStatus(const std::string &message) {
 	statusMessage = message;
 	if (downloadLog.size() > 5) downloadLog.erase(downloadLog.begin());
 	downloadLog.push_back(message);
-	draw();
+	if (message.find("successfully") != std::string::npos ||
+	    message.find("installed in") != std::string::npos)
+		downloadProgress = 1.0f;
+	render();
 }
 
 std::string absoluteRedirect(const std::string &base, const std::string &location) {
@@ -423,6 +525,9 @@ bool receiveHttp(httpcContext &context, FILE *file, std::string *memory, const s
 				memory->append(reinterpret_cast<const char *>(buffer), amount);
 			}
 			received += amount;
+			downloadProgress = reportedSize
+				? std::min(0.99f, static_cast<float>(received) / reportedSize)
+				: 0.1f + static_cast<float>((received / (1024 * 32)) % 8) * 0.1f;
 			static u64 lastUpdate = 0;
 			const u64 now = osGetTime();
 			if (now - lastUpdate >= 300 || received == amount) {
@@ -457,71 +562,6 @@ bool downloadString(const std::string &url, std::string &out) {
 	if (!success) httpcCancelConnection(&context);
 	httpcCloseContext(&context);
 	return success;
-}
-
-void drawAvatar(size_t index, int x, int y) {
-	const size_t offset = index * 48 * 48;
-	if (pageAvatars.size() < offset + 48 * 48) return;
-	u8 *frame = gfxGetFramebuffer(GFX_BOTTOM, GFX_LEFT, NULL, NULL);
-	for (int py = 0; py < 48; ++py) {
-		for (int px = 0; px < 48; ++px) {
-			const u16 pixel = pageAvatars[offset + py * 48 + px];
-			const size_t position = (static_cast<size_t>(x + px) * 240 + 239 - (y + py)) * 3;
-			frame[position] = static_cast<u8>((pixel & 0x1f) << 3);
-			frame[position + 1] = static_cast<u8>(((pixel >> 5) & 0x3f) << 2);
-			frame[position + 2] = static_cast<u8>(((pixel >> 11) & 0x1f) << 3);
-		}
-	}
-}
-
-void loadVisibleAvatars() {
-	if (apps.empty()) return;
-	const size_t page = selectedApp / 10;
-	if (page == avatarPage) return;
-	avatarPage = page;
-	pageAvatars.assign(10 * 48 * 48, 0);
-	const size_t pageStart = page * 10;
-	for (size_t i = 0; i < 10 && pageStart + i < apps.size(); ++i) {
-		const std::string &avatarUrl = apps[pageStart + i].avatar;
-		if (avatarUrl.empty()) continue;
-		std::string url = avatarUrl;
-		url += url.find('?') == std::string::npos ? "?size=64" : "&size=64";
-		std::string encoded;
-		if (!downloadString(url, encoded)) continue;
-		png_image image;
-		memset(&image, 0, sizeof(image));
-		image.version = PNG_IMAGE_VERSION;
-		if (!png_image_begin_read_from_memory(&image, encoded.data(), encoded.size())) {
-			png_image_free(&image);
-			continue;
-		}
-		if (image.width == 0 || image.height == 0 || image.width > 512 || image.height > 512) {
-			png_image_free(&image);
-			continue;
-		}
-		image.format = PNG_FORMAT_RGBA;
-		std::vector<png_byte> rgba(PNG_IMAGE_SIZE(image));
-		if (!png_image_finish_read(&image, NULL, rgba.data(), 0, NULL)) {
-			png_image_free(&image);
-			continue;
-		}
-		for (int y = 0; y < 48; ++y) {
-			const png_uint_32 sourceY = static_cast<png_uint_32>(y) * image.height / 48;
-			for (int x = 0; x < 48; ++x) {
-				const png_uint_32 sourceX = static_cast<png_uint_32>(x) * image.width / 48;
-				const size_t source = (static_cast<size_t>(sourceY) * image.width + sourceX) * 4;
-				const size_t target = i * 48 * 48 + y * 48 + x;
-				const png_byte alpha = rgba[source + 3];
-				const png_byte red = static_cast<png_byte>((rgba[source] * alpha + 24 * (255 - alpha)) / 255);
-				const png_byte green = static_cast<png_byte>((rgba[source + 1] * alpha + 32 * (255 - alpha)) / 255);
-				const png_byte blue = static_cast<png_byte>((rgba[source + 2] * alpha + 48 * (255 - alpha)) / 255);
-				pageAvatars[target] = static_cast<u16>(((red >> 3) << 11) |
-					((green >> 2) << 5) | (blue >> 3));
-			}
-		}
-		png_image_free(&image);
-		draw();
-	}
 }
 
 bool downloadFile(const std::string &url, const std::string &path) {
@@ -591,13 +631,11 @@ void loadCatalog() {
 	apps.swap(loaded);
 	selectedApp = 0;
 	selectedAsset = 0;
-	avatarPage = static_cast<size_t>(-1);
 	char message[80];
 	snprintf(message, sizeof(message), "Loaded %lu homebrew releases.",
 	         static_cast<unsigned long>(apps.size()));
 	setStatus(message);
 	activeTab = Browse;
-	loadVisibleAvatars();
 	draw();
 }
 
@@ -729,8 +767,21 @@ void changeTab(int direction) {
 
 int main() {
 	gfxInitDefault();
-	topConsole = consoleInit(GFX_TOP, NULL);
-	bottomConsole = consoleInit(GFX_BOTTOM, NULL);
+	if (!C3D_Init(C3D_DEFAULT_CMDBUF_SIZE) || !C2D_Init(C2D_DEFAULT_MAX_OBJECTS)) {
+		gfxExit();
+		return 1;
+	}
+	C2D_Prepare();
+	topTarget = C2D_CreateScreenTarget(GFX_TOP, GFX_LEFT);
+	bottomTarget = C2D_CreateScreenTarget(GFX_BOTTOM, GFX_LEFT);
+	textBuffer = C2D_TextBufNew(8192);
+	if (!topTarget || !bottomTarget || !textBuffer) {
+		if (textBuffer) C2D_TextBufDelete(textBuffer);
+		C2D_Fini();
+		C3D_Fini();
+		gfxExit();
+		return 1;
+	}
 	fsInit();
 	amInit();
 	httpcInit(0);
@@ -746,39 +797,50 @@ int main() {
 		if (down & KEY_TOUCH) {
 			touchPosition touch;
 			hidTouchRead(&touch);
-			if (touch.py < 24) {
-				activeTab = touch.px < 72 ? Browse : (touch.px < 144 ? Details : Downloads);
-				draw();
+			if (touch.py < 43) {
+				activeTab = touch.px < 106 ? Browse : (touch.px < 212 ? Details : Downloads);
+			} else if (activeTab == Browse && !apps.empty() && touch.py >= 50) {
+				const size_t column = touch.px / 63;
+				const size_t row = (touch.py - 50) / 91;
+				const size_t index = (selectedApp / 10) * 10 + row * 5 + column;
+				if (column < 5 && row < 2 && index < apps.size()) {
+					selectedApp = index;
+					selectedAsset = 0;
+					activeTab = Details;
+				}
+			} else if (activeTab == Details && touch.py >= 97 && touch.py < 234) {
+				if (touch.py >= 207) installSelected(false);
+				else if (selectedApp < apps.size()) {
+					const size_t firstAsset = selectedAsset >= 3 ? selectedAsset - 2 : 0;
+					for (size_t row = 0; row < 3; ++row) {
+						const int rowTop = 97 + static_cast<int>(row) * 36;
+						if (touch.py >= rowTop && touch.py < rowTop + 32 &&
+						    firstAsset + row < apps[selectedApp].assets.size()) {
+							selectedAsset = firstAsset + row;
+							break;
+						}
+					}
+				}
 			}
 		}
 		if (down & KEY_X) loadCatalog();
 		if (activeTab == Browse) {
-			const size_t oldPage = selectedApp / 10;
 			if (down & KEY_RIGHT) {
 				if (selectedApp + 1 < apps.size()) ++selectedApp;
-				draw();
-				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_LEFT) {
 				if (selectedApp > 0) --selectedApp;
-				draw();
-				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_DOWN) {
 				if (selectedApp + 5 < apps.size()) selectedApp += 5;
-				draw();
-				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_UP) {
 				if (selectedApp >= 5) selectedApp -= 5;
-				draw();
-				if (selectedApp / 10 != oldPage) loadVisibleAvatars();
 			}
 			if (down & KEY_A) {
 				if (selectedApp < apps.size()) {
 					selectedAsset = 0;
 					activeTab = Details;
-					draw();
 				}
 			}
 			if (down & KEY_Y) installSelected(true);
@@ -786,11 +848,9 @@ int main() {
 			if (down & KEY_DOWN) {
 				if (selectedApp < apps.size() && selectedAsset + 1 < apps[selectedApp].assets.size())
 					++selectedAsset;
-				draw();
 			}
 			if (down & KEY_UP) {
 				if (selectedAsset > 0) --selectedAsset;
-				draw();
 			}
 			if (down & KEY_A) installSelected(false);
 			if (down & KEY_Y) installSelected(true);
@@ -799,12 +859,17 @@ int main() {
 			activeTab = Browse;
 			draw();
 		}
-		gspWaitForVBlank();
+		render();
 	}
 
 	httpcExit();
 	amExit();
 	fsExit();
+	C2D_TextBufDelete(textBuffer);
+	C3D_RenderTargetDelete(topTarget);
+	C3D_RenderTargetDelete(bottomTarget);
+	C2D_Fini();
+	C3D_Fini();
 	gfxExit();
 	return 0;
 }

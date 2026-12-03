@@ -27,7 +27,7 @@ CFLAGS   := -g -Wall -Wextra -O2 -mword-relocations -ffunction-sections $(ARCH)
 CFLAGS   += $(INCLUDE) -D__3DS__
 CXXFLAGS := $(CFLAGS) -fno-rtti -fno-exceptions -std=gnu++11
 LDFLAGS  = -specs=3dsx.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
-LIBS     := -lctru -lpng -lz -lm
+LIBS     := -lcitro2d -lcitro3d -lctru -lpng -lz -lm
 LIBDIRS  := $(CTRULIB) $(PORTLIBS)
 
 ifeq ($(OS),Windows_NT)
