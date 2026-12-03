@@ -1,0 +1,42 @@
+{
+  "slug": "njlent-tougelike-3ds-pub",
+  "name": "tougelike-3ds-pub",
+  "owner": "njlent",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/10400593?v=4",
+  "description": "Tougelike for Nintendo 3DS: a night racing roguelike on Japanese mountain roads. Downloads (CIA and 3DSX), changelog and screenshots.",
+  "html_url": "https://github.com/njlent/tougelike-3ds-pub",
+  "stars": 25,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "3dsx",
+    "cia",
+    "drift",
+    "homebrew",
+    "nintendo-3ds",
+    "racing-game",
+    "roguelike",
+    "touge"
+  ],
+  "release": {
+    "tag_name": "v0.1.74",
+    "name": "Tougelike for Nintendo 3DS 00.01.74",
+    "published_at": "2026-11-30T20:58:27Z",
+    "html_url": "https://github.com/njlent/tougelike-3ds-pub/releases/tag/v0.1.74"
+  },
+  "assets": [
+    {
+      "name": "tougelike.3dsx",
+      "format": "3dsx",
+      "size": 52628516,
+      "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx"
+    },
+    {
+      "name": "tougelike.cia",
+      "format": "cia",
+      "size": 52777920,
+      "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia"
+    }
+  ]
+}

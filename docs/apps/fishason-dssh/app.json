@@ -1,0 +1,50 @@
+{
+  "slug": "fishason-dssh",
+  "name": "DSSH",
+  "owner": "Fishason",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/147747767?v=4",
+  "description": "Nintendo 3DS SSH client with on-screen pinyin IME, RSA auth, citro2d ANSI terminal, and a crab",
+  "html_url": "https://github.com/Fishason/DSSH",
+  "stars": 108,
+  "topics": [
+    "3ds",
+    "ansi-terminal",
+    "chinese",
+    "citro2d",
+    "claude-code",
+    "devkitarm",
+    "devkitpro",
+    "homebrew",
+    "ime",
+    "libctru",
+    "libssh2",
+    "mbedtls",
+    "nintendo-3ds",
+    "pinyin",
+    "pinyin-input-method",
+    "rime-ice",
+    "ssh",
+    "ssh-client",
+    "terminal-emulator"
+  ],
+  "release": {
+    "tag_name": "v1.3.0",
+    "name": "DSSH v1.3 — 社区贡献版：重连 / Keychain / Tailscale",
+    "published_at": "2026-08-13T10:38:08Z",
+    "html_url": "https://github.com/Fishason/DSSH/releases/tag/v1.3.0"
+  },
+  "assets": [
+    {
+      "name": "3dssh.3dsx",
+      "format": "3dsx",
+      "size": 15297552,
+      "download_url": "https://github.com/Fishason/DSSH/releases/download/v1.3.0/3dssh.3dsx"
+    },
+    {
+      "name": "DSSH.cia",
+      "format": "cia",
+      "size": 14701504,
+      "download_url": "https://github.com/Fishason/DSSH/releases/download/v1.3.0/DSSH.cia"
+    }
+  ]
+}

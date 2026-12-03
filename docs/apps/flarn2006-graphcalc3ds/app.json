@@ -1,0 +1,28 @@
+{
+  "slug": "flarn2006-graphcalc3ds",
+  "name": "GraphCalc3DS",
+  "owner": "flarn2006",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/687313?v=4",
+  "description": "Simple graphing calculator for 3DS",
+  "html_url": "https://github.com/flarn2006/GraphCalc3DS",
+  "stars": 34,
+  "topics": [
+    "3ds-homebrew",
+    "homebrew",
+    "math"
+  ],
+  "release": {
+    "tag_name": "v1.5.1",
+    "name": "Version 1.5.1",
+    "published_at": "2016-12-03T21:05:23Z",
+    "html_url": "https://github.com/flarn2006/GraphCalc3DS/releases/tag/v1.5.1"
+  },
+  "assets": [
+    {
+      "name": "GraphCalc3DS.cia",
+      "format": "cia",
+      "size": 1024960,
+      "download_url": "https://github.com/flarn2006/GraphCalc3DS/releases/download/v1.5.1/GraphCalc3DS.cia"
+    }
+  ]
+}

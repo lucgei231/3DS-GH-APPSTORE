@@ -1,0 +1,30 @@
+{
+  "slug": "yourwaifu-unofficial-discord-3ds-client",
+  "name": "Unofficial-Discord-3DS-Client",
+  "owner": "yourWaifu",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16181109?v=4",
+  "description": "A simple unofficial Discord client to use as an example",
+  "html_url": "https://github.com/yourWaifu/Unofficial-Discord-3DS-Client",
+  "stars": 91,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "discord",
+    "discord-client",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "1.1.1",
+    "name": "1.1.1",
+    "published_at": "2017-10-16T03:50:58Z",
+    "html_url": "https://github.com/yourWaifu/Unofficial-Discord-3DS-Client/releases/tag/1.1.1"
+  },
+  "assets": [
+    {
+      "name": "WhiteHairedCatGirl.cia",
+      "format": "cia",
+      "size": 688576,
+      "download_url": "https://github.com/yourWaifu/Unofficial-Discord-3DS-Client/releases/download/1.1.1/WhiteHairedCatGirl.cia"
+    }
+  ]
+}

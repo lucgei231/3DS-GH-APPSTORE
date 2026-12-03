@@ -1,0 +1,74 @@
+{
+  "slug": "cruxxxxxx-gdx-3ds",
+  "name": "gdx-3ds",
+  "owner": "cruxxxxxx",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/10070391?v=4",
+  "description": "Unofficial 3DS Port of F-Zero X based on G-Diffuser & the decompilation of inspectredc",
+  "html_url": "https://github.com/cruxxxxxx/gdx-3ds",
+  "stars": 57,
+  "topics": [
+    "citro3d",
+    "decompilation",
+    "f-zero-x",
+    "homebrew",
+    "libultraship",
+    "n64",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "v1.2.0",
+    "published_at": "2026-11-04T03:02:39Z",
+    "html_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "G-Diffuser-3DS-N3DS-EK.3dsx",
+      "format": "3dsx",
+      "size": 5370584,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-N3DS-EK.3dsx"
+    },
+    {
+      "name": "G-Diffuser-3DS-N3DS-EK.cia",
+      "format": "cia",
+      "size": 3272128,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-N3DS-EK.cia"
+    },
+    {
+      "name": "G-Diffuser-3DS-N3DS.3dsx",
+      "format": "3dsx",
+      "size": 4764916,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-N3DS.3dsx"
+    },
+    {
+      "name": "G-Diffuser-3DS-N3DS.cia",
+      "format": "cia",
+      "size": 2925504,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-N3DS.cia"
+    },
+    {
+      "name": "G-Diffuser-3DS-O3DS-EK.3dsx",
+      "format": "3dsx",
+      "size": 5370816,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS-EK.3dsx"
+    },
+    {
+      "name": "G-Diffuser-3DS-O3DS-EK.cia",
+      "format": "cia",
+      "size": 3272128,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS-EK.cia"
+    },
+    {
+      "name": "G-Diffuser-3DS-O3DS.3dsx",
+      "format": "3dsx",
+      "size": 4765140,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS.3dsx"
+    },
+    {
+      "name": "G-Diffuser-3DS-O3DS.cia",
+      "format": "cia",
+      "size": 2925504,
+      "download_url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS.cia"
+    }
+  ]
+}

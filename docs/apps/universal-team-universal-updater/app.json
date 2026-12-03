@@ -1,0 +1,36 @@
+{
+  "slug": "universal-team-universal-updater",
+  "name": "Universal-Updater",
+  "owner": "Universal-Team",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
+  "description": "An easy to use app for installing and updating 3DS homebrew",
+  "html_url": "https://github.com/Universal-Team/Universal-Updater",
+  "stars": 1353,
+  "topics": [
+    "3ds",
+    "cpp",
+    "json",
+    "nintendo",
+    "universal-updater"
+  ],
+  "release": {
+    "tag_name": "v3.4.1",
+    "name": "Whoops",
+    "published_at": "2026-06-20T17:08:42Z",
+    "html_url": "https://github.com/Universal-Team/Universal-Updater/releases/tag/v3.4.1"
+  },
+  "assets": [
+    {
+      "name": "Universal-Updater.3dsx",
+      "format": "3dsx",
+      "size": 3002452,
+      "download_url": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.4.1/Universal-Updater.3dsx"
+    },
+    {
+      "name": "Universal-Updater.cia",
+      "format": "cia",
+      "size": 2479040,
+      "download_url": "https://github.com/Universal-Team/Universal-Updater/releases/download/v3.4.1/Universal-Updater.cia"
+    }
+  ]
+}

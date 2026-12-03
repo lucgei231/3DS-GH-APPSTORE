@@ -1,0 +1,38 @@
+{
+  "slug": "estebanpdn-starwing-3ds",
+  "name": "starwing-3ds",
+  "owner": "EstebanPdN",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/72305261?v=4",
+  "description": "Nintendo 3DS dual-screen port of Star Fox / Starwing (SNES), based on Starfox Enhanced.",
+  "html_url": "https://github.com/EstebanPdN/starwing-3ds",
+  "stars": 28,
+  "topics": [
+    "game-port",
+    "homebrew",
+    "native-port",
+    "nintendo-3ds",
+    "snes",
+    "starfox",
+    "starwing"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "v1.1",
+    "published_at": "2026-10-19T19:50:16Z",
+    "html_url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "Starwing-3DS.3dsx",
+      "format": "3dsx",
+      "size": 5586492,
+      "download_url": "https://github.com/EstebanPdN/starwing-3ds/releases/download/v1.1/Starwing-3DS.3dsx"
+    },
+    {
+      "name": "Starwing-3DS.cia",
+      "format": "cia",
+      "size": 4670400,
+      "download_url": "https://github.com/EstebanPdN/starwing-3ds/releases/download/v1.1/Starwing-3DS.cia"
+    }
+  ]
+}

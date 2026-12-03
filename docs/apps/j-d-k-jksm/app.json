@@ -1,0 +1,34 @@
+{
+  "slug": "j-d-k-jksm",
+  "name": "JKSM",
+  "owner": "J-D-K",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/39171744?v=4",
+  "description": "JK's Save Manager for 3DS",
+  "html_url": "https://github.com/J-D-K/JKSM",
+  "stars": 400,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "nintendo"
+  ],
+  "release": {
+    "tag_name": "05.08.2020",
+    "name": "JKSM 05.08.2020",
+    "published_at": "2020-05-09T03:47:57Z",
+    "html_url": "https://github.com/J-D-K/JKSM/releases/tag/05.08.2020"
+  },
+  "assets": [
+    {
+      "name": "JKSM.3dsx",
+      "format": "3dsx",
+      "size": 316076,
+      "download_url": "https://github.com/J-D-K/JKSM/releases/download/05.08.2020/JKSM.3dsx"
+    },
+    {
+      "name": "JKSM.cia",
+      "format": "cia",
+      "size": 627648,
+      "download_url": "https://github.com/J-D-K/JKSM/releases/download/05.08.2020/JKSM.cia"
+    }
+  ]
+}

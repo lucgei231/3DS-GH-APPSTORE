@@ -1,0 +1,32 @@
+{
+  "slug": "memorix101-space_invaders_project",
+  "name": "space_invaders_project",
+  "owner": "Memorix101",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1466920?v=4",
+  "description": "Porting a space invaders game to different platforms, frameworks and game engines",
+  "html_url": "https://github.com/Memorix101/space_invaders_project",
+  "stars": 28,
+  "topics": [
+    "2d-game",
+    "game-development",
+    "gamedev",
+    "homebrew",
+    "ports",
+    "space-invaders",
+    "space-invaders-game"
+  ],
+  "release": {
+    "tag_name": "release",
+    "name": "Prebuilt binaries for different platforms",
+    "published_at": "2017-10-03T17:02:22Z",
+    "html_url": "https://github.com/Memorix101/space_invaders_project/releases/tag/release"
+  },
+  "assets": [
+    {
+      "name": "3ds-space-invaders.3dsx",
+      "format": "3dsx",
+      "size": 10918300,
+      "download_url": "https://github.com/Memorix101/space_invaders_project/releases/download/release/3ds-space-invaders.3dsx"
+    }
+  ]
+}

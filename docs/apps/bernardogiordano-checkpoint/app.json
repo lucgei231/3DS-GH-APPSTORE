@@ -1,0 +1,39 @@
+{
+  "slug": "bernardogiordano-checkpoint",
+  "name": "Checkpoint",
+  "owner": "BernardoGiordano",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
+  "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
+  "html_url": "https://github.com/BernardoGiordano/Checkpoint",
+  "stars": 3148,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "backup",
+    "checkpoint",
+    "homebrew-launcher",
+    "restore",
+    "switch",
+    "switch-homebrew"
+  ],
+  "release": {
+    "tag_name": "v5.3.0",
+    "name": "Checkpoint 5.3.0",
+    "published_at": "2026-10-13T19:22:44Z",
+    "html_url": "https://github.com/BernardoGiordano/Checkpoint/releases/tag/v5.3.0"
+  },
+  "assets": [
+    {
+      "name": "Checkpoint.3dsx",
+      "format": "3dsx",
+      "size": 3652156,
+      "download_url": "https://github.com/BernardoGiordano/Checkpoint/releases/download/v5.3.0/Checkpoint.3dsx"
+    },
+    {
+      "name": "Checkpoint.cia",
+      "format": "cia",
+      "size": 2646976,
+      "download_url": "https://github.com/BernardoGiordano/Checkpoint/releases/download/v5.3.0/Checkpoint.cia"
+    }
+  ]
+}

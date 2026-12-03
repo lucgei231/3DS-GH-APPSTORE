@@ -1,0 +1,36 @@
+{
+  "slug": "core-2-extreme-battery_mark_for_3ds",
+  "name": "Battery_mark_for_3DS",
+  "owner": "Core-2-Extreme",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/45873899?v=4",
+  "description": "Benchmark your 3DS battery",
+  "html_url": "https://github.com/Core-2-Extreme/Battery_mark_for_3DS",
+  "stars": 80,
+  "topics": [
+    "3ds",
+    "battery",
+    "benchmark",
+    "homebrew",
+    "tool"
+  ],
+  "release": {
+    "tag_name": "v2.1.0",
+    "name": "Battery mark for 3DS v2.1.0",
+    "published_at": "2022-03-08T04:56:36Z",
+    "html_url": "https://github.com/Core-2-Extreme/Battery_mark_for_3DS/releases/tag/v2.1.0"
+  },
+  "assets": [
+    {
+      "name": "Battery_mark_for_3DS.3dsx",
+      "format": "3dsx",
+      "size": 7880152,
+      "download_url": "https://github.com/Core-2-Extreme/Battery_mark_for_3DS/releases/download/v2.1.0/Battery_mark_for_3DS.3dsx"
+    },
+    {
+      "name": "Battery_mark_for_3DS.cia",
+      "format": "cia",
+      "size": 5481408,
+      "download_url": "https://github.com/Core-2-Extreme/Battery_mark_for_3DS/releases/download/v2.1.0/Battery_mark_for_3DS.cia"
+    }
+  ]
+}

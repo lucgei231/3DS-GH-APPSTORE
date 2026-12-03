@@ -1,0 +1,31 @@
+{
+  "slug": "liquidfenrir-calculathreeds",
+  "name": "CalculaThreeDS",
+  "owner": "LiquidFenrir",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16072534?v=4",
+  "description": "3DS homebrew scientific calculator ",
+  "html_url": "https://github.com/LiquidFenrir/CalculaThreeDS",
+  "stars": 24,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "calculator",
+    "citro2d",
+    "cplusplus-17",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v0.2",
+    "name": "Complex number time!",
+    "published_at": "2021-01-10T11:32:55Z",
+    "html_url": "https://github.com/LiquidFenrir/CalculaThreeDS/releases/tag/v0.2"
+  },
+  "assets": [
+    {
+      "name": "CalculaThreeDS.3dsx",
+      "format": "3dsx",
+      "size": 332796,
+      "download_url": "https://github.com/LiquidFenrir/CalculaThreeDS/releases/download/v0.2/CalculaThreeDS.3dsx"
+    }
+  ]
+}

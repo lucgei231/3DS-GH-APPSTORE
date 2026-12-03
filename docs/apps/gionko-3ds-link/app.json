@@ -1,0 +1,39 @@
+{
+  "slug": "gionko-3ds-link",
+  "name": "3DS-Link",
+  "owner": "gionko",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/50587289?v=4",
+  "description": "Connect, share, play together: Nintendo 3DS local wireless games over the internet through an Azahar room (Luma3DS plugin + app).",
+  "html_url": "https://github.com/gionko/3DS-Link",
+  "stars": 55,
+  "topics": [
+    "3ds",
+    "azahar",
+    "ctrpluginframework",
+    "homebrew",
+    "local-multiplayer",
+    "luma3ds",
+    "nintendo-3ds",
+    "plugin"
+  ],
+  "release": {
+    "tag_name": "v1.1.4",
+    "name": "3DS Link 1.1.4",
+    "published_at": "2026-11-22T13:57:43Z",
+    "html_url": "https://github.com/gionko/3DS-Link/releases/tag/v1.1.4"
+  },
+  "assets": [
+    {
+      "name": "3DSLink.3dsx",
+      "format": "3dsx",
+      "size": 4205744,
+      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.3dsx"
+    },
+    {
+      "name": "3DSLink.cia",
+      "format": "cia",
+      "size": 2915264,
+      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.cia"
+    }
+  ]
+}

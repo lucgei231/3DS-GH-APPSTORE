@@ -1,0 +1,46 @@
+{
+  "slug": "p0mpurin-kasumi",
+  "name": "Kasumi",
+  "owner": "p0mpurin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/160965093?v=4",
+  "description": "Play your GeForce NOW games on the New Nintendo 3DS. A native, unofficial cloud gaming client with hardware video decoding, gyro aim, custom button mapping and a calm OLED-black design.",
+  "html_url": "https://github.com/p0mpurin/Kasumi",
+  "stars": 134,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "citro2d",
+    "cloud-gaming",
+    "game-streaming",
+    "geforce-now",
+    "geforcenow",
+    "homebrew",
+    "new-3ds",
+    "nintendo-3ds",
+    "nvidia",
+    "pc-gaming",
+    "remote-play",
+    "steam",
+    "webrtc"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "Kasumi 1.2.0",
+    "published_at": "2026-11-12T20:50:49Z",
+    "html_url": "https://github.com/p0mpurin/Kasumi/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "Kasumi.3dsx",
+      "format": "3dsx",
+      "size": 6608300,
+      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.3dsx"
+    },
+    {
+      "name": "Kasumi.cia",
+      "format": "cia",
+      "size": 6372800,
+      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.cia"
+    }
+  ]
+}

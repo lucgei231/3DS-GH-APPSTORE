@@ -1,0 +1,28 @@
+{
+  "slug": "hax0kartik-wumiibo",
+  "name": "wumiibo",
+  "owner": "hax0kartik",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
+  "description": "Amiibo Emulation for 3ds",
+  "html_url": "https://github.com/hax0kartik/wumiibo",
+  "stars": 504,
+  "topics": [
+    "3ds",
+    "amiibo",
+    "amiibo-emulation"
+  ],
+  "release": {
+    "tag_name": "v4.2",
+    "name": "v4.2 Seventh Release",
+    "published_at": "2023-07-21T05:16:08Z",
+    "html_url": "https://github.com/hax0kartik/wumiibo/releases/tag/v4.2"
+  },
+  "assets": [
+    {
+      "name": "wumiibohelper.cia",
+      "format": "cia",
+      "size": 28677056,
+      "download_url": "https://github.com/hax0kartik/wumiibo/releases/download/v4.2/wumiibohelper.cia"
+    }
+  ]
+}

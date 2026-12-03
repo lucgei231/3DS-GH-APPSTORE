@@ -1,0 +1,34 @@
+{
+  "slug": "joel16-3dshell",
+  "name": "3DShell",
+  "owner": "joel16",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
+  "description": "3DShell - (Pronounced 3D Shell) is a multi purpose file manager for the Nintendo 3DS. Heavily inspired by the CyanogenMod/LineageOS file manager.",
+  "html_url": "https://github.com/joel16/3DShell",
+  "stars": 370,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cyanogenmod"
+  ],
+  "release": {
+    "tag_name": "v5.1.0",
+    "name": "3DShell v5.1.0",
+    "published_at": "2021-03-23T19:28:05Z",
+    "html_url": "https://github.com/joel16/3DShell/releases/tag/v5.1.0"
+  },
+  "assets": [
+    {
+      "name": "3DShell.3dsx",
+      "format": "3dsx",
+      "size": 1985040,
+      "download_url": "https://github.com/joel16/3DShell/releases/download/v5.1.0/3DShell.3dsx"
+    },
+    {
+      "name": "3DShell.cia",
+      "format": "cia",
+      "size": 1651648,
+      "download_url": "https://github.com/joel16/3DShell/releases/download/v5.1.0/3DShell.cia"
+    }
+  ]
+}

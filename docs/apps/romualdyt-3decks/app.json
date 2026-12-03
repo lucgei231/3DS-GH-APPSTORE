@@ -1,0 +1,36 @@
+{
+  "slug": "romualdyt-3decks",
+  "name": "3Decks",
+  "owner": "RomualdYT",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/20307499?v=4",
+  "description": "3Decks turns your Nintendo 3DS into a customizable Stream Deck-like controller for Windows and macOS. Create your own buttons, launch apps, switch windows, control Spotify and audio, change devices, receive PC notifications, view album artwork, and more, all directly from your 3DS.",
+  "html_url": "https://github.com/RomualdYT/3Decks",
+  "stars": 19,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "streamdeck",
+    "streaming"
+  ],
+  "release": {
+    "tag_name": "v1.0.2",
+    "name": "3Decks v1.0.2",
+    "published_at": "2026-10-10T15:16:42Z",
+    "html_url": "https://github.com/RomualdYT/3Decks/releases/tag/v1.0.2"
+  },
+  "assets": [
+    {
+      "name": "deck3ds.3dsx",
+      "format": "3dsx",
+      "size": 4198164,
+      "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.0.2/deck3ds.3dsx"
+    },
+    {
+      "name": "deck3ds.cia",
+      "format": "cia",
+      "size": 4158400,
+      "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.0.2/deck3ds.cia"
+    }
+  ]
+}

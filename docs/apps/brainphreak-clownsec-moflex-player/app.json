@@ -1,0 +1,37 @@
+{
+  "slug": "brainphreak-clownsec-moflex-player",
+  "name": "clownsec-moflex-player",
+  "owner": "brainphreak",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/237749443?v=4",
+  "description": "Native moflex/MobiClip and CIA stereoscopic 3D video player for the Nintendo 3DS",
+  "html_url": "https://github.com/brainphreak/clownsec-moflex-player",
+  "stars": 24,
+  "topics": [
+    "2ds",
+    "3d",
+    "3ds",
+    "moflex",
+    "movies",
+    "player"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "Clownsec Moflex/CIA Video Player v1.0",
+    "published_at": "2026-07-06T00:40:20Z",
+    "html_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "clownsec_player.3dsx",
+      "format": "3dsx",
+      "size": 7419992,
+      "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
+    },
+    {
+      "name": "clownsec_player.cia",
+      "format": "cia",
+      "size": 6960064,
+      "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
+    }
+  ]
+}

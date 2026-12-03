@@ -1,0 +1,33 @@
+{
+  "slug": "p0mpurin-rune3ds",
+  "name": "Rune3DS",
+  "owner": "p0mpurin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/160965093?v=4",
+  "description": "A modern Nintendo 3DS fork of 3hs with wallpaper based themeing, adaptive performance, and faster downloads.",
+  "html_url": "https://github.com/p0mpurin/Rune3DS",
+  "stars": 10,
+  "topics": [
+    "3ds",
+    "cpp",
+    "devkitpro",
+    "homebrew",
+    "hshop",
+    "luma3ds",
+    "new-3ds",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.5.45",
+    "name": "Rune3DS v1.5.45",
+    "published_at": "2026-06-30T17:37:06Z",
+    "html_url": "https://github.com/p0mpurin/Rune3DS/releases/tag/v1.5.45"
+  },
+  "assets": [
+    {
+      "name": "Rune3DS.cia",
+      "format": "cia",
+      "size": 1332160,
+      "download_url": "https://github.com/p0mpurin/Rune3DS/releases/download/v1.5.45/Rune3DS.cia"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "diasurgical-devilutionx",
+  "name": "DevilutionX",
+  "owner": "diasurgical",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/40645014?v=4",
+  "description": "Diablo build for modern operating systems",
+  "html_url": "https://github.com/diasurgical/DevilutionX",
+  "stars": 10077,
+  "topics": [
+    "debian",
+    "devilution",
+    "diablo",
+    "game",
+    "hacktober",
+    "hacktoberfest",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "1.5.5",
+    "name": "1.5.5",
+    "published_at": "2025-10-30T17:00:17Z",
+    "html_url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5"
+  },
+  "assets": [
+    {
+      "name": "devilutionx-3ds.3dsx",
+      "format": "3dsx",
+      "size": 13942660,
+      "download_url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-3ds.3dsx"
+    },
+    {
+      "name": "devilutionx-3ds.cia",
+      "format": "cia",
+      "size": 13210560,
+      "download_url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-3ds.cia"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "cylin577-uc2",
+  "name": "UC2",
+  "owner": "cylin577",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/78150792?v=4",
+  "description": "A universal 3DS screen capture and control software",
+  "html_url": "https://github.com/cylin577/UC2",
+  "stars": 10,
+  "topics": [
+    "3ds-homebrew",
+    "cool-stuff",
+    "opencv-python",
+    "python3"
+  ],
+  "release": {
+    "tag_name": "v2.0.0",
+    "name": "UC2 v2.0.0 — first release under the UC2 name",
+    "published_at": "2026-10-25T15:20:10Z",
+    "html_url": "https://github.com/cylin577/UC2/releases/tag/v2.0.0"
+  },
+  "assets": [
+    {
+      "name": "uc2_calib.3dsx",
+      "format": "3dsx",
+      "size": 50368,
+      "download_url": "https://github.com/cylin577/UC2/releases/download/v2.0.0/uc2_calib.3dsx"
+    },
+    {
+      "name": "uc2_calib.cia",
+      "format": "cia",
+      "size": 290752,
+      "download_url": "https://github.com/cylin577/UC2/releases/download/v2.0.0/uc2_calib.cia"
+    }
+  ]
+}

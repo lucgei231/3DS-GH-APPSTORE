@@ -1,0 +1,32 @@
+{
+  "slug": "corysanin-fastplaycoin",
+  "name": "FastPlayCoin",
+  "owner": "CorySanin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2897351?v=4",
+  "description": "[3DS] Fast PlayCoin",
+  "html_url": "https://github.com/CorySanin/FastPlayCoin",
+  "stars": 44,
+  "topics": [
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "Fast PlayCoin Initial Release",
+    "published_at": "2017-11-11T09:44:57Z",
+    "html_url": "https://github.com/CorySanin/FastPlayCoin/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "FastPlayCoin.3dsx",
+      "format": "3dsx",
+      "size": 206988,
+      "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.3dsx"
+    },
+    {
+      "name": "FastPlayCoin.cia",
+      "format": "cia",
+      "size": 215488,
+      "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.cia"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "natsuneco-magic-draw",
+  "name": "magic-draw",
+  "owner": "natsuneco",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/135076690?v=4",
+  "description": "Super powerful drawing app for 3DS",
+  "html_url": "https://github.com/natsuneco/magic-draw",
+  "stars": 19,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v2.2.0",
+    "name": "v2.2.0",
+    "published_at": "2026-11-20T06:54:13Z",
+    "html_url": "https://github.com/natsuneco/magic-draw/releases/tag/v2.2.0"
+  },
+  "assets": [
+    {
+      "name": "magic-draw.3dsx",
+      "format": "3dsx",
+      "size": 554704,
+      "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.3dsx"
+    },
+    {
+      "name": "magic-draw.cia",
+      "format": "cia",
+      "size": 631744,
+      "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.cia"
+    }
+  ]
+}

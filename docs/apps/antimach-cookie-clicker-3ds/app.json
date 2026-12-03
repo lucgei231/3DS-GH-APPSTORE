@@ -1,0 +1,37 @@
+{
+  "slug": "antimach-cookie-clicker-3ds",
+  "name": "cookie-clicker-3ds",
+  "owner": "AntiMach",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/21265480?v=4",
+  "description": "Simple game built with devkitPro and libctru",
+  "html_url": "https://github.com/AntiMach/cookie-clicker-3ds",
+  "stars": 8,
+  "topics": [
+    "3ds-homebrew",
+    "clicker-game",
+    "cookie",
+    "devkitpro",
+    "game",
+    "idle-game"
+  ],
+  "release": {
+    "tag_name": "1.0.0",
+    "name": "Cookie Clicker 3DS - The Grand Revamp!",
+    "published_at": "2017-06-18T22:21:15Z",
+    "html_url": "https://github.com/AntiMach/cookie-clicker-3ds/releases/tag/1.0.0"
+  },
+  "assets": [
+    {
+      "name": "CookieClicker3DS.3dsx",
+      "format": "3dsx",
+      "size": 206556,
+      "download_url": "https://github.com/AntiMach/cookie-clicker-3ds/releases/download/1.0.0/CookieClicker3DS.3dsx"
+    },
+    {
+      "name": "CookieClicker3DS.cia",
+      "format": "cia",
+      "size": 295360,
+      "download_url": "https://github.com/AntiMach/cookie-clicker-3ds/releases/download/1.0.0/CookieClicker3DS.cia"
+    }
+  ]
+}

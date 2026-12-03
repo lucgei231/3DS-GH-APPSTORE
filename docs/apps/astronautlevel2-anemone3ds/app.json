@@ -1,0 +1,34 @@
+{
+  "slug": "astronautlevel2-anemone3ds",
+  "name": "Anemone3DS",
+  "owner": "astronautlevel2",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/7305572?v=4",
+  "description": "A theme and boot splash manager for the Nintendo 3DS console",
+  "html_url": "https://github.com/astronautlevel2/Anemone3DS",
+  "stars": 1182,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "3dshacks"
+  ],
+  "release": {
+    "tag_name": "v3.0.1",
+    "name": "Anemone3DS - v3.0.1 Hotfix",
+    "published_at": "2024-06-18T00:21:50Z",
+    "html_url": "https://github.com/astronautlevel2/Anemone3DS/releases/tag/v3.0.1"
+  },
+  "assets": [
+    {
+      "name": "Anemone3DS.3dsx",
+      "format": "3dsx",
+      "size": 1723908,
+      "download_url": "https://github.com/astronautlevel2/Anemone3DS/releases/download/v3.0.1/Anemone3DS.3dsx"
+    },
+    {
+      "name": "Anemone3DS.cia",
+      "format": "cia",
+      "size": 1733568,
+      "download_url": "https://github.com/astronautlevel2/Anemone3DS/releases/download/v3.0.1/Anemone3DS.cia"
+    }
+  ]
+}

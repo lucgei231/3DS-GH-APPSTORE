@@ -1,0 +1,35 @@
+{
+  "slug": "deltabeard-ctrmus",
+  "name": "ctrmus",
+  "owner": "deltabeard",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3747104?v=4",
+  "description": "3DS Music Player",
+  "html_url": "https://github.com/deltabeard/ctrmus",
+  "stars": 153,
+  "topics": [
+    "c",
+    "homebrew",
+    "music-player",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.5.3",
+    "name": "0.5.3",
+    "published_at": "2025-10-18T09:13:25Z",
+    "html_url": "https://github.com/deltabeard/ctrmus/releases/tag/v0.5.3"
+  },
+  "assets": [
+    {
+      "name": "ctrmus.3dsx",
+      "format": "3dsx",
+      "size": 1378100,
+      "download_url": "https://github.com/deltabeard/ctrmus/releases/download/v0.5.3/ctrmus.3dsx"
+    },
+    {
+      "name": "ctrmus.cia",
+      "format": "cia",
+      "size": 1403328,
+      "download_url": "https://github.com/deltabeard/ctrmus/releases/download/v0.5.3/ctrmus.cia"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "joel16-3dsident",
+  "name": "3DSident",
+  "owner": "joel16",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
+  "description": "PSPident clone for 3DS",
+  "html_url": "https://github.com/joel16/3DSident",
+  "stars": 384,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "3dsident",
+    "homebrew",
+    "joel16"
+  ],
+  "release": {
+    "tag_name": "0.94",
+    "name": "3DSident v0.9.4",
+    "published_at": "2026-03-25T12:39:41Z",
+    "html_url": "https://github.com/joel16/3DSident/releases/tag/0.94"
+  },
+  "assets": [
+    {
+      "name": "3DSident.3dsx",
+      "format": "3dsx",
+      "size": 265396,
+      "download_url": "https://github.com/joel16/3DSident/releases/download/0.94/3DSident.3dsx"
+    },
+    {
+      "name": "3DSident.cia",
+      "format": "cia",
+      "size": 607168,
+      "download_url": "https://github.com/joel16/3DSident/releases/download/0.94/3DSident.cia"
+    }
+  ]
+}
