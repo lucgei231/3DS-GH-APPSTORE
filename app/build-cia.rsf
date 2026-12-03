@@ -3,6 +3,9 @@ BasicInfo:
   ProductCode             : "CTR-H-GHAS"
   Logo                    : Homebrew
 
+SystemControlInfo:
+  StackSize               : 0x10000
+
 TitleInfo:
   Category                : Application
   UniqueId                : 0x47485

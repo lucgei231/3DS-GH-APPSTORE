@@ -1,12 +1,8 @@
 name: Build GitHub Pages catalog
 
 on:
-  push:
-    branches:
-      - "**"
   schedule:
-    - cron: "17 6 * * *"
-  workflow_dispatch:
+    - cron: "0 0 * * *"
 
 permissions:
   contents: write

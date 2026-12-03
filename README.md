@@ -44,9 +44,9 @@ the app's generated SMDH and can be installed from the 3DS.
 
 ## Catalog API and GitHub Pages
 
-The workflow runs on pushes, once daily, and on manual dispatch. It searches
-the GitHub repository API for the three topic tags, checks each candidate's
-latest release, and writes:
+The workflow runs once daily at midnight UTC to avoid unnecessary GitHub API
+requests. It searches the GitHub repository API for the three topic tags,
+checks each candidate's latest release, and writes:
 
 - `docs/catalog.json` — the sorted catalog consumed by the 3DS app.
 - `docs/apps/<owner>-<repository>/app.json` — one record per qualifying app.

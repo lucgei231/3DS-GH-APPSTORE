@@ -16,7 +16,7 @@ namespace {
 const char *kPagesRoot = "https://lucgei231.github.io/3DS-GH-APPSTORE/";
 const char *kAppRoot = "sdmc:/3ds/GH-App-Store";
 const size_t kCatalogLimit = 2 * 1024 * 1024;
-const u32 kTransferChunk = 0x8000;
+const u32 kTransferChunk = 0x1000;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
