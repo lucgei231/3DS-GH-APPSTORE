@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Build the GitHub Pages catalog from tagged GitHub repositories."""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+APPS_DIR = DOCS / "apps"
+API = "https://api.github.com"
+TOPICS = ("3ds", "3ds-homebrew", "homebrew")
+MAX_RESULTS_PER_TOPIC = 1000
+CATALOG_LIMIT = 100
+
+
+class GitHubApi:
+    def __init__(self) -> None:
+        self.token = os.environ.get("GITHUB_TOKEN")
+
+    def get(self, url: str) -> dict[str, Any]:
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "3ds-gh-app-store-catalog",
+            "X-GitHub-Api-Version": "2022-11-28",
+        }
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                raise NotFound(url) from error
+            raise RuntimeError(f"GitHub API request failed ({error.code}): {url}") from error
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
+            raise RuntimeError(f"GitHub API request failed: {url}: {error}") from error
+
+
+class NotFound(Exception):
+    pass
+
+
+def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
+    repositories: dict[str, dict[str, Any]] = {}
+    for topic in TOPICS:
+        for page in range(1, MAX_RESULTS_PER_TOPIC // 100 + 1):
+            query = urllib.parse.urlencode(
+                {
+                    "q": f"topic:{topic}",
+                    "sort": "stars",
+                    "order": "desc",
+                    "per_page": 100,
+                    "page": page,
+                }
+            )
+            result = api.get(f"{API}/search/repositories?{query}")
+            for repo in result.get("items", []):
+                repo_topics = {str(value).lower() for value in repo.get("topics", [])}
+                if topic in repo_topics:
+                    repositories[repo["full_name"].lower()] = repo
+            if page * 100 >= result.get("total_count", 0) or len(result.get("items", [])) < 100:
+                break
+    return sorted(
+        repositories.values(),
+        key=lambda repo: (-int(repo.get("stargazers_count", 0)), repo["full_name"].lower()),
+    )
+
+
+def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | None:
+    full_name = repo["full_name"]
+    try:
+        release = api.get(f"{API}/repos/{full_name}/releases/latest")
+    except NotFound:
+        return None
+
+    assets = []
+    for asset in release.get("assets", []):
+        filename = str(asset.get("name", ""))
+        suffix = Path(filename).suffix.lower().lstrip(".")
+        if suffix not in {"cia", "3dsx"}:
+            continue
+        assets.append(
+            {
+                "name": filename,
+                "format": suffix,
+                "size": int(asset.get("size", 0)),
+                "download_url": asset.get("browser_download_url", ""),
+            }
+        )
+    if not assets:
+        return None
+
+    owner = repo["owner"]
+    slug = full_name.replace("/", "-").lower()
+    return {
+        "slug": slug,
+        "name": repo.get("name") or full_name.split("/", 1)[1],
+        "owner": owner.get("login", ""),
+        "owner_avatar": owner.get("avatar_url", ""),
+        "description": repo.get("description") or "",
+        "html_url": repo.get("html_url", ""),
+        "stars": int(repo.get("stargazers_count", 0)),
+        "topics": sorted(str(value) for value in repo.get("topics", [])),
+        "release": {
+            "tag_name": release.get("tag_name", ""),
+            "name": release.get("name") or release.get("tag_name", ""),
+            "published_at": release.get("published_at"),
+            "html_url": release.get("html_url", ""),
+        },
+        "assets": assets,
+    }
+
+
+def build_catalog(api: GitHubApi) -> dict[str, Any]:
+    apps = []
+    for repo in repository_candidates(api):
+        app = app_from_release(api, repo)
+        if app:
+            apps.append(app)
+            if len(apps) == CATALOG_LIMIT:
+                break
+    return {
+        "schema_version": 1,
+        "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "source": "GitHub repository topics and latest releases",
+        "apps": apps,
+    }
+
+
+def write_catalog(catalog: dict[str, Any]) -> None:
+    DOCS.mkdir(parents=True, exist_ok=True)
+    APPS_DIR.mkdir(parents=True, exist_ok=True)
+    expected = set()
+    for app in catalog["apps"]:
+        slug = app["slug"]
+        expected.add(slug)
+        app_dir = APPS_DIR / slug
+        app_dir.mkdir(parents=True, exist_ok=True)
+        (app_dir / "app.json").write_text(
+            json.dumps(app, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+    for app_dir in APPS_DIR.iterdir():
+        if app_dir.is_dir() and app_dir.name not in expected:
+            shutil.rmtree(app_dir)
+    (DOCS / "catalog.json").write_text(
+        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+
+def main() -> None:
+    catalog = build_catalog(GitHubApi())
+    write_catalog(catalog)
+    print(f"Wrote {len(catalog['apps'])} apps to docs/catalog.json and docs/apps/.")
+
+
+if __name__ == "__main__":
+    main()
