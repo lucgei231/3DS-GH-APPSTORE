@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import shutil
@@ -20,6 +21,8 @@ API = "https://api.github.com"
 TOPICS = ("3ds", "3ds-homebrew", "homebrew")
 MAX_RESULTS_PER_TOPIC = 1000
 CATALOG_LIMIT = 100
+RELEASE_CHECK_WORKERS = 8
+RELEASE_CHECK_BATCH_SIZE = 40
 
 
 class GitHubApi:
@@ -41,6 +44,11 @@ class GitHubApi:
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 raise NotFound(url) from error
+            if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
+                reset = error.headers.get("X-RateLimit-Reset", "unknown")
+                raise RuntimeError(
+                    f"GitHub API rate limit exceeded; reset timestamp: {reset}: {url}"
+                ) from error
             raise RuntimeError(f"GitHub API request failed ({error.code}): {url}") from error
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
             raise RuntimeError(f"GitHub API request failed: {url}: {error}") from error
@@ -54,6 +62,7 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
     repositories: dict[str, dict[str, Any]] = {}
     for topic in TOPICS:
         for page in range(1, MAX_RESULTS_PER_TOPIC // 100 + 1):
+            print(f"Searching topic '{topic}' (page {page})...", flush=True)
             query = urllib.parse.urlencode(
                 {
                     "q": f"topic:{topic}",
@@ -121,10 +130,23 @@ def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | N
 
 def build_catalog(api: GitHubApi) -> dict[str, Any]:
     apps = []
-    for repo in repository_candidates(api):
-        app = app_from_release(api, repo)
-        if app:
-            apps.append(app)
+    candidates = repository_candidates(api)
+    print(f"Found {len(candidates)} unique repositories; checking latest releases.", flush=True)
+    with ThreadPoolExecutor(max_workers=RELEASE_CHECK_WORKERS) as executor:
+        for start in range(0, len(candidates), RELEASE_CHECK_BATCH_SIZE):
+            batch = candidates[start : start + RELEASE_CHECK_BATCH_SIZE]
+            results = executor.map(lambda repo: app_from_release(api, repo), batch)
+            for app in results:
+                if app:
+                    apps.append(app)
+                    if len(apps) == CATALOG_LIMIT:
+                        break
+            checked = min(start + len(batch), len(candidates))
+            print(
+                f"Checked releases: {checked}/{len(candidates)} "
+                f"({len(apps)} qualifying apps found).",
+                flush=True,
+            )
             if len(apps) == CATALOG_LIMIT:
                 break
     return {
@@ -158,7 +180,7 @@ def write_catalog(catalog: dict[str, Any]) -> None:
 def main() -> None:
     catalog = build_catalog(GitHubApi())
     write_catalog(catalog)
-    print(f"Wrote {len(catalog['apps'])} apps to docs/catalog.json and docs/apps/.")
+    print(f"Wrote {len(catalog['apps'])} apps to docs/catalog.json and docs/apps/.", flush=True)
 
 
 if __name__ == "__main__":

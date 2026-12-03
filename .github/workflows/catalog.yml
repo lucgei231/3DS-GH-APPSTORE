@@ -30,7 +30,7 @@ jobs:
       - name: Build catalog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_catalog.py
+        run: python -u scripts/build_catalog.py
       - name: Save generated catalog to repository
         run: |
           git config user.name "github-actions[bot]"

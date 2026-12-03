@@ -1,3 +1,5 @@
+import io
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -52,6 +54,16 @@ class FakeApi:
 
 
 class CatalogTests(unittest.TestCase):
+    def test_api_uses_configured_token(self):
+        with patch.dict(os.environ, {"GITHUB_TOKEN": "test-token"}):
+            api = build_catalog.GitHubApi()
+        with patch(
+            "urllib.request.urlopen", return_value=io.BytesIO(b'{"ok": true}')
+        ) as urlopen:
+            self.assertEqual(api.get("https://api.github.com/test"), {"ok": True})
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.get_header("Authorization"), "Bearer test-token")
+
     def test_selects_only_releases_with_supported_assets(self):
         catalog = build_catalog.build_catalog(FakeApi())
         self.assertEqual(len(catalog["apps"]), 1)

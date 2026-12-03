@@ -64,3 +64,8 @@ Catalog generation uses only the Python standard library. Run its tests with:
 ```sh
 python -m unittest discover -s scripts -p "test_*.py"
 ```
+
+The workflow authenticates GitHub API requests with its built-in
+`GITHUB_TOKEN` and prints search/release-scan progress as it runs. For local
+catalog generation, set `GITHUB_TOKEN` to a GitHub token to avoid the much
+lower unauthenticated API rate limit.
