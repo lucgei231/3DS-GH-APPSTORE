@@ -1,0 +1,63 @@
+BasicInfo:
+  Title                   : "GitHub App Store"
+  ProductCode             : "CTR-H-GHAS"
+  Logo                    : Homebrew
+
+TitleInfo:
+  Category                : Application
+  UniqueId                : 0x47485
+
+Option:
+  UseOnSD                 : true
+  FreeProductCode         : true
+  EnableCrypt             : false
+  EnableCompress          : true
+
+AccessControlInfo:
+  CoreVersion             : 2
+  DescVersion             : 2
+  ReleaseKernelMajor      : "02"
+  ReleaseKernelMinor      : "33"
+  FileSystemAccess:
+    - CategoryFileSystemTool
+    - DirectSdmc
+    - DirectSdmcWrite
+  ServiceAccessControl:
+    - APT:U
+    - ac:u
+    - am:net
+    - fs:USER
+    - gsp::Gpu
+    - hid:USER
+    - http:C
+  SystemCallAccess:
+    ControlMemory: 1
+    QueryMemory: 2
+    ExitProcess: 3
+    CreateThread: 8
+    ExitThread: 9
+    SleepThread: 10
+    GetSystemTick: 40
+    GetSystemInfo: 41
+    ConnectToPort: 45
+    SendSyncRequest: 50
+    GetResourceLimit: 56
+    CloseHandle: 35
+    WaitSynchronization1: 36
+    WaitSynchronizationN: 37
+  MemoryType              : Application
+  SystemMode              : 64MB
+  IdealProcessor          : 0
+  AffinityMask            : 1
+  Priority                : 16
+  MaxCpu                  : 0x9E
+  HandleTableSize         : 0x200
+  DisableDebug            : false
+  EnableForceDebug        : false
+  CanWriteSharedPage      : true
+  CanUsePrivilegedPriority: false
+  CanUseNonAlphabetAndNumber: true
+  PermitMainFunctionArgument: true
+  CanShareDeviceMemory    : true
+  RunnableOnSleep         : false
+  SpecialMemoryArrange    : true

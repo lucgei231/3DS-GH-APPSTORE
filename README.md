@@ -1,3 +1,5 @@
+*DISCLAIMER* This app is vibecoded.
+
 # GitHub App Store for Nintendo 3DS
 
 This repository contains a native Nintendo 3DS homebrew app. GitHub Pages is
@@ -15,9 +17,10 @@ the app's catalog API; it is not the user interface.
 
 The app's browse screen uses a five-column grid with GitHub profile avatars.
 Tap the bottom-screen tab labels or use L/R to switch between Browse, Details,
-and Downloads; use the D-pad to select apps and release formats. A downloads a CIA and installs it; a 3DSX is
-downloaded and copied directly to the `/3ds/` Homebrew Launcher folder. Y
-downloads and processes every supported asset in the selected release.
+and Downloads; use the D-pad to select apps and release formats. Press A to
+download and install a CIA, or download and copy a 3DSX directly to the `/3ds/`
+Homebrew Launcher folder. Press Y to process every supported asset in the
+selected release.
 
 ## Build the 3DS app
 
@@ -29,6 +32,15 @@ make
 
 The build produces `gh-app-store.3dsx`. Copy it to `/3ds/GH-App-Store/` on the
 SD card and launch it with Homebrew Launcher.
+
+To also build an installable CIA, run:
+
+```sh
+make cia
+```
+
+This requires the devkitPro `makerom` and `bannertool` utilities. The CIA uses
+the app's generated SMDH and can be installed from the 3DS.
 
 ## Catalog API and GitHub Pages
 
@@ -42,7 +54,8 @@ latest release, and writes:
 The generated `docs/` directory is deployed to GitHub Pages by the same
 workflow. Enable GitHub Pages for the repository with **GitHub Actions** as
 the build and deployment source. The app's default catalog URL is
-`https://lucgei231.github.io/3DS-GH-APPSTORE/catalog.json`. To override it,
+`https://lucgei231.github.io/3DS-GH-APPSTORE/`; the app reads
+`catalog.json` from that Pages root. To override it,
 place a plain-text URL in
 `/3ds/GH-App-Store/catalog-url.txt` on the SD card.
 

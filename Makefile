@@ -30,6 +30,14 @@ LDFLAGS  = -specs=3dsx.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
 LIBS     := -lctru -lpng -lz -lm
 LIBDIRS  := $(CTRULIB) $(PORTLIBS)
 
+ifeq ($(OS),Windows_NT)
+MAKEROM ?= $(DEVKITPRO)/tools/makerom/makerom.exe
+BANNERTOOL ?= $(DEVKITPRO)/tools/bannertool/windows-x86_64/bannertool.exe
+else
+MAKEROM ?= makerom
+BANNERTOOL ?= $(DEVKITPRO)/tools/bannertool/linux-x86_64/bannertool
+endif
+
 ifeq ($(MAKELEVEL),0)
 
 export OUTPUT := $(call escape,$(CURDIR)/$(TARGET))
@@ -57,15 +65,18 @@ export INCLUDE := $(foreach dir,$(INCLUDES),-I$(CURDIR)/$(dir)) \
 export LIBPATHS := $(foreach dir,$(LIBDIRS),-L$(dir)/lib)
 export _3DSXDEPS := $(if $(NO_SMDH),,$(OUTPUT).smdh)
 
-.PHONY: all clean
+.PHONY: all cia clean
 all: $(BUILD)
 	@$(MAKE) --no-print-directory -C $(BUILD) -f ../Makefile
+
+cia: $(BUILD)
+	@$(MAKE) --no-print-directory -C $(BUILD) -f ../Makefile cia
 
 $(BUILD):
 	@mkdir -p $@
 
 clean:
-	@rm -rf $(BUILD) $(TARGET).3dsx $(OUTPUT).smdh $(TARGET).elf
+	@rm -rf $(BUILD) $(TARGET).3dsx $(TARGET).cia $(OUTPUT).smdh $(TARGET).elf
 
 else
 
@@ -75,11 +86,22 @@ VPATH := ../source
 INCLUDE := -I../include -I$(CTRULIB)/include
 CFLAGS := -g -Wall -Wextra -O2 -mword-relocations -ffunction-sections $(ARCH) -I../include -I$(CTRULIB)/include -I$(PORTLIBS)/include -I.
 CXXFLAGS := $(CFLAGS) -fno-rtti -fno-exceptions -std=gnu++11
+APP_ICON := ../assets/icon.png
 _3DSXDEPS := $(if $(NO_SMDH),,$(OUTPUT).smdh)
 .DEFAULT_GOAL := $(OUTPUT).3dsx
 
 $(OUTPUT).3dsx: $(OUTPUT).elf $(_3DSXDEPS)
 $(OUTPUT).elf: $(OFILES)
+
+.PHONY: cia
+cia: $(OUTPUT).cia
+
+$(TARGET).bnr: ../assets/banner.png ../assets/silence.wav
+	$(BANNERTOOL) makebanner -i "$<" -a ../assets/silence.wav -o "$@"
+
+$(OUTPUT).cia: $(OUTPUT).elf $(OUTPUT).smdh $(TARGET).bnr ../app/build-cia.rsf
+	$(MAKEROM) -f cia -target t -exefslogo -o "$@" -elf "$(OUTPUT).elf" \
+		-rsf ../app/build-cia.rsf -banner "$(TARGET).bnr" -icon "$(OUTPUT).smdh"
 
 -include $(DEPSDIR)/*.d
 

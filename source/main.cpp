@@ -13,7 +13,7 @@
 
 namespace {
 
-const char *kCatalogUrl = "https://lucgei231.github.io/3DS-GH-APPSTORE/catalog.json";
+const char *kPagesRoot = "https://lucgei231.github.io/3DS-GH-APPSTORE/";
 const char *kAppRoot = "sdmc:/3ds/GH-App-Store";
 const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x8000;
@@ -233,7 +233,7 @@ std::string safeComponent(const std::string &value) {
 
 std::string readCatalogUrl() {
 	FILE *file = fopen("sdmc:/3ds/GH-App-Store/catalog-url.txt", "rb");
-	if (!file) return kCatalogUrl;
+	if (!file) return std::string(kPagesRoot) + "catalog.json";
 	char buffer[512];
 	const size_t count = fread(buffer, 1, sizeof(buffer) - 1, file);
 	fclose(file);
@@ -241,7 +241,7 @@ std::string readCatalogUrl() {
 	std::string url(buffer);
 	while (!url.empty() && (url[url.size() - 1] == '\r' || url[url.size() - 1] == '\n' ||
 	       url[url.size() - 1] == ' ' || url[url.size() - 1] == '\t')) url.erase(url.size() - 1);
-	return url.empty() ? kCatalogUrl : url;
+	return url.empty() ? std::string(kPagesRoot) + "catalog.json" : url;
 }
 
 void draw() {
