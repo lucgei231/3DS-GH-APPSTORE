@@ -474,6 +474,17 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 			setStatus(message);
 			return false;
 		}
+		if (url.compare(0, 8, "https://") == 0) {
+			result = httpcSetSSLOpt(&context, SSLCOPT_DisableVerify);
+			if (R_FAILED(result)) {
+				httpcCloseContext(&context);
+				char message[80];
+				snprintf(message, sizeof(message), "HTTPS setup failed: %08lX",
+				         static_cast<unsigned long>(result));
+				setStatus(message);
+				return false;
+			}
+		}
 		httpcAddRequestHeaderField(&context, "User-Agent", "GH-App-Store/1.0");
 		result = httpcBeginRequest(&context);
 		if (R_FAILED(result)) {
@@ -486,8 +497,12 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 		u32 code = 0;
 		result = httpcGetResponseStatusCode(&context, &code);
 		if (R_FAILED(result)) {
+			httpcCancelConnection(&context);
 			httpcCloseContext(&context);
-			setStatus("Could not read the HTTP response.");
+			char message[80];
+			snprintf(message, sizeof(message), "HTTP response failed: %08lX",
+			         static_cast<unsigned long>(result));
+			setStatus(message);
 			return false;
 		}
 		if (code >= 300 && code <= 399) {

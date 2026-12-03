@@ -14,6 +14,9 @@ the app's catalog API; it is not the user interface.
 - Downloads selected release assets to the SD card.
 - Installs CIA files through the 3DS AM title-install service after download.
 - Copies 3DSX files directly into `/3ds/` for Homebrew Launcher.
+- Uses the 3DS HTTP service for GitHub Pages and release downloads. HTTPS
+  certificate verification is disabled for compatibility with the console's
+  legacy TLS certificate store; use trusted networks when downloading files.
 
 The app's browse screen uses a five-column grid with GitHub profile avatars.
 Tap the bottom-screen tab labels or use L/R to switch between Browse, Details,
