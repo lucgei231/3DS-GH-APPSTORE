@@ -17,6 +17,7 @@ const char *kPagesRoot = "https://lucgei231.github.io/3DS-GH-APPSTORE/";
 const char *kAppRoot = "sdmc:/3ds/GH-App-Store";
 const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x1000;
+const u64 kHttpResponseTimeout = 30ULL * 1000 * 1000 * 1000;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
@@ -495,7 +496,7 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 			return false;
 		}
 		u32 code = 0;
-		result = httpcGetResponseStatusCode(&context, &code);
+		result = httpcGetResponseStatusCodeTimeout(&context, &code, kHttpResponseTimeout);
 		if (R_FAILED(result)) {
 			httpcCancelConnection(&context);
 			httpcCloseContext(&context);
