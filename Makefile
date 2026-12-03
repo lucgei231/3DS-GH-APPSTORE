@@ -30,7 +30,7 @@ LDFLAGS  = -specs=3dsx.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
 LIBS     := -lctru -lm
 LIBDIRS  := $(CTRULIB)
 
-ifneq ($(BUILD),$(notdir $(CURDIR)))
+ifeq ($(MAKELEVEL),0)
 
 export OUTPUT := $(call escape,$(CURDIR)/$(TARGET))
 export VPATH := $(foreach dir,$(SOURCES),$(call escape,$(CURDIR)/$(dir))) \
@@ -68,6 +68,13 @@ clean:
 	@rm -rf $(BUILD) $(TARGET).3dsx $(OUTPUT).smdh $(TARGET).elf
 
 else
+
+OUTPUT := ../$(TARGET)
+DEPSDIR := .
+VPATH := ../source
+INCLUDE := -I../include -I$(CTRULIB)/include
+_3DSXDEPS := $(if $(NO_SMDH),,$(OUTPUT).smdh)
+.DEFAULT_GOAL := $(OUTPUT).3dsx
 
 $(OUTPUT).3dsx: $(OUTPUT).elf $(_3DSXDEPS)
 $(OUTPUT).elf: $(OFILES)
