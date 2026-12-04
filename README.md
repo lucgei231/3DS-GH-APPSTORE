@@ -27,7 +27,10 @@ that app's release/download page, select a CIA or 3DSX, and press A to download
 and install it. CIA files are installed through the 3DS title installer;
 3DSX files are copied to the `/3ds/` Homebrew Launcher folder. Tap the
 bottom-screen tab labels or use L/R to switch between Browse, Download, and
-Queue.
+Queue. Profile images are cached under
+`/3ds/GH-App-Store/avatars/`; during catalog loading, only missing or invalid
+cached images are downloaded. The current page's cached icons are loaded as
+needed as you browse.
 
 ## Build the 3DS app
 

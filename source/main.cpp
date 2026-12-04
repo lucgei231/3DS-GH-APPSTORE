@@ -235,6 +235,9 @@ std::string statusMessage = "Press X to refresh the catalog.";
 float downloadProgress = 0.0f;
 bool catalogLoading = false;
 bool networkReady = false;
+bool avatarCaching = false;
+size_t avatarCacheChecked = 0;
+size_t avatarCacheTotal = 0;
 
 const u32 kBackground = C2D_Color32(13, 21, 34, 255);
 const u32 kPanel = C2D_Color32(25, 37, 54, 255);
@@ -315,7 +318,10 @@ void drawTopScreen() {
 	drawPanel(0, 0, 400, 7, kAccent);
 	if (activeTab == Browse) {
 		drawText("GH  /  APP STORE", 12, 12, 0.40f, kText);
-		if (!searchQuery.empty())
+		if (avatarCaching)
+			drawText("ICONS " + std::to_string(avatarCacheChecked) + "/" +
+			         std::to_string(avatarCacheTotal), 268, 15, 0.27f, kAccent);
+		else if (!searchQuery.empty())
 			drawText(("SEARCH: " + searchQuery).substr(0, 30), 205, 15, 0.28f, kAccent);
 		else
 			drawText("Y  SEARCH", 320, 15, 0.28f, kMuted);
@@ -604,13 +610,14 @@ bool downloadString(const std::string &url, std::string &out) {
 	return performHttp(url, NULL, &out, "Catalog");
 }
 
-bool downloadFile(const std::string &url, const std::string &path) {
+bool downloadFile(const std::string &url, const std::string &path,
+                  const std::string &label = "Downloading") {
 	FILE *file = fopen(path.c_str(), "wb");
 	if (!file) {
 		setStatus("Could not create the download file on SD.");
 		return false;
 	}
-	bool success = performHttp(url, file, NULL, "Downloading");
+	bool success = performHttp(url, file, NULL, label);
 	if (fclose(file) != 0) {
 		setStatus("Could not finish writing to the SD card.");
 		success = false;
@@ -689,10 +696,7 @@ bool loadAvatarImage(App &app, const std::string &path) {
 	return true;
 }
 
-bool loadAvatar(App &app) {
-	if (app.avatarLoaded) return true;
-	if (app.avatar.empty()) return false;
-
+std::string avatarCachePath(const App &app) {
 	const std::string slug = safeComponent(app.slug);
 	char folder[384];
 	snprintf(folder, sizeof(folder), "%s/avatars", kAppRoot);
@@ -700,15 +704,70 @@ bool loadAvatar(App &app) {
 	mkdir(folder, 0777);
 	char path[512];
 	snprintf(path, sizeof(path), "%s/%s.png", folder, slug.c_str());
-	if (loadAvatarImage(app, path)) return true;
-	remove(path);
+	return path;
+}
+
+bool validCachedAvatar(const std::string &path) {
+	png_image image;
+	memset(&image, 0, sizeof(image));
+	image.version = PNG_IMAGE_VERSION;
+	if (!png_image_begin_read_from_file(&image, path.c_str())) {
+		png_image_free(&image);
+		return false;
+	}
+	if (!image.width || !image.height || image.width > 256 || image.height > 256) {
+		png_image_free(&image);
+		return false;
+	}
+	image.format = PNG_FORMAT_RGBA;
+	std::vector<u8> decoded(PNG_IMAGE_SIZE(image));
+	const bool valid = png_image_finish_read(&image, NULL, decoded.data(), 0, NULL) != 0;
+	png_image_free(&image);
+	return valid;
+}
+
+bool cacheAvatar(App &app) {
+	if (app.avatar.empty()) return false;
+	const std::string path = avatarCachePath(app);
+	if (validCachedAvatar(path)) return true;
+	remove(path.c_str());
 
 	std::string url = app.avatar;
 	url += url.find('?') == std::string::npos ? "?s=64" : "&s=64";
-	if (!downloadFile(url, path)) return false;
-	if (loadAvatarImage(app, path)) return true;
-	remove(path);
+	if (!downloadFile(url, path, "Profile icon")) return false;
+	if (validCachedAvatar(path)) return true;
+	remove(path.c_str());
 	return false;
+}
+
+bool loadAvatar(App &app) {
+	if (app.avatarLoaded) return true;
+	const std::string path = avatarCachePath(app);
+	if (loadAvatarImage(app, path)) return true;
+	remove(path.c_str());
+	return false;
+}
+
+void cacheCatalogAvatars() {
+	avatarCaching = true;
+	avatarCacheChecked = 0;
+	avatarCacheTotal = apps.size();
+	size_t failed = 0;
+	for (size_t i = 0; i < apps.size(); ++i) {
+		if (!cacheAvatar(apps[i])) ++failed;
+		++avatarCacheChecked;
+		if (avatarCacheChecked % 8 == 0 || avatarCacheChecked == avatarCacheTotal)
+			draw();
+	}
+	avatarCaching = false;
+	avatarCacheTotal = 0;
+	avatarCacheChecked = 0;
+	if (failed) {
+		char message[96];
+		snprintf(message, sizeof(message), "Catalog loaded; %lu profile icons failed.",
+		         static_cast<unsigned long>(failed));
+		setStatus(message);
+	}
 }
 
 void loadVisibleAvatars() {
@@ -838,6 +897,7 @@ void loadCatalog() {
 	         static_cast<unsigned long>(apps.size()));
 	setStatus(message);
 	activeTab = Browse;
+	cacheCatalogAvatars();
 	loadVisibleAvatars();
 	draw();
 }
