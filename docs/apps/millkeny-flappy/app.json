@@ -1,0 +1,39 @@
+{
+  "slug": "millkeny-flappy",
+  "name": "flappy",
+  "owner": "MillKeny",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/102876334?v=4",
+  "description": "Flappy Bird for Nintendo 3DS. With Vertical Orientation. Homebrew",
+  "html_url": "https://github.com/MillKeny/flappy",
+  "stars": 8,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "devkitpro",
+    "flappy-bird",
+    "game",
+    "homebrew",
+    "nintendo",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "v1.1",
+    "published_at": "2025-06-29T15:10:21Z",
+    "html_url": "https://github.com/MillKeny/flappy/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "flappy.3dsx",
+      "format": "3dsx",
+      "size": 492020,
+      "download_url": "https://github.com/MillKeny/flappy/releases/download/v1.1/flappy.3dsx"
+    },
+    {
+      "name": "flappy.cia",
+      "format": "cia",
+      "size": 668608,
+      "download_url": "https://github.com/MillKeny/flappy/releases/download/v1.1/flappy.cia"
+    }
+  ]
+}

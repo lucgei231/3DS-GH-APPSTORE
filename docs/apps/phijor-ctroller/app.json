@@ -1,0 +1,29 @@
+{
+  "slug": "phijor-ctroller",
+  "name": "ctroller",
+  "owner": "phijor",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/10487782?v=4",
+  "description": "Use your 3DS as a gamepad on linux",
+  "html_url": "https://github.com/phijor/ctroller",
+  "stars": 47,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "linux",
+    "uinput"
+  ],
+  "release": {
+    "tag_name": "0.4.0",
+    "name": "0.4.0: Virtual device rework and gyroscope support",
+    "published_at": "2016-06-15T19:03:12Z",
+    "html_url": "https://github.com/phijor/ctroller/releases/tag/0.4.0"
+  },
+  "assets": [
+    {
+      "name": "ctroller.cia",
+      "format": "cia",
+      "size": 620992,
+      "download_url": "https://github.com/phijor/ctroller/releases/download/0.4.0/ctroller.cia"
+    }
+  ]
+}

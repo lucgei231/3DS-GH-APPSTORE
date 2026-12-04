@@ -1,0 +1,51 @@
+{
+  "slug": "strrationalism-cpymo",
+  "name": "CPyMO",
+  "owner": "Strrationalism",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36921849?v=4",
+  "description": "PyMO AVG Game Engine implemention in C.",
+  "html_url": "https://github.com/Strrationalism/CPyMO",
+  "stars": 156,
+  "topics": [
+    "3ds-homebrew",
+    "android",
+    "android-app",
+    "c",
+    "cross-platform",
+    "emscripten",
+    "galgame",
+    "linux",
+    "macos",
+    "nintendo-3ds",
+    "nintendo-switch",
+    "psp",
+    "psp-homebrew",
+    "psvita",
+    "psvita-homebrew",
+    "switch-homebrew",
+    "uwp",
+    "visual-novel-engine",
+    "wasm",
+    "windows-desktop"
+  ],
+  "release": {
+    "tag_name": "v1.1.9",
+    "name": "CPyMO Aria v1.1.9",
+    "published_at": "2023-08-14T15:24:56Z",
+    "html_url": "https://github.com/Strrationalism/CPyMO/releases/tag/v1.1.9"
+  },
+  "assets": [
+    {
+      "name": "CPyMO.for.Nintendo.3DS.3dsx",
+      "format": "3dsx",
+      "size": 15045848,
+      "download_url": "https://github.com/Strrationalism/CPyMO/releases/download/v1.1.9/CPyMO.for.Nintendo.3DS.3dsx"
+    },
+    {
+      "name": "CPyMO.for.Nintendo.3DS.cia",
+      "format": "cia",
+      "size": 11281344,
+      "download_url": "https://github.com/Strrationalism/CPyMO/releases/download/v1.1.9/CPyMO.for.Nintendo.3DS.cia"
+    }
+  ]
+}

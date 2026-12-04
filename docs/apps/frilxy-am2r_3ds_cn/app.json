@@ -1,0 +1,31 @@
+{
+  "slug": "frilxy-am2r_3ds_cn",
+  "name": "AM2R_3DS_CN",
+  "owner": "frilxy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/41298432?v=4",
+  "description": "AM2R 的 New 3DS 中文整合版：完整汉化、下屏实时地图与画面模式适配，需自备游戏数据",
+  "html_url": "https://github.com/frilxy/AM2R_3DS_CN",
+  "stars": 5,
+  "topics": [
+    "3ds",
+    "am2r",
+    "chinese",
+    "homebrew",
+    "metroid",
+    "new3ds"
+  ],
+  "release": {
+    "tag_name": "v0.3.15",
+    "name": "v0.3.15",
+    "published_at": "2026-11-15T03:36:16Z",
+    "html_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/tag/v0.3.15"
+  },
+  "assets": [
+    {
+      "name": "am2r-v0.3.15.cia",
+      "format": "cia",
+      "size": 1287104,
+      "download_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/download/v0.3.15/am2r-v0.3.15.cia"
+    }
+  ]
+}

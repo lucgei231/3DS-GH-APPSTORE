@@ -1,0 +1,29 @@
+{
+  "slug": "wiidatabase-power-off-cartridge-slot",
+  "name": "Power-Off-Cartridge-Slot",
+  "owner": "WiiDatabase",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/10657618?v=4",
+  "description": "Dis- and enables the 3DS Cartridge Slot. Obsolete, use Rosalina Menu instead",
+  "html_url": "https://github.com/WiiDatabase/Power-Off-Cartridge-Slot",
+  "stars": 5,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cartridge",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "v1.0",
+    "published_at": "2019-03-23T12:23:46Z",
+    "html_url": "https://github.com/WiiDatabase/Power-Off-Cartridge-Slot/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "Power-Off-Cartridge-Slot.3dsx",
+      "format": "3dsx",
+      "size": 182028,
+      "download_url": "https://github.com/WiiDatabase/Power-Off-Cartridge-Slot/releases/download/v1.0/Power-Off-Cartridge-Slot.3dsx"
+    }
+  ]
+}

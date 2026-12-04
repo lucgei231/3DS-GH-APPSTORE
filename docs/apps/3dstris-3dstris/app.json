@@ -1,0 +1,45 @@
+{
+  "slug": "3dstris-3dstris",
+  "name": "3DStris",
+  "owner": "3DStris",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/57835559?v=4",
+  "description": "A Tetris clone for the 3DS",
+  "html_url": "https://github.com/3DStris/3DStris",
+  "stars": 36,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "citro2d",
+    "cmake",
+    "cpp",
+    "devkitpro",
+    "homebrew",
+    "homebrew-application",
+    "messagepack",
+    "mpack",
+    "pcg",
+    "pcg-random",
+    "tetris",
+    "tetris-game"
+  ],
+  "release": {
+    "tag_name": "v1.6.9",
+    "name": "1.6.9-f4d8a52",
+    "published_at": "2020-06-06T20:14:02Z",
+    "html_url": "https://github.com/3DStris/3DStris/releases/tag/v1.6.9"
+  },
+  "assets": [
+    {
+      "name": "3dstris-1.6.9-f4d8a52.3dsx",
+      "format": "3dsx",
+      "size": 471684,
+      "download_url": "https://github.com/3DStris/3DStris/releases/download/v1.6.9/3dstris-1.6.9-f4d8a52.3dsx"
+    },
+    {
+      "name": "3dstris-1.6.9-f4d8a52.cia",
+      "format": "cia",
+      "size": 492480,
+      "download_url": "https://github.com/3DStris/3DStris/releases/download/v1.6.9/3dstris-1.6.9-f4d8a52.cia"
+    }
+  ]
+}

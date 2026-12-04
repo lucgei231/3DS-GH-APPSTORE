@@ -1,0 +1,35 @@
+{
+  "slug": "tuxsh-twlsavetool",
+  "name": "TWLSaveTool",
+  "owner": "TuxSH",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1922548?v=4",
+  "description": "3DS homebrew app that allows you to read, write, and erase save files from NDS cartridges (2015-2016)",
+  "html_url": "https://github.com/TuxSH/TWLSaveTool",
+  "stars": 195,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "nds",
+    "save-files"
+  ],
+  "release": {
+    "tag_name": "v1.2.1",
+    "name": "TWLSaveTool v1.2.1",
+    "published_at": "2024-09-22T16:28:37Z",
+    "html_url": "https://github.com/TuxSH/TWLSaveTool/releases/tag/v1.2.1"
+  },
+  "assets": [
+    {
+      "name": "TWLSaveTool.3dsx",
+      "format": "3dsx",
+      "size": 176364,
+      "download_url": "https://github.com/TuxSH/TWLSaveTool/releases/download/v1.2.1/TWLSaveTool.3dsx"
+    },
+    {
+      "name": "TWLSaveTool.cia",
+      "format": "cia",
+      "size": 566720,
+      "download_url": "https://github.com/TuxSH/TWLSaveTool/releases/download/v1.2.1/TWLSaveTool.cia"
+    }
+  ]
+}

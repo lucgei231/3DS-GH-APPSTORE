@@ -1,0 +1,33 @@
+{
+  "slug": "noirscape-dses",
+  "name": "dses",
+  "owner": "noirscape",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/13433513?v=4",
+  "description": "Dead Simple Eula Set",
+  "html_url": "https://github.com/noirscape/dses",
+  "stars": 74,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "v1.2.0",
+    "published_at": "2024-10-21T22:48:56Z",
+    "html_url": "https://github.com/noirscape/dses/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "DSES.3dsx",
+      "format": "3dsx",
+      "size": 123248,
+      "download_url": "https://github.com/noirscape/dses/releases/download/v1.2.0/DSES.3dsx"
+    },
+    {
+      "name": "DSES.cia",
+      "format": "cia",
+      "size": 499648,
+      "download_url": "https://github.com/noirscape/dses/releases/download/v1.2.0/DSES.cia"
+    }
+  ]
+}

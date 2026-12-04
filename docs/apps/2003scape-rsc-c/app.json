@@ -1,0 +1,42 @@
+{
+  "slug": "2003scape-rsc-c",
+  "name": "rsc-c",
+  "owner": "2003scape",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/56179259?v=4",
+  "description": "🍫 runescape classic client ported to C",
+  "html_url": "https://github.com/2003scape/rsc-c",
+  "stars": 138,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c-game",
+    "decompilation",
+    "nintendo",
+    "rsc",
+    "runescape",
+    "sdl2",
+    "switch-homebrew",
+    "wii",
+    "wii-homebrew"
+  ],
+  "release": {
+    "tag_name": "mudclient177-rev1",
+    "name": "mudclient177-rev1",
+    "published_at": "2022-04-01T04:16:20Z",
+    "html_url": "https://github.com/2003scape/rsc-c/releases/tag/mudclient177-rev1"
+  },
+  "assets": [
+    {
+      "name": "mudclient177.3dsx",
+      "format": "3dsx",
+      "size": 3064036,
+      "download_url": "https://github.com/2003scape/rsc-c/releases/download/mudclient177-rev1/mudclient177.3dsx"
+    },
+    {
+      "name": "mudclient177.cia",
+      "format": "cia",
+      "size": 2520000,
+      "download_url": "https://github.com/2003scape/rsc-c/releases/download/mudclient177-rev1/mudclient177.cia"
+    }
+  ]
+}

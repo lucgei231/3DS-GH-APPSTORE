@@ -1,0 +1,34 @@
+{
+  "slug": "idkhan-balatro3ds",
+  "name": "Balatro3DS",
+  "owner": "idkhan",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
+  "description": "A fanmade Balatro clone for the 3DS",
+  "html_url": "https://github.com/idkhan/Balatro3DS",
+  "stars": 228,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "balatro"
+  ],
+  "release": {
+    "tag_name": "v2.0.7-base",
+    "name": "Version 2.0.7",
+    "published_at": "2026-11-20T21:43:28Z",
+    "html_url": "https://github.com/idkhan/Balatro3DS/releases/tag/v2.0.7-base"
+  },
+  "assets": [
+    {
+      "name": "Balatro.cia",
+      "format": "cia",
+      "size": 27919296,
+      "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro.cia"
+    },
+    {
+      "name": "Balatro3DS.3dsx",
+      "format": "3dsx",
+      "size": 17503349,
+      "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro3DS.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "freakybigfoot-fbf-3ds-servers",
+  "name": "fbf-3ds-servers",
+  "owner": "FreakyBigFoot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/17889009?v=4",
+  "description": "Self-hosted community game servers that bring 3DS online multiplayer back for multiple games (Final Fantasy Explorers, Fantasy Life, more) after the Nintendo Network shutdown. Runs on top of Pretendo. Unofficial, non-commercial, AGPL-3.0.",
+  "html_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers",
+  "stars": 6,
+  "topics": [
+    "3ds",
+    "final-fantasy-explorers",
+    "homebrew",
+    "nex",
+    "pretendo"
+  ],
+  "release": {
+    "tag_name": "v0.0.1",
+    "name": "FreakyBigFoot's Community Servers",
+    "published_at": "2026-08-28T00:23:56Z",
+    "html_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers/releases/tag/v0.0.1"
+  },
+  "assets": [
+    {
+      "name": "FreakyBigFootServers.cia",
+      "format": "cia",
+      "size": 263616,
+      "download_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers/releases/download/v0.0.1/FreakyBigFootServers.cia"
+    }
+  ]
+}

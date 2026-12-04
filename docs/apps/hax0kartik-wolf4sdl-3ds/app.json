@@ -1,0 +1,35 @@
+{
+  "slug": "hax0kartik-wolf4sdl-3ds",
+  "name": "wolf4sdl-3ds",
+  "owner": "hax0kartik",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
+  "description": "Wolf4SDL for 3ds",
+  "html_url": "https://github.com/hax0kartik/wolf4sdl-3ds",
+  "stars": 24,
+  "topics": [
+    "3ds",
+    "3ds-game",
+    "wolf4sdl",
+    "wolfenstein-3d"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "v1.0",
+    "published_at": "2020-10-06T15:39:10Z",
+    "html_url": "https://github.com/hax0kartik/wolf4sdl-3ds/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "wolf4sdl-shareware.3dsx",
+      "format": "3dsx",
+      "size": 2352120,
+      "download_url": "https://github.com/hax0kartik/wolf4sdl-3ds/releases/download/v1.0/wolf4sdl-shareware.3dsx"
+    },
+    {
+      "name": "wolf4sdl.3dsx",
+      "format": "3dsx",
+      "size": 2352968,
+      "download_url": "https://github.com/hax0kartik/wolf4sdl-3ds/releases/download/v1.0/wolf4sdl.3dsx"
+    }
+  ]
+}

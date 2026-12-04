@@ -1,0 +1,28 @@
+{
+  "slug": "jdriselvato-3ds-homebrew-development",
+  "name": "3DS-Homebrew-development",
+  "owner": "jdriselvato",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/950825?v=4",
+  "description": "My research for developing on the Nintendo 3DS",
+  "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development",
+  "stars": 69,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "nintendo"
+  ],
+  "release": {
+    "tag_name": "v0.0.1",
+    "name": "Lab day project build",
+    "published_at": "2022-11-16T18:20:00Z",
+    "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/tag/v0.0.1"
+  },
+  "assets": [
+    {
+      "name": "lab_day_project.cia",
+      "format": "cia",
+      "size": 168384,
+      "download_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/download/v0.0.1/lab_day_project.cia"
+    }
+  ]
+}

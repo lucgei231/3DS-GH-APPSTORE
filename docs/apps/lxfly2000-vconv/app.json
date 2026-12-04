@@ -1,0 +1,33 @@
+{
+  "slug": "lxfly2000-vconv",
+  "name": "VConV",
+  "owner": "lxfly2000",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/11847274?v=4",
+  "description": "Simulate Xbox controller inputs using your 3DS. Support Windows 10/11. (The development is over. Feel free to fork!)",
+  "html_url": "https://github.com/lxfly2000/VConV",
+  "stars": 17,
+  "topics": [
+    "3ds-homebrew",
+    "xbox-controller"
+  ],
+  "release": {
+    "tag_name": "Build-10",
+    "name": "Build-10",
+    "published_at": "2025-07-13T01:44:31Z",
+    "html_url": "https://github.com/lxfly2000/VConV/releases/tag/Build-10"
+  },
+  "assets": [
+    {
+      "name": "vconv.cia",
+      "format": "cia",
+      "size": 1708992,
+      "download_url": "https://github.com/lxfly2000/VConV/releases/download/Build-10/vconv.cia"
+    },
+    {
+      "name": "vconv3ds.3dsx",
+      "format": "3dsx",
+      "size": 1268400,
+      "download_url": "https://github.com/lxfly2000/VConV/releases/download/Build-10/vconv3ds.3dsx"
+    }
+  ]
+}

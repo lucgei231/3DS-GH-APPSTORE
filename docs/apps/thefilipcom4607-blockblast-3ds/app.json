@@ -1,0 +1,37 @@
+{
+  "slug": "thefilipcom4607-blockblast-3ds",
+  "name": "BlockBlast-3DS",
+  "owner": "TheFilipcom4607",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/121570139?v=4",
+  "description": "Block Blast on the Nintendo 3DS: a free homebrew game for Old and New 3DS and 2DS. Install the CIA by QR code in FBI, or run the 3DSX from the Homebrew Launcher.",
+  "html_url": "https://github.com/TheFilipcom4607/BlockBlast-3DS",
+  "stars": 5,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "block-blast",
+    "homebrew",
+    "nintendo-3ds",
+    "puzzle-game"
+  ],
+  "release": {
+    "tag_name": "V1.3",
+    "name": "BlockBlast3DS v1.3",
+    "published_at": "2026-07-27T13:18:04Z",
+    "html_url": "https://github.com/TheFilipcom4607/BlockBlast-3DS/releases/tag/V1.3"
+  },
+  "assets": [
+    {
+      "name": "blockblast.3dsx",
+      "format": "3dsx",
+      "size": 219124,
+      "download_url": "https://github.com/TheFilipcom4607/BlockBlast-3DS/releases/download/V1.3/blockblast.3dsx"
+    },
+    {
+      "name": "blockblast.cia",
+      "format": "cia",
+      "size": 607680,
+      "download_url": "https://github.com/TheFilipcom4607/BlockBlast-3DS/releases/download/V1.3/blockblast.cia"
+    }
+  ]
+}

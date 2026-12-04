@@ -1,0 +1,35 @@
+{
+  "slug": "ankushkun-3dsfm",
+  "name": "3dsFM",
+  "owner": "ankushKun",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
+  "description": "Your music, on your Nintendo 3DS: a Clearwater-styled music player for the SD card",
+  "html_url": "https://github.com/ankushKun/3dsFM",
+  "stars": 5,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "music-player",
+    "nintendo"
+  ],
+  "release": {
+    "tag_name": "v0.7.2",
+    "name": "3dsFM v0.7.2",
+    "published_at": "2026-10-13T04:41:26Z",
+    "html_url": "https://github.com/ankushKun/3dsFM/releases/tag/v0.7.2"
+  },
+  "assets": [
+    {
+      "name": "3dsFM.3dsx",
+      "format": "3dsx",
+      "size": 4532252,
+      "download_url": "https://github.com/ankushKun/3dsFM/releases/download/v0.7.2/3dsFM.3dsx"
+    },
+    {
+      "name": "3dsFM.cia",
+      "format": "cia",
+      "size": 4510656,
+      "download_url": "https://github.com/ankushKun/3dsFM/releases/download/v0.7.2/3dsFM.cia"
+    }
+  ]
+}

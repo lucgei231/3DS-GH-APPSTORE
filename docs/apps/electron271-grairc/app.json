@@ -1,0 +1,36 @@
+{
+  "slug": "electron271-grairc",
+  "name": "grairc",
+  "owner": "electron271",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66094410?v=4",
+  "description": "irc client for the 3ds",
+  "html_url": "https://github.com/electron271/grairc",
+  "stars": 6,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "rust",
+    "rust3ds"
+  ],
+  "release": {
+    "tag_name": "v0.2.0",
+    "name": "v0.2.0",
+    "published_at": "2026-01-13T23:08:57Z",
+    "html_url": "https://github.com/electron271/grairc/releases/tag/v0.2.0"
+  },
+  "assets": [
+    {
+      "name": "grairc.3dsx",
+      "format": "3dsx",
+      "size": 1974164,
+      "download_url": "https://github.com/electron271/grairc/releases/download/v0.2.0/grairc.3dsx"
+    },
+    {
+      "name": "grairc.cia",
+      "format": "cia",
+      "size": 1668032,
+      "download_url": "https://github.com/electron271/grairc/releases/download/v0.2.0/grairc.cia"
+    }
+  ]
+}

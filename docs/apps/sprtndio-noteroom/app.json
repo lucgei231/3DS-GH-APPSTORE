@@ -1,0 +1,41 @@
+{
+  "slug": "sprtndio-noteroom",
+  "name": "NoteRoom",
+  "owner": "SprtnDio",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/183821772?v=4",
+  "description": "NoteRoom is a real-time online 2D multiplayer world, 88x88 island builder, and dual-screen drawing messenger for the Nintendo 3DS. Features house interiors, fishing, minigames, spells, portals, and autonomous Vision-AI inhabitants.",
+  "html_url": "https://github.com/SprtnDio/NoteRoom",
+  "stars": 7,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c",
+    "chat",
+    "citro2d",
+    "drawing",
+    "messenger",
+    "multiplayer",
+    "nintendo-3ds",
+    "nintendo-3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v4.6",
+    "name": "🌟 NoteRoom v4.6 Alpha — 3D Layer Studio, Original Soundtrack Suite & Dark Storm Update",
+    "published_at": "2026-11-11T22:16:28Z",
+    "html_url": "https://github.com/SprtnDio/NoteRoom/releases/tag/v4.6"
+  },
+  "assets": [
+    {
+      "name": "NoteRoom.3dsx",
+      "format": "3dsx",
+      "size": 5176016,
+      "download_url": "https://github.com/SprtnDio/NoteRoom/releases/download/v4.6/NoteRoom.3dsx"
+    },
+    {
+      "name": "NoteRoom.cia",
+      "format": "cia",
+      "size": 5407680,
+      "download_url": "https://github.com/SprtnDio/NoteRoom/releases/download/v4.6/NoteRoom.cia"
+    }
+  ]
+}

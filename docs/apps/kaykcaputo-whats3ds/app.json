@@ -1,0 +1,51 @@
+{
+  "slug": "kaykcaputo-whats3ds",
+  "name": "Whats3DS",
+  "owner": "KaykCaputo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
+  "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
+  "html_url": "https://github.com/KaykCaputo/Whats3DS",
+  "stars": 26,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "arm",
+    "c",
+    "devkitarm",
+    "devkitpro",
+    "embedded",
+    "embedded-software",
+    "embedded-systems",
+    "golang",
+    "homebrew",
+    "nintendo-3ds",
+    "retrogaming",
+    "wasi",
+    "wasm",
+    "webassembly",
+    "whats3ds",
+    "whatsapp",
+    "whatsapp-client",
+    "whatsmeow"
+  ],
+  "release": {
+    "tag_name": "v0.1.6",
+    "name": "v0.1.6",
+    "published_at": "2026-12-04T11:29:26Z",
+    "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.6"
+  },
+  "assets": [
+    {
+      "name": "whats3ds.3dsx",
+      "format": "3dsx",
+      "size": 42985216,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.3dsx"
+    },
+    {
+      "name": "whats3ds.cia",
+      "format": "cia",
+      "size": 43099072,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.cia"
+    }
+  ]
+}

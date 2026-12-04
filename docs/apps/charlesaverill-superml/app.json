@@ -1,0 +1,41 @@
+{
+  "slug": "charlesaverill-superml",
+  "name": "SuperML",
+  "owner": "CharlesAverill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/46544495?v=4",
+  "description": "An interpreter and text editor for a subset of the Caml Programming Language for the Nintendo 3DS",
+  "html_url": "https://github.com/CharlesAverill/SuperML",
+  "stars": 6,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "caml",
+    "devkitarm",
+    "devkitpro",
+    "homebrew",
+    "interpreter",
+    "language",
+    "ocaml",
+    "parser"
+  ],
+  "release": {
+    "tag_name": "build-49",
+    "name": "SuperML build d42b0028d387d0a4ec7695feeb33fc6cf5eb1ea4",
+    "published_at": "2026-01-12T03:46:16Z",
+    "html_url": "https://github.com/CharlesAverill/SuperML/releases/tag/build-49"
+  },
+  "assets": [
+    {
+      "name": "SuperML.3dsx",
+      "format": "3dsx",
+      "size": 997164,
+      "download_url": "https://github.com/CharlesAverill/SuperML/releases/download/build-49/SuperML.3dsx"
+    },
+    {
+      "name": "SuperML.cia",
+      "format": "cia",
+      "size": 1205184,
+      "download_url": "https://github.com/CharlesAverill/SuperML/releases/download/build-49/SuperML.cia"
+    }
+  ]
+}

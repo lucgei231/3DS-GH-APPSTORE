@@ -1,0 +1,33 @@
+{
+  "slug": "deathbygin-pixeldungeon-3ds",
+  "name": "pixeldungeon-3ds",
+  "owner": "deathbygin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+  "description": "Vibe-coded Pixel Dungeon port for Nintendo 3DS",
+  "html_url": "https://github.com/deathbygin/pixeldungeon-3ds",
+  "stars": 17,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "release",
+    "name": "Pixel Dungeon 3DS 1.0-STABLE",
+    "published_at": "2026-11-06T01:34:21Z",
+    "html_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/tag/release"
+  },
+  "assets": [
+    {
+      "name": "PixelDungeon.3dsx",
+      "format": "3dsx",
+      "size": 5240496,
+      "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.3dsx"
+    },
+    {
+      "name": "PixelDungeon.cia",
+      "format": "cia",
+      "size": 4346816,
+      "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.cia"
+    }
+  ]
+}

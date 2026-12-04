@@ -1,0 +1,28 @@
+{
+  "slug": "gearmo3ds-noisecommander3dsdemo",
+  "name": "noisecommander3dsdemo",
+  "owner": "gearmo3ds",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/156527942?v=4",
+  "description": "Beat-making audio sequencer and DJ-tool for the Nintendo 3DS",
+  "html_url": "https://github.com/gearmo3ds/noisecommander3dsdemo",
+  "stars": 5,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "music-composition"
+  ],
+  "release": {
+    "tag_name": "0.1.11",
+    "name": "Last bugfixes before new GUI rewrite",
+    "published_at": "2026-05-28T06:41:02Z",
+    "html_url": "https://github.com/gearmo3ds/noisecommander3dsdemo/releases/tag/0.1.11"
+  },
+  "assets": [
+    {
+      "name": "noisecmdr-v0_1_11-demo.cia",
+      "format": "cia",
+      "size": 1237952,
+      "download_url": "https://github.com/gearmo3ds/noisecommander3dsdemo/releases/download/0.1.11/noisecmdr-v0_1_11-demo.cia"
+    }
+  ]
+}

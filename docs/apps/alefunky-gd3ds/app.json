@@ -1,0 +1,34 @@
+{
+  "slug": "alefunky-gd3ds",
+  "name": "gd3ds",
+  "owner": "AleFunky",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/55950650?v=4",
+  "description": "Geometry Dash for the 3DS",
+  "html_url": "https://github.com/AleFunky/gd3ds",
+  "stars": 166,
+  "topics": [
+    "3ds",
+    "geometry-dash",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "Geometry Dash 3DS 1.1",
+    "published_at": "2026-08-15T16:57:44Z",
+    "html_url": "https://github.com/AleFunky/gd3ds/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "GeometryDash3DS.3dsx",
+      "format": "3dsx",
+      "size": 26426080,
+      "download_url": "https://github.com/AleFunky/gd3ds/releases/download/v1.1/GeometryDash3DS.3dsx"
+    },
+    {
+      "name": "GeometryDash3DS.cia",
+      "format": "cia",
+      "size": 26616768,
+      "download_url": "https://github.com/AleFunky/gd3ds/releases/download/v1.1/GeometryDash3DS.cia"
+    }
+  ]
+}

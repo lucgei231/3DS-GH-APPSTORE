@@ -1,0 +1,28 @@
+{
+  "slug": "liamtrader43-tmn3ds",
+  "name": "TMN3DS",
+  "owner": "LiamTrader43",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
+  "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
+  "html_url": "https://github.com/LiamTrader43/TMN3DS",
+  "stars": 8,
+  "topics": [
+    "3ds-homebrew",
+    "port",
+    "tmnt"
+  ],
+  "release": {
+    "tag_name": "v1.0.2",
+    "name": "TMN3DS 1.0.2",
+    "published_at": "2026-12-03T21:54:45Z",
+    "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
+  },
+  "assets": [
+    {
+      "name": "TMN3DS.cia",
+      "format": "cia",
+      "size": 1348032,
+      "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
+    }
+  ]
+}

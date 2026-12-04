@@ -1,0 +1,34 @@
+{
+  "slug": "sweshelo-3dsskey",
+  "name": "3dsskey",
+  "owner": "sweshelo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/75022007?v=4",
+  "description": "[WIP] Misskey client for Nintendo 3DS",
+  "html_url": "https://github.com/sweshelo/3dsskey",
+  "stars": 7,
+  "topics": [
+    "3ds-homebrew",
+    "cpp",
+    "misskey-client"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "v0.1.0",
+    "published_at": "2023-02-14T13:25:18Z",
+    "html_url": "https://github.com/sweshelo/3dsskey/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "3dsskey.3dsx",
+      "format": "3dsx",
+      "size": 1500392,
+      "download_url": "https://github.com/sweshelo/3dsskey/releases/download/v0.1.0/3dsskey.3dsx"
+    },
+    {
+      "name": "3dsskey.cia",
+      "format": "cia",
+      "size": 1479616,
+      "download_url": "https://github.com/sweshelo/3dsskey/releases/download/v0.1.0/3dsskey.cia"
+    }
+  ]
+}

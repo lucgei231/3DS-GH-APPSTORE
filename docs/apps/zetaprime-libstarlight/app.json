@@ -1,0 +1,29 @@
+{
+  "slug": "zetaprime-libstarlight",
+  "name": "libstarlight",
+  "owner": "zetaPRIME",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6675194?v=4",
+  "description": "3DS Homebrew Application Framework",
+  "html_url": "https://github.com/zetaPRIME/libstarlight",
+  "stars": 33,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "ui"
+  ],
+  "release": {
+    "tag_name": "v0.5.0",
+    "name": "v0.5.0",
+    "published_at": "2017-03-17T11:31:37Z",
+    "html_url": "https://github.com/zetaPRIME/libstarlight/releases/tag/v0.5.0"
+  },
+  "assets": [
+    {
+      "name": "starlight-testbed.3dsx",
+      "format": "3dsx",
+      "size": 1419848,
+      "download_url": "https://github.com/zetaPRIME/libstarlight/releases/download/v0.5.0/starlight-testbed.3dsx"
+    }
+  ]
+}

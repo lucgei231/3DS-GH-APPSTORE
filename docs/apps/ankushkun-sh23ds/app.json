@@ -1,0 +1,51 @@
+{
+  "slug": "ankushkun-sh23ds",
+  "name": "sh23ds",
+  "owner": "ankushKun",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
+  "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
+  "html_url": "https://github.com/ankushKun/sh23ds",
+  "stars": 108,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "citro3d",
+    "devkitpro",
+    "game-engine",
+    "game-port",
+    "homebrew",
+    "horror-game",
+    "libctru",
+    "luma3ds",
+    "native-port",
+    "new-3ds",
+    "nintendo-3ds",
+    "pica200",
+    "retro-gaming",
+    "reverse-engineering",
+    "silent-hill",
+    "silent-hill-2",
+    "survival-horror"
+  ],
+  "release": {
+    "tag_name": "v0.3.0",
+    "name": "sh23ds v0.3.0",
+    "published_at": "2026-10-31T16:12:04Z",
+    "html_url": "https://github.com/ankushKun/sh23ds/releases/tag/v0.3.0"
+  },
+  "assets": [
+    {
+      "name": "sh23ds.3dsx",
+      "format": "3dsx",
+      "size": 1179860,
+      "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.3dsx"
+    },
+    {
+      "name": "sh23ds.cia",
+      "format": "cia",
+      "size": 1168320,
+      "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.cia"
+    }
+  ]
+}

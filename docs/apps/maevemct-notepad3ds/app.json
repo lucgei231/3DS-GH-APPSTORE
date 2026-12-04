@@ -1,0 +1,33 @@
+{
+  "slug": "maevemct-notepad3ds",
+  "name": "Notepad3DS",
+  "owner": "MaeveMcT",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/18317099?v=4",
+  "description": "Text editor for the Nintendo 3DS console",
+  "html_url": "https://github.com/MaeveMcT/Notepad3DS",
+  "stars": 39,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "1.1.2",
+    "name": "Notepad3DS",
+    "published_at": "2017-12-06T15:58:06Z",
+    "html_url": "https://github.com/MaeveMcT/Notepad3DS/releases/tag/1.1.2"
+  },
+  "assets": [
+    {
+      "name": "Notepad3DS.3dsx",
+      "format": "3dsx",
+      "size": 586076,
+      "download_url": "https://github.com/MaeveMcT/Notepad3DS/releases/download/1.1.2/Notepad3DS.3dsx"
+    },
+    {
+      "name": "Notepad3DS.cia",
+      "format": "cia",
+      "size": 433600,
+      "download_url": "https://github.com/MaeveMcT/Notepad3DS/releases/download/1.1.2/Notepad3DS.cia"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "dnasdw-sharedfonttool",
+  "name": "SharedFontTool",
+  "owner": "dnasdw",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2081018?v=4",
+  "description": "3DS SharedFontTool",
+  "html_url": "https://github.com/dnasdw/SharedFontTool",
+  "stars": 239,
+  "topics": [
+    "3ds",
+    "bcfnt",
+    "cfnt",
+    "ctr",
+    "dnasdw",
+    "enler",
+    "font",
+    "nintendo",
+    "shared",
+    "snake",
+    "tool"
+  ],
+  "release": {
+    "tag_name": "v3.1",
+    "name": "SharedFontTool v3.1",
+    "published_at": "2018-08-13T06:45:19Z",
+    "html_url": "https://github.com/dnasdw/SharedFontTool/releases/tag/v3.1"
+  },
+  "assets": [
+    {
+      "name": "SFontT.cia",
+      "format": "cia",
+      "size": 20689856,
+      "download_url": "https://github.com/dnasdw/SharedFontTool/releases/download/v3.1/SFontT.cia"
+    },
+    {
+      "name": "SFontT80.cia",
+      "format": "cia",
+      "size": 20689856,
+      "download_url": "https://github.com/dnasdw/SharedFontTool/releases/download/v3.1/SFontT80.cia"
+    }
+  ]
+}

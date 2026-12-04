@@ -1,0 +1,38 @@
+{
+  "slug": "saiitanaa-resharp3ds",
+  "name": "ReSharp3DS",
+  "owner": "saiitanaa",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/112180175?v=4",
+  "description": "Porting nanoCLR \"C#\" for Nintendo 3DS",
+  "html_url": "https://github.com/saiitanaa/ReSharp3DS",
+  "stars": 38,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "csharp",
+    "nanoclr",
+    "nanoframework",
+    "nintendo-3ds",
+    "resharp3ds"
+  ],
+  "release": {
+    "tag_name": "v2.3.6",
+    "name": "v2.3.6",
+    "published_at": "2026-10-20T14:21:06Z",
+    "html_url": "https://github.com/saiitanaa/ReSharp3DS/releases/tag/v2.3.6"
+  },
+  "assets": [
+    {
+      "name": "ReSharp3DS.3dsx",
+      "format": "3dsx",
+      "size": 324656,
+      "download_url": "https://github.com/saiitanaa/ReSharp3DS/releases/download/v2.3.6/ReSharp3DS.3dsx"
+    },
+    {
+      "name": "ReSharp3DS.cia",
+      "format": "cia",
+      "size": 608192,
+      "download_url": "https://github.com/saiitanaa/ReSharp3DS/releases/download/v2.3.6/ReSharp3DS.cia"
+    }
+  ]
+}

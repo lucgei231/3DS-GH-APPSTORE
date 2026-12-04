@@ -1,0 +1,33 @@
+{
+  "slug": "thegag96-3ds-scanline-offset-shader",
+  "name": "3ds-scanline-offset-shader",
+  "owner": "TheGag96",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2746019?v=4",
+  "description": "A 3DS homebrew example program that implements a scanline offset / hblank effect with a geometry shader.",
+  "html_url": "https://github.com/TheGag96/3ds-scanline-offset-shader",
+  "stars": 7,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c",
+    "citro2d",
+    "citro3d",
+    "devkitarm",
+    "devkitpro",
+    "libctru"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "3DS Homebrew Demo: Scanline Offset Shader - v1.0",
+    "published_at": "2022-04-19T00:11:37Z",
+    "html_url": "https://github.com/TheGag96/3ds-scanline-offset-shader/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "geoshader.3dsx",
+      "format": "3dsx",
+      "size": 241548,
+      "download_url": "https://github.com/TheGag96/3ds-scanline-offset-shader/releases/download/v1.0/geoshader.3dsx"
+    }
+  ]
+}
