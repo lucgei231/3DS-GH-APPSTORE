@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
 import json
 import os
 import shutil
@@ -19,16 +20,13 @@ DOCS = ROOT / "docs"
 APPS_DIR = DOCS / "apps"
 API = "https://api.github.com"
 TOPICS = ("3ds", "3ds-homebrew", "homebrew")
+PRIORITIZED_OWNER = "lucgei231"
 SEARCH_PAGE_SIZE = 100
 SEARCH_RESULT_LIMIT = 1_000
+SEARCH_START_DATE = date(2008, 1, 1)
 MAX_REPOSITORIES = 200
 RELEASE_CHECK_WORKERS = 8
 RELEASE_CHECK_BATCH_SIZE = 40
-MIN_CORE_REQUESTS = (
-    MAX_REPOSITORIES
-    + len(TOPICS) * (SEARCH_RESULT_LIMIT // SEARCH_PAGE_SIZE)
-    + 1
-)
 
 
 class GitHubApi:
@@ -36,7 +34,7 @@ class GitHubApi:
         self.token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
         self._last_search_request = 0.0
 
-    def get(self, url: str) -> dict[str, Any]:
+    def get(self, url: str) -> Any:
         if "/search/" in url:
             elapsed = time.monotonic() - self._last_search_request
             if elapsed < 2.1:
@@ -76,6 +74,8 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
         candidates = _search_topic_repositories(api, topic)
         for repo in candidates:
             repositories[repo["full_name"].lower()] = repo
+    for repo in _owner_repositories(api, PRIORITIZED_OWNER):
+        repositories.setdefault(repo["full_name"].lower(), repo)
     ranked = sorted(
         repositories.values(),
         key=lambda repo: (
@@ -83,14 +83,33 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
             repo["full_name"].lower(),
         ),
     )
-    return ranked[:MAX_REPOSITORIES]
+    return ranked
+
+
+def _owner_repositories(api: GitHubApi, owner: str) -> list[dict[str, Any]]:
+    repositories = []
+    page = 1
+    while True:
+        result = api.get(
+            f"{API}/users/{owner}/repos?type=public&sort=updated"
+            f"&per_page={SEARCH_PAGE_SIZE}&page={page}"
+        )
+        if not isinstance(result, list):
+            raise RuntimeError(f"GitHub API returned an invalid repository list for {owner}.")
+        repositories.extend(result)
+        if len(result) < SEARCH_PAGE_SIZE:
+            return repositories
+        page += 1
 
 
 def _search_topic_repositories(api: GitHubApi, topic: str) -> list[dict[str, Any]]:
-    def search_page(page: int) -> dict[str, Any]:
+    def search_page(page: int, date_range: tuple[date, date] | None = None) -> dict[str, Any]:
+        query = f"topic:{topic}"
+        if date_range:
+            query += f" created:{date_range[0].isoformat()}..{date_range[1].isoformat()}"
         query = urllib.parse.urlencode(
             {
-                "q": f"topic:{topic}",
+                "q": query,
                 "sort": "stars",
                 "order": "desc",
                 "per_page": SEARCH_PAGE_SIZE,
@@ -99,21 +118,34 @@ def _search_topic_repositories(api: GitHubApi, topic: str) -> list[dict[str, Any
         )
         return api.get(f"{API}/search/repositories?{query}")
 
-    result = search_page(1)
-    total_count = int(result.get("total_count", 0))
-    print(f"Searching topic '{topic}' ({total_count} repositories)...", flush=True)
-    repositories = list(result.get("items", []))
-    page_count = min(
-        (total_count + SEARCH_PAGE_SIZE - 1) // SEARCH_PAGE_SIZE,
-        SEARCH_RESULT_LIMIT // SEARCH_PAGE_SIZE,
-    )
-    for page in range(2, page_count + 1):
-        page_result = search_page(page)
-        items = page_result.get("items", [])
-        repositories.extend(items)
-        if len(items) < SEARCH_PAGE_SIZE:
-            break
-    return repositories
+    def search_range(date_range: tuple[date, date] | None = None) -> list[dict[str, Any]]:
+        result = search_page(1, date_range)
+        total_count = int(result.get("total_count", 0))
+        if date_range is None:
+            print(f"Searching topic '{topic}' ({total_count} repositories)...", flush=True)
+        if total_count > SEARCH_RESULT_LIMIT:
+            start, end = date_range or (SEARCH_START_DATE, date.today())
+            if start >= end:
+                raise RuntimeError(
+                    f"GitHub Search API returned more than {SEARCH_RESULT_LIMIT} "
+                    f"repositories for topic '{topic}' created on {start}."
+                )
+            midpoint = start + (end - start) // 2
+            return search_range((start, midpoint)) + search_range(
+                (midpoint + timedelta(days=1), end)
+            )
+
+        repositories = list(result.get("items", []))
+        page_count = (total_count + SEARCH_PAGE_SIZE - 1) // SEARCH_PAGE_SIZE
+        for page in range(2, page_count + 1):
+            page_result = search_page(page, date_range)
+            items = page_result.get("items", [])
+            repositories.extend(items)
+            if len(items) < SEARCH_PAGE_SIZE:
+                break
+        return repositories
+
+    return search_range()
 
 
 def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | None:
@@ -161,12 +193,14 @@ def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | N
     }
 
 
-def build_catalog(api: GitHubApi) -> dict[str, Any]:
+def build_catalog(
+    api: GitHubApi, candidates: list[dict[str, Any]] | None = None
+) -> dict[str, Any]:
     apps = []
-    candidates = repository_candidates(api)
+    if candidates is None:
+        candidates = repository_candidates(api)
     print(
-        f"Found {len(candidates)} of the top {MAX_REPOSITORIES} repositories; "
-        "checking latest releases.",
+        f"Found {len(candidates)} unique repositories; checking latest releases.",
         flush=True,
     )
     with ThreadPoolExecutor(max_workers=RELEASE_CHECK_WORKERS) as executor:
@@ -182,10 +216,18 @@ def build_catalog(api: GitHubApi) -> dict[str, Any]:
                 f"({len(apps)} qualifying apps found).",
                 flush=True,
             )
+    apps.sort(
+        key=lambda app: (
+            app["owner"].casefold() != PRIORITIZED_OWNER,
+            -app["stars"],
+            app["slug"],
+        )
+    )
+    apps = apps[:MAX_REPOSITORIES]
     return {
         "schema_version": 1,
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "source": "GitHub repository topics and latest releases",
+        "source": "GitHub repository topics, lucgei231 repositories, and latest releases",
         "apps": apps,
     }
 
@@ -228,14 +270,20 @@ def main() -> None:
         raise RuntimeError(
             "GitHub API token is not being accepted (core quota is unauthenticated)."
         )
-    if remaining < MIN_CORE_REQUESTS:
+    if remaining < 1:
         raise RuntimeError(
-            f"Only {remaining} GitHub API core requests remain; "
-            f"at least {MIN_CORE_REQUESTS} are required for the search and "
-            "release scan."
+            "No GitHub API core requests remain for the release scan."
         )
     print(f"GitHub API core quota: {remaining}/{limit} requests remaining.", flush=True)
-    catalog = build_catalog(api)
+    candidates = repository_candidates(api)
+    limits = api.get(f"{API}/rate_limit").get("resources", {}).get("core", {})
+    remaining = int(limits.get("remaining", 0))
+    if remaining < len(candidates):
+        raise RuntimeError(
+            f"Only {remaining} GitHub API core requests remain; "
+            f"{len(candidates)} are required to check every candidate release."
+        )
+    catalog = build_catalog(api, candidates)
     write_catalog(catalog)
     print(f"Wrote {len(catalog['apps'])} apps to docs/catalog.json and docs/apps/.", flush=True)
 

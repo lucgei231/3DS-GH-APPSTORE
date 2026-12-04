@@ -54,7 +54,11 @@ AccessControlInfo:
   AffinityMask            : 1
   Priority                : 16
   MaxCpu                  : 0x9E
-  HandleTableSize         : 0x200
+  SystemModeExt           : Legacy
+  CpuSpeed                : 804MHz
+  EnableL2Cache            : true
+  CanAccessCore2           : true
+  HandleTableSize          : 0x200
   DisableDebug            : false
   EnableForceDebug        : false
   CanWriteSharedPage      : true

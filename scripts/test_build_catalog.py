@@ -2,6 +2,7 @@ import io
 import os
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlparse
@@ -33,6 +34,8 @@ class FakeApi:
         ]
 
     def get(self, url):
+        if "/users/lucgei231/repos?" in url:
+            return []
         if "/search/repositories?" in url:
             if "page=1" in url:
                 topic = "3ds-homebrew" if "3ds-homebrew" in url else "homebrew"
@@ -59,22 +62,67 @@ class TopCandidatesSearchApi:
         self.pages = []
 
     def get(self, url):
+        if "/users/lucgei231/repos?" in url:
+            return [
+                {
+                    "full_name": "lucgei231/low-star-app",
+                    "stargazers_count": 0,
+                    "owner": {"login": "lucgei231"},
+                }
+            ]
         params = parse_qs(urlparse(url).query)
-        topic = params["q"][0].split(":", 1)[1]
+        query = params["q"][0]
+        topic = query.split(":", 1)[1].split()[0]
         page = int(params["page"][0])
-        self.pages.append((topic, page))
-        topic_rank = build_catalog.TOPICS.index(topic)
-        offset = (page - 1) * build_catalog.SEARCH_PAGE_SIZE
+        date_range = query.partition("created:")[2]
+        self.pages.append((topic, page, date_range))
+        if not date_range:
+            return {
+                "total_count": build_catalog.SEARCH_RESULT_LIMIT + 500,
+                "items": [],
+            }
         return {
-            "total_count": 1500,
+            "total_count": 150,
             "items": [
                 {
-                    "full_name": f"{topic}/app-{offset + index}",
-                    "stargazers_count": topic_rank * 1000 + 200 - offset - index,
+                    "full_name": f"{topic}/{date_range}-{(page - 1) * build_catalog.SEARCH_PAGE_SIZE + index}",
+                    "stargazers_count": build_catalog.TOPICS.index(topic) * 1000 + (page - 1) * build_catalog.SEARCH_PAGE_SIZE + index,
                 }
-                for index in range(build_catalog.SEARCH_PAGE_SIZE)
+                for index in range(
+                    min(
+                        build_catalog.SEARCH_PAGE_SIZE,
+                        150 - (page - 1) * build_catalog.SEARCH_PAGE_SIZE,
+                    )
+                )
             ],
         }
+
+
+class OwnerReleaseApi:
+    def get(self, url):
+        if url.endswith("/repos/lucgei231/qualifying/releases/latest"):
+            return {
+                "tag_name": "v1",
+                "assets": [
+                    {
+                        "name": "release.3dsx",
+                        "size": 1,
+                        "browser_download_url": "https://asset.test/release.3dsx",
+                    }
+                ],
+            }
+        if url.endswith("/repos/lucgei231/source-only/releases/latest"):
+            return {
+                "tag_name": "v1",
+                "assets": [
+                    {
+                        "name": "source.zip",
+                        "size": 1,
+                        "browser_download_url": "https://asset.test/source.zip",
+                    }
+                ],
+            }
+        raise build_catalog.NotFound(url)
 
 
 class CatalogTests(unittest.TestCase):
@@ -108,13 +156,14 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual([asset["format"] for asset in app["assets"]], ["cia", "3dsx"])
         self.assertEqual(app["stars"], 250)
 
-    def test_ranks_top_200_across_all_search_pages(self):
+    def test_searches_all_date_partitions_and_ranks_candidates(self):
         api = TopCandidatesSearchApi()
         repos = build_catalog.repository_candidates(api)
         self.assertEqual(
             len(repos),
-            build_catalog.MAX_REPOSITORIES,
+            len(build_catalog.TOPICS) * 300 + 1,
         )
+        self.assertIn("lucgei231/low-star-app", [repo["full_name"] for repo in repos])
         self.assertEqual(
             [repo["stargazers_count"] for repo in repos],
             sorted(
@@ -122,19 +171,88 @@ class CatalogTests(unittest.TestCase):
                 reverse=True,
             ),
         )
-        self.assertEqual(
-            api.pages,
-            [
-                (topic, page)
-                for topic in build_catalog.TOPICS
-                for page in range(
-                    1,
-                    build_catalog.SEARCH_RESULT_LIMIT
-                    // build_catalog.SEARCH_PAGE_SIZE
-                    + 1,
-                )
-            ],
+        today = date.today()
+        midpoint = build_catalog.SEARCH_START_DATE + (
+            today - build_catalog.SEARCH_START_DATE
+        ) // 2
+        date_ranges = (
+            "",
+            f"{build_catalog.SEARCH_START_DATE}..{midpoint}",
+            f"{midpoint + timedelta(days=1)}..{today}",
         )
+        expected_pages = []
+        for topic in build_catalog.TOPICS:
+            expected_pages.append((topic, 1, date_ranges[0]))
+            for date_range in date_ranges[1:]:
+                expected_pages.extend(
+                    (topic, page, date_range) for page in (1, 2)
+                )
+        self.assertEqual(api.pages, expected_pages)
+
+    def test_checks_every_candidate_but_limits_catalog_to_200_qualifying_apps(self):
+        candidates = [
+            {
+                "full_name": f"maker/app-{index}",
+                "stargazers_count": 1000 - index,
+                "owner": {"login": "maker"},
+            }
+            for index in range(250)
+        ]
+        candidates.append(
+            {
+                "full_name": "lucgei231/low-star-app",
+                "stargazers_count": 0,
+                "owner": {"login": "lucgei231"},
+            }
+        )
+        checked = []
+
+        def qualifying_app(_api, repo):
+            checked.append(repo["full_name"])
+            return {
+                "slug": repo["full_name"].replace("/", "-"),
+                "stars": repo["stargazers_count"],
+                "owner": repo["owner"]["login"],
+            }
+
+        with patch("build_catalog.app_from_release", side_effect=qualifying_app):
+            catalog = build_catalog.build_catalog(object(), candidates)
+
+        self.assertEqual(len(checked), 251)
+        self.assertEqual(len(catalog["apps"]), build_catalog.MAX_REPOSITORIES)
+        self.assertIn(
+            "lucgei231-low-star-app",
+            [app["slug"] for app in catalog["apps"]],
+        )
+        self.assertEqual(
+            sorted(
+                app["stars"]
+                for app in catalog["apps"]
+                if app["owner"] != build_catalog.PRIORITIZED_OWNER
+            ),
+            list(range(802, 1001)),
+        )
+
+    def test_owner_repositories_are_included_only_with_supported_release_assets(self):
+        candidates = [
+            {
+                "full_name": "lucgei231/qualifying",
+                "name": "qualifying",
+                "owner": {"login": "lucgei231", "avatar_url": ""},
+                "stargazers_count": 0,
+            },
+            {
+                "full_name": "lucgei231/source-only",
+                "name": "source-only",
+                "owner": {"login": "lucgei231", "avatar_url": ""},
+                "stargazers_count": 0,
+            },
+        ]
+
+        catalog = build_catalog.build_catalog(OwnerReleaseApi(), candidates)
+
+        self.assertEqual([app["slug"] for app in catalog["apps"]], ["lucgei231-qualifying"])
+        self.assertEqual(catalog["apps"][0]["assets"][0]["format"], "3dsx")
 
     def test_writes_catalog_and_per_app_json(self):
         catalog = build_catalog.build_catalog(FakeApi())
