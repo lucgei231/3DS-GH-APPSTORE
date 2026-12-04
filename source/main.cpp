@@ -337,7 +337,7 @@ void applyTheme() {
 		kPanelLight = C2D_Color32(57, 68, 80, 255);
 		kAccent = C2D_Color32(68, 190, 145, 255);
 		kGold = C2D_Color32(240, 190, 93, 255);
-		kText = C2D_Color32(236, 241, 246, 255);
+		kText = C2D_Color32(255, 255, 255, 255);
 		kMuted = C2D_Color32(167, 180, 193, 255);
 		kTrack = C2D_Color32(68, 78, 89, 255);
 	} else {
@@ -346,7 +346,7 @@ void applyTheme() {
 		kPanelLight = C2D_Color32(220, 232, 243, 255);
 		kAccent = C2D_Color32(22, 126, 91, 255);
 		kGold = C2D_Color32(139, 83, 0, 255);
-		kText = C2D_Color32(25, 39, 54, 255);
+		kText = C2D_Color32(0, 0, 0, 255);
 		kMuted = C2D_Color32(83, 101, 120, 255);
 		kTrack = C2D_Color32(202, 213, 224, 255);
 	}
@@ -403,15 +403,15 @@ u32 avatarColor(size_t index) {
 	return colors[index % (sizeof(colors) / sizeof(colors[0]))];
 }
 
-void drawText(const std::string &value, float x, float y, float scale, u32 color,
+void drawText(const std::string &value, float x, float y, float scale, u32,
               float wrapWidth = 0.0f) {
 	C2D_Text text;
 	if (!C2D_TextParse(&text, textBuffer, value.c_str())) return;
 	if (wrapWidth > 0.0f)
 		C2D_DrawText(&text, C2D_WithColor | C2D_WordWrap, x, y, 0.9f, scale, scale,
-		             color, wrapWidth);
+		             kText, wrapWidth);
 	else
-		C2D_DrawText(&text, C2D_WithColor, x, y, 0.9f, scale, scale, color);
+		C2D_DrawText(&text, C2D_WithColor, x, y, 0.9f, scale, scale, kText);
 }
 
 void drawPanel(float x, float y, float width, float height, u32 color) {
