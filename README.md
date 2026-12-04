@@ -27,7 +27,9 @@ the selection; the bottom screen shows the selected app's GitHub description
 and creator. Press Y to
 search app names, creators, repositories, and descriptions. Press A to open
 that app's release/download page, select a CIA or 3DSX, and press A to download
-and install it. CIA files are installed through the 3DS title installer;
+and install it. After starting a download, the app returns to Browse; transfer
+progress and cancellation remain available on the Queue tab. CIA files are
+installed through the 3DS title installer;
 3DSX files are copied to the `/3ds/` Homebrew Launcher folder. Tap the
 bottom-screen tab labels or use L/R to switch between Browse, Releases, Queue,
 and Settings. The Settings tab lets you choose light or dark mode; the choice

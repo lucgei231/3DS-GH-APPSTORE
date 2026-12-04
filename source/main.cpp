@@ -237,6 +237,7 @@ float downloadProgress = 0.0f;
 bool catalogLoading = false;
 bool networkReady = false;
 bool new3dsWorkersReady = false;
+bool searchRequested = false;
 struct DownloadRequest {
 	std::string url;
 	std::string path;
@@ -1535,7 +1536,7 @@ void queueSelectedAssetDownload() {
 	appDownloadRequest.progress = 0.0f;
 	appDownloadInProgress = true;
 	LightLock_Unlock(&downloadLock);
-	activeTab = Downloads;
+	activeTab = Browse;
 	setStatus("Downloading on New 3DS core 1...");
 	queueDownloadRequest(appDownloadRequest);
 }
@@ -1684,6 +1685,11 @@ int main() {
 			finishAvatarCacheIfReady();
 		}
 		finishAvatarPageLoadIfReady();
+		if (searchRequested && !catalogLoading && !avatarCacheFinalizePending &&
+		    !avatarPageLoadPending && !appDownloadInProgress) {
+			searchRequested = false;
+			searchCatalog();
+		}
 		if (appDownloadInProgress && activeTab == Downloads && (down & KEY_B)) {
 			LightLock_Lock(&downloadLock);
 			appDownloadRequest.cancelRequested = true;
@@ -1742,7 +1748,7 @@ int main() {
 					activeTab = Details;
 				}
 			}
-			if (down & KEY_Y) searchCatalog();
+			if (down & KEY_Y) searchRequested = true;
 		} else if (activeTab == Details) {
 			if (down & KEY_DOWN) {
 				if (selectedApp < visibleApps.size() &&
