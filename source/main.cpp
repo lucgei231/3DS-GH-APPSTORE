@@ -407,11 +407,12 @@ void drawText(const std::string &value, float x, float y, float scale, u32,
               float wrapWidth = 0.0f) {
 	C2D_Text text;
 	if (!C2D_TextParse(&text, textBuffer, value.c_str())) return;
-	if (wrapWidth > 0.0f)
-		C2D_DrawText(&text, C2D_WithColor | C2D_WordWrap, x, y, 0.9f, scale, scale,
-		             kText, wrapWidth);
-	else
-		C2D_DrawText(&text, C2D_WithColor, x, y, 0.9f, scale, scale, kText);
+	const u32 flags = wrapWidth > 0.0f
+		? C2D_WithColor | C2D_WordWrap : C2D_WithColor;
+	C2D_DrawText(&text, flags, x, y, 0.9f, scale, scale, kText,
+	             wrapWidth > 0.0f ? wrapWidth : 0.0f);
+	C2D_DrawText(&text, flags, x + 0.45f, y, 0.9f, scale, scale, kText,
+	             wrapWidth > 0.0f ? wrapWidth : 0.0f);
 }
 
 void drawPanel(float x, float y, float width, float height, u32 color) {
@@ -467,11 +468,6 @@ void drawTopScreen() {
 			                 std::to_string(cache.checked) + " / " +
 			                 std::to_string(cache.total) + " apps",
 			                 progress);
-			return;
-		}
-		if (avatarPageLoadPending) {
-			drawLoadingPanel("LOADING SAVED ICONS",
-			                 "Preparing the current app page", 0.5f);
 			return;
 		}
 		if (visibleApps.empty()) {
@@ -576,14 +572,6 @@ void drawBrowseScreen() {
 			progress += cache.transfer / static_cast<float>(cache.total);
 		if (progress > 0.0f)
 			drawPanelFront(22, 151, 276.0f * std::min(progress, 1.0f), 14, kAccent);
-		return;
-	}
-	if (avatarPageLoadPending) {
-		drawPanel(12, 57, 296, 165, kPanel);
-		drawText("LOADING SAVED ICONS", 35, 83, 0.36f, kAccent);
-		drawText("Preparing the current app page", 25, 120, 0.29f, kMuted);
-		drawPanel(22, 151, 276, 14, kTrack);
-		drawPanelFront(22, 151, 138, 14, kAccent);
 		return;
 	}
 	if (visibleApps.empty()) {
