@@ -236,17 +236,20 @@ float downloadProgress = 0.0f;
 bool catalogLoading = false;
 bool networkReady = false;
 bool avatarCaching = false;
+bool avatarDownloadActive = false;
+bool userCancelledDownload = false;
 size_t avatarCacheChecked = 0;
 size_t avatarCacheTotal = 0;
 
-const u32 kBackground = C2D_Color32(13, 21, 34, 255);
-const u32 kPanel = C2D_Color32(25, 37, 54, 255);
-const u32 kPanelLight = C2D_Color32(35, 51, 70, 255);
-const u32 kAccent = C2D_Color32(79, 220, 170, 255);
-const u32 kGold = C2D_Color32(255, 197, 91, 255);
-const u32 kText = C2D_Color32(243, 247, 252, 255);
-const u32 kMuted = C2D_Color32(151, 171, 190, 255);
-const u32 kTrack = C2D_Color32(53, 70, 88, 255);
+const u32 kBackground = C2D_Color32(241, 245, 249, 255);
+const u32 kPanel = C2D_Color32(255, 255, 255, 255);
+const u32 kPanelLight = C2D_Color32(220, 232, 243, 255);
+const u32 kAccent = C2D_Color32(22, 126, 91, 255);
+const u32 kGold = C2D_Color32(139, 83, 0, 255);
+const u32 kText = C2D_Color32(25, 39, 54, 255);
+const u32 kMuted = C2D_Color32(83, 101, 120, 255);
+const u32 kTrack = C2D_Color32(202, 213, 224, 255);
+const u32 kAvatarText = C2D_Color32(255, 255, 255, 255);
 
 void render();
 
@@ -300,6 +303,16 @@ void drawPanelFront(float x, float y, float width, float height, u32 color) {
 	C2D_DrawRectSolid(x, y, 0.8f, width, height, color);
 }
 
+void drawLoadingPanel(const std::string &title, const std::string &detail,
+                      float progress) {
+	drawPanel(18, 53, 364, 164, kPanel);
+	drawText(title, 47, 79, 0.42f, kAccent);
+	drawText(detail.substr(0, 42), 42, 111, 0.30f, kText);
+	drawPanel(42, 145, 316, 17, kTrack);
+	if (progress > 0.0f)
+		drawPanelFront(42, 145, 316.0f * std::min(progress, 1.0f), 17, kAccent);
+}
+
 void drawAvatar(App &app, size_t index, float x, float y, float size) {
 	if (app.avatarLoaded) {
 		C2D_Image image = {&app.avatarTexture, &app.avatarSubTexture};
@@ -309,7 +322,7 @@ void drawAvatar(App &app, size_t index, float x, float y, float size) {
 	}
 	C2D_DrawCircleSolid(x + size / 2, y + size / 2, 0.8f, size / 2, avatarColor(index));
 	std::string initials = app.owner.empty() ? "?" : app.owner.substr(0, 1);
-	drawText(initials, x + size * 0.34f, y + size * 0.27f, size * 0.018f, kText);
+	drawText(initials, x + size * 0.34f, y + size * 0.27f, size * 0.018f, kAvatarText);
 }
 
 void drawTopScreen() {
@@ -318,23 +331,34 @@ void drawTopScreen() {
 	drawPanel(0, 0, 400, 7, kAccent);
 	if (activeTab == Browse) {
 		drawText("GH  /  APP STORE", 12, 12, 0.40f, kText);
-		if (avatarCaching)
-			drawText("ICONS " + std::to_string(avatarCacheChecked) + "/" +
-			         std::to_string(avatarCacheTotal), 268, 15, 0.27f, kAccent);
-		else if (!searchQuery.empty())
+		if (!searchQuery.empty())
 			drawText(("SEARCH: " + searchQuery).substr(0, 30), 205, 15, 0.28f, kAccent);
 		else
 			drawText("Y  SEARCH", 320, 15, 0.28f, kMuted);
+		if (avatarCaching) {
+			float progress = avatarCacheTotal
+				? static_cast<float>(avatarCacheChecked) /
+				  static_cast<float>(avatarCacheTotal)
+				: 1.0f;
+			if (avatarCacheChecked < avatarCacheTotal)
+				progress += downloadProgress / static_cast<float>(avatarCacheTotal);
+			drawLoadingPanel(avatarDownloadActive ? "DOWNLOADING APP ICON"
+			                                      : "CHECKING ICON CACHE",
+			                 std::to_string(avatarCacheChecked) + " / " +
+			                 std::to_string(avatarCacheTotal) + " checked",
+			                 progress);
+			return;
+		}
 		if (visibleApps.empty()) {
-			drawPanel(14, 53, 372, 162, kPanel);
-			drawText(catalogLoading ? "LOADING THE CATALOG" : "NO APPS FOUND",
-			         42, 78, 0.48f, kAccent);
-			drawText(statusMessage.substr(0, 42), 42, 111, 0.32f, kText);
-			drawText(catalogLoading ? "PLEASE WAIT" : "Y  SEARCH    X  REFRESH",
-			         42, 154, 0.38f, kMuted);
-			drawPanel(42, 186, 316, 8, kTrack);
-			if (catalogLoading && downloadProgress > 0.0f)
-				drawPanelFront(42, 186, 316.0f * downloadProgress, 8, kAccent);
+			if (catalogLoading) {
+				drawLoadingPanel("FETCHING GITHUB CATALOG", statusMessage,
+				                 downloadProgress);
+			} else {
+				drawPanel(14, 53, 372, 162, kPanel);
+				drawText("NO APPS FOUND", 42, 78, 0.48f, kAccent);
+				drawText(statusMessage.substr(0, 42), 42, 111, 0.32f, kText);
+				drawText("Y  SEARCH    X  REFRESH", 42, 154, 0.38f, kMuted);
+			}
 			return;
 		}
 
@@ -351,9 +375,9 @@ void drawTopScreen() {
 			drawPanel(x, y, 75, 86, selected ? kPanelLight : kPanel);
 			if (selected) drawPanel(x, y, 75, 3, kAccent);
 			drawAvatar(app, appIndex, x + 14, y + 6, 48);
-			drawText(app.name.substr(0, 12), x + 3, y + 59, 0.27f,
-			         selected ? kText : kMuted);
-			drawText(app.owner.substr(0, 13), x + 3, y + 76, 0.23f, kGold);
+			drawText(app.name.substr(0, 10), x + 3, y + 58, 0.31f,
+			         kText);
+			drawText(app.owner.substr(0, 11), x + 3, y + 75, 0.27f, kGold);
 		}
 		drawText(std::to_string(pageStart + 1) + "-" +
 		         std::to_string(std::min(pageStart + 10, visibleApps.size())) + " / " +
@@ -397,6 +421,22 @@ void drawBottomTabs() {
 
 void drawBrowseScreen() {
 	drawBottomTabs();
+	if (avatarCaching) {
+		drawPanel(12, 57, 296, 165, kPanel);
+		drawText("PREPARING APP ICONS", 31, 83, 0.37f, kAccent);
+		drawText(std::to_string(avatarCacheChecked) + " / " +
+		         std::to_string(avatarCacheTotal) + " icons", 22, 120, 0.30f, kMuted);
+		drawPanel(22, 151, 276, 14, kTrack);
+		float progress = avatarCacheTotal
+			? static_cast<float>(avatarCacheChecked) /
+			  static_cast<float>(avatarCacheTotal)
+			: 1.0f;
+		if (avatarCacheChecked < avatarCacheTotal)
+			progress += downloadProgress / static_cast<float>(avatarCacheTotal);
+		if (progress > 0.0f)
+			drawPanelFront(22, 151, 276.0f * std::min(progress, 1.0f), 14, kAccent);
+		return;
+	}
 	if (visibleApps.empty()) {
 		drawPanel(12, 57, 296, 165, kPanel);
 		drawText(catalogLoading ? "FETCHING GITHUB CATALOG" : "NO MATCHING APPS",
@@ -436,7 +476,7 @@ void drawDetailsScreen() {
 		drawPanel(10, y, 300, 32, selected ? kPanelLight : kPanel);
 		drawPanel(17, y + 5, 43, 22, selected ? kAccent : kTrack);
 		drawText(app.assets[i].format == "cia" ? "CIA" : "3DSX",
-		         23, y + 11, 0.27f, selected ? kBackground : kText);
+		         23, y + 11, 0.27f, selected ? kAvatarText : kText);
 		drawText(app.assets[i].name.substr(0, 26), 68, y + 5, 0.30f, kText);
 		drawText(std::to_string(app.assets[i].size / 1024) + " KB",
 		         68, y + 18, 0.24f, kMuted);
@@ -458,6 +498,7 @@ void drawDownloadsScreen() {
 	drawText(statusMessage.substr(0, 39), 16, 137, 0.31f, kText);
 	for (size_t i = 0; i < downloadLog.size() && i < 3; ++i)
 		drawText(downloadLog[i].substr(0, 43), 16, 165.0f + i * 18.0f, 0.25f, kMuted);
+	drawText("B  CANCEL DOWNLOAD  /  RETURN TO BROWSE", 16, 218, 0.23f, kAccent);
 }
 
 void draw() {
@@ -494,10 +535,13 @@ struct HttpTransfer {
 	u64 received;
 	u64 lastUpdate;
 	bool hasUpdated;
+	bool cancellable;
+	bool cancelled;
 
-	HttpTransfer(FILE *output, std::string *buffer, const std::string &name)
+	HttpTransfer(FILE *output, std::string *buffer, const std::string &name,
+	             bool canCancel)
 		: file(output), memory(buffer), label(name), received(0), lastUpdate(0),
-		  hasUpdated(false) {}
+		  hasUpdated(false), cancellable(canCancel), cancelled(false) {}
 };
 
 size_t receiveHttpData(char *data, size_t size, size_t count, void *userData) {
@@ -525,6 +569,14 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 	(void)totalUpload;
 	(void)uploaded;
 	HttpTransfer *transfer = static_cast<HttpTransfer *>(userData);
+	if (transfer->cancellable) {
+		hidScanInput();
+		if (hidKeysHeld() & KEY_B) {
+			transfer->cancelled = true;
+			userCancelledDownload = true;
+			return 1;
+		}
+	}
 	if (downloaded >= 0) transfer->received = static_cast<u64>(downloaded);
 	downloadProgress = totalDownload > 0
 		? std::min(0.99f, static_cast<float>(transfer->received) /
@@ -550,7 +602,7 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 }
 
 bool performHttp(const std::string &url, FILE *file, std::string *memory,
-                 const std::string &label) {
+                 const std::string &label, bool cancellable = false) {
 	if (!networkReady) {
 		setStatus("The HTTPS network client is not available.");
 		return false;
@@ -560,7 +612,7 @@ bool performHttp(const std::string &url, FILE *file, std::string *memory,
 		setStatus("Could not create an HTTPS request.");
 		return false;
 	}
-	HttpTransfer transfer(file, memory, label);
+	HttpTransfer transfer(file, memory, label, cancellable);
 	curl_easy_setopt(curl, CURLOPT_URL, url.c_str());
 	curl_easy_setopt(curl, CURLOPT_USERAGENT, "GH-App-Store/1.0");
 	curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 1L);
@@ -583,6 +635,7 @@ bool performHttp(const std::string &url, FILE *file, std::string *memory,
 	long responseCode = 0;
 	curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &responseCode);
 	curl_easy_cleanup(curl);
+	if (transfer.cancelled) return false;
 	if (!transfer.failure.empty()) {
 		setStatus(transfer.failure);
 		return false;
@@ -611,13 +664,13 @@ bool downloadString(const std::string &url, std::string &out) {
 }
 
 bool downloadFile(const std::string &url, const std::string &path,
-                  const std::string &label = "Downloading") {
+                  const std::string &label = "Downloading", bool cancellable = false) {
 	FILE *file = fopen(path.c_str(), "wb");
 	if (!file) {
 		setStatus("Could not create the download file on SD.");
 		return false;
 	}
-	bool success = performHttp(url, file, NULL, label);
+	bool success = performHttp(url, file, NULL, label, cancellable);
 	if (fclose(file) != 0) {
 		setStatus("Could not finish writing to the SD card.");
 		success = false;
@@ -645,7 +698,7 @@ size_t mortonIndex8(size_t x, size_t y) {
 	return index;
 }
 
-bool loadAvatarImage(App &app, const std::string &path) {
+bool decodeAvatarPng(const std::string &path, std::vector<u8> &tiled) {
 	png_image image;
 	memset(&image, 0, sizeof(image));
 	image.version = PNG_IMAGE_VERSION;
@@ -667,7 +720,7 @@ bool loadAvatarImage(App &app, const std::string &path) {
 	const u32 sourceHeight = image.height;
 	png_image_free(&image);
 
-	std::vector<u8> tiled(kAvatarSize * kAvatarSize * 4);
+	tiled.resize(kAvatarSize * kAvatarSize * 4);
 	for (u32 y = 0; y < kAvatarSize; ++y) {
 		const u32 sourceY = y * sourceHeight / kAvatarSize;
 		for (u32 x = 0; x < kAvatarSize; ++x) {
@@ -681,10 +734,13 @@ bool loadAvatarImage(App &app, const std::string &path) {
 			tiled[target + 3] = decoded[source];
 		}
 	}
+	return true;
+}
 
+bool uploadAvatarTexture(App &app, const u8 *tiled) {
 	if (!C3D_TexInit(&app.avatarTexture, kAvatarSize, kAvatarSize, GPU_RGBA8))
 		return false;
-	C3D_TexUpload(&app.avatarTexture, tiled.data());
+	C3D_TexUpload(&app.avatarTexture, tiled);
 	C3D_TexFlush(&app.avatarTexture);
 	app.avatarSubTexture.width = kAvatarSize;
 	app.avatarSubTexture.height = kAvatarSize;
@@ -696,56 +752,116 @@ bool loadAvatarImage(App &app, const std::string &path) {
 	return true;
 }
 
-std::string avatarCachePath(const App &app) {
-	const std::string slug = safeComponent(app.slug);
+std::string avatarCachePathFor(const std::string &key) {
 	char folder[384];
 	snprintf(folder, sizeof(folder), "%s/avatars", kAppRoot);
 	mkdir("sdmc:/3ds/GH-App-Store", 0777);
 	mkdir(folder, 0777);
 	char path[512];
-	snprintf(path, sizeof(path), "%s/%s.png", folder, slug.c_str());
+	snprintf(path, sizeof(path), "%s/%s.png", folder, safeComponent(key).c_str());
 	return path;
 }
 
-bool validCachedAvatar(const std::string &path) {
-	png_image image;
-	memset(&image, 0, sizeof(image));
-	image.version = PNG_IMAGE_VERSION;
-	if (!png_image_begin_read_from_file(&image, path.c_str())) {
-		png_image_free(&image);
-		return false;
-	}
-	if (!image.width || !image.height || image.width > 256 || image.height > 256) {
-		png_image_free(&image);
-		return false;
-	}
-	image.format = PNG_FORMAT_RGBA;
-	std::vector<u8> decoded(PNG_IMAGE_SIZE(image));
-	const bool valid = png_image_finish_read(&image, NULL, decoded.data(), 0, NULL) != 0;
-	png_image_free(&image);
-	return valid;
+std::string avatarCachePath(const App &app) {
+	return avatarCachePathFor(app.owner.empty() ? app.slug : app.owner);
+}
+
+std::string legacyAvatarCachePath(const App &app) {
+	return avatarCachePathFor(app.slug);
+}
+
+std::string avatarTextureCachePath(const App &app) {
+	const std::string pngPath = avatarCachePath(app);
+	return pngPath.substr(0, pngPath.size() - 4) + ".rgba";
+}
+
+std::string avatarTextureCachePathFor(const std::string &pngPath) {
+	return pngPath.substr(0, pngPath.size() - 4) + ".rgba";
+}
+
+bool validAvatarTextureCache(const std::string &path) {
+	struct stat info;
+	return stat(path.c_str(), &info) == 0 && info.st_size >= 0 &&
+	       static_cast<unsigned long>(info.st_size) ==
+	           static_cast<unsigned long>(kAvatarSize * kAvatarSize * 4);
+}
+
+bool readAvatarTextureCache(const std::string &path, std::vector<u8> &tiled) {
+	if (!validAvatarTextureCache(path)) return false;
+	FILE *file = fopen(path.c_str(), "rb");
+	if (!file) return false;
+	tiled.resize(kAvatarSize * kAvatarSize * 4);
+	const bool read = fread(tiled.data(), 1, tiled.size(), file) == tiled.size();
+	const bool closed = fclose(file) == 0;
+	return read && closed;
+}
+
+bool writeAvatarTextureCache(const std::string &path, const std::vector<u8> &tiled) {
+	FILE *file = fopen(path.c_str(), "wb");
+	if (!file) return false;
+	const bool written = fwrite(tiled.data(), 1, tiled.size(), file) == tiled.size();
+	const bool closed = fclose(file) == 0;
+	if (!written || !closed) remove(path.c_str());
+	return written && closed;
 }
 
 bool cacheAvatar(App &app) {
 	if (app.avatar.empty()) return false;
-	const std::string path = avatarCachePath(app);
-	if (validCachedAvatar(path)) return true;
-	remove(path.c_str());
+	const std::string texturePath = avatarTextureCachePath(app);
+	if (validAvatarTextureCache(texturePath)) return true;
+	remove(texturePath.c_str());
+	const std::string legacyPath = legacyAvatarCachePath(app);
+	const std::string legacyTexturePath = avatarTextureCachePathFor(legacyPath);
+	std::vector<u8> tiled;
+	if (legacyTexturePath != texturePath &&
+	    readAvatarTextureCache(legacyTexturePath, tiled)) {
+		writeAvatarTextureCache(texturePath, tiled);
+		return true;
+	}
+	const std::string pngPath = avatarCachePath(app);
+	if (decodeAvatarPng(pngPath, tiled)) {
+		writeAvatarTextureCache(texturePath, tiled);
+		return true;
+	}
+	if (legacyPath != pngPath && decodeAvatarPng(legacyPath, tiled)) {
+		writeAvatarTextureCache(texturePath, tiled);
+		return true;
+	}
+	remove(pngPath.c_str());
 
 	std::string url = app.avatar;
 	url += url.find('?') == std::string::npos ? "?s=64" : "&s=64";
-	if (!downloadFile(url, path, "Profile icon")) return false;
-	if (validCachedAvatar(path)) return true;
-	remove(path.c_str());
-	return false;
+	avatarDownloadActive = true;
+	const bool downloaded = downloadFile(url, pngPath, "Profile icon");
+	avatarDownloadActive = false;
+	if (!downloaded) return false;
+	if (!decodeAvatarPng(pngPath, tiled)) {
+		remove(pngPath.c_str());
+		return false;
+	}
+	writeAvatarTextureCache(texturePath, tiled);
+	return true;
 }
 
 bool loadAvatar(App &app) {
 	if (app.avatarLoaded) return true;
-	const std::string path = avatarCachePath(app);
-	if (loadAvatarImage(app, path)) return true;
-	remove(path.c_str());
-	return false;
+	const std::string texturePath = avatarTextureCachePath(app);
+	std::vector<u8> tiled;
+	if (readAvatarTextureCache(texturePath, tiled))
+		return uploadAvatarTexture(app, tiled.data());
+	remove(texturePath.c_str());
+	const std::string legacyPath = legacyAvatarCachePath(app);
+	const std::string legacyTexturePath = avatarTextureCachePathFor(legacyPath);
+	if (legacyTexturePath != texturePath &&
+	    readAvatarTextureCache(legacyTexturePath, tiled)) {
+		writeAvatarTextureCache(texturePath, tiled);
+		return uploadAvatarTexture(app, tiled.data());
+	}
+	if (!decodeAvatarPng(avatarCachePath(app), tiled) &&
+	    (legacyPath == avatarCachePath(app) || !decodeAvatarPng(legacyPath, tiled)))
+		return false;
+	writeAvatarTextureCache(texturePath, tiled);
+	return uploadAvatarTexture(app, tiled.data());
 }
 
 void cacheCatalogAvatars() {
@@ -753,10 +869,13 @@ void cacheCatalogAvatars() {
 	avatarCacheChecked = 0;
 	avatarCacheTotal = apps.size();
 	size_t failed = 0;
+	downloadProgress = 0.0f;
+	draw();
 	for (size_t i = 0; i < apps.size(); ++i) {
 		if (!cacheAvatar(apps[i])) ++failed;
 		++avatarCacheChecked;
-		if (avatarCacheChecked % 8 == 0 || avatarCacheChecked == avatarCacheTotal)
+		downloadProgress = 0.0f;
+		if (avatarCacheChecked % 4 == 0 || avatarCacheChecked == avatarCacheTotal)
 			draw();
 	}
 	avatarCaching = false;
@@ -821,8 +940,9 @@ void applySearch() {
 }
 
 void searchCatalog() {
-	SwkbdState keyboard;
-	char input[128] = {0};
+	static SwkbdState keyboard;
+	static char input[128];
+	memset(input, 0, sizeof(input));
 	if (!searchQuery.empty())
 		strncpy(input, searchQuery.c_str(), sizeof(input) - 1);
 	swkbdInit(&keyboard, SWKBD_TYPE_NORMAL, 2, 48);
@@ -895,6 +1015,9 @@ void loadCatalog() {
 	char message[80];
 	snprintf(message, sizeof(message), "Loaded %lu homebrew releases.",
 	         static_cast<unsigned long>(apps.size()));
+	avatarCaching = true;
+	avatarCacheChecked = 0;
+	avatarCacheTotal = apps.size();
 	setStatus(message);
 	activeTab = Browse;
 	cacheCatalogAvatars();
@@ -967,7 +1090,7 @@ bool installAsset(const App &app, const Asset &asset) {
 	char target[768];
 	snprintf(target, sizeof(target), "%s/%s", folder, filename.c_str());
 	setStatus("Starting download...");
-	if (!downloadFile(asset.url, target)) return false;
+	if (!downloadFile(asset.url, target, "Downloading", true)) return false;
 	char message[128];
 	snprintf(message, sizeof(message), "Downloaded %s (%s).", filename.c_str(), asset.format.c_str());
 	setStatus(message);
@@ -1007,17 +1130,28 @@ bool installAsset(const App &app, const Asset &asset) {
 
 void installSelected(bool all) {
 	if (selectedApp >= visibleApps.size()) return;
+	userCancelledDownload = false;
 	activeTab = Downloads;
 	draw();
 	const App &app = apps[visibleApps[selectedApp]];
 	bool attempted = false;
+	bool cancelled = false;
 	for (size_t i = 0; i < app.assets.size(); ++i) {
 		if (all || i == selectedAsset) {
 			attempted = true;
-			if (!installAsset(app, app.assets[i]) && !all) break;
+			if (!installAsset(app, app.assets[i])) {
+				if (userCancelledDownload) cancelled = true;
+				if (!all || cancelled) break;
+			}
 		}
 	}
-	if (!attempted) setStatus("This release has no supported CIA or 3DSX files.");
+	if (cancelled) {
+		activeTab = Browse;
+		downloadProgress = 0.0f;
+		setStatus("Download canceled. Returned to Browse.");
+	} else if (!attempted) {
+		setStatus("This release has no supported CIA or 3DSX files.");
+	}
 }
 
 void changeTab(int direction) {

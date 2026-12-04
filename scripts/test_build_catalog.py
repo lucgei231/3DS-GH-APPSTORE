@@ -2,7 +2,6 @@ import io
 import os
 import tempfile
 import unittest
-from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlparse
@@ -55,19 +54,26 @@ class FakeApi:
         raise build_catalog.NotFound(url)
 
 
-class PartitionedSearchApi:
-    def get(self, url):
-        query = parse_qs(urlparse(url).query)["q"][0]
-        date_range = query.split("created:", 1)[1]
-        start, end = date_range.split("..")
-        today = datetime.now(timezone.utc).date().isoformat()
-        if start == build_catalog.REPOSITORY_SEARCH_START.isoformat() and end == today:
-            return {"total_count": build_catalog.SEARCH_RESULT_LIMIT + 1, "items": []}
+class TopCandidatesSearchApi:
+    def __init__(self):
+        self.pages = []
 
-        name = "older" if start == build_catalog.REPOSITORY_SEARCH_START.isoformat() else "newer"
+    def get(self, url):
+        params = parse_qs(urlparse(url).query)
+        topic = params["q"][0].split(":", 1)[1]
+        page = int(params["page"][0])
+        self.pages.append((topic, page))
+        topic_rank = build_catalog.TOPICS.index(topic)
+        offset = (page - 1) * build_catalog.SEARCH_PAGE_SIZE
         return {
-            "total_count": 1,
-            "items": [{"full_name": f"maker/{name}", "stargazers_count": 1}],
+            "total_count": 1500,
+            "items": [
+                {
+                    "full_name": f"{topic}/app-{offset + index}",
+                    "stargazers_count": topic_rank * 1000 + 200 - offset - index,
+                }
+                for index in range(build_catalog.SEARCH_PAGE_SIZE)
+            ],
         }
 
 
@@ -102,22 +108,32 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual([asset["format"] for asset in app["assets"]], ["cia", "3dsx"])
         self.assertEqual(app["stars"], 250)
 
-    def test_includes_all_qualifying_apps_past_previous_limit(self):
-        repos = [{"full_name": f"maker/app-{index}"} for index in range(125)]
-        with patch.object(build_catalog, "repository_candidates", return_value=repos), patch.object(
-            build_catalog,
-            "app_from_release",
-            side_effect=lambda api, repo: {"slug": repo["full_name"]},
-        ):
-            catalog = build_catalog.build_catalog(FakeApi())
-        self.assertEqual(len(catalog["apps"]), len(repos))
-
-    def test_search_splits_topic_queries_over_github_result_limit(self):
-        with patch.object(build_catalog, "TOPICS", ("3ds",)):
-            repos = build_catalog.repository_candidates(PartitionedSearchApi())
+    def test_ranks_top_200_across_all_search_pages(self):
+        api = TopCandidatesSearchApi()
+        repos = build_catalog.repository_candidates(api)
         self.assertEqual(
-            [repo["full_name"] for repo in repos],
-            ["maker/newer", "maker/older"],
+            len(repos),
+            build_catalog.MAX_REPOSITORIES,
+        )
+        self.assertEqual(
+            [repo["stargazers_count"] for repo in repos],
+            sorted(
+                (repo["stargazers_count"] for repo in repos),
+                reverse=True,
+            ),
+        )
+        self.assertEqual(
+            api.pages,
+            [
+                (topic, page)
+                for topic in build_catalog.TOPICS
+                for page in range(
+                    1,
+                    build_catalog.SEARCH_RESULT_LIMIT
+                    // build_catalog.SEARCH_PAGE_SIZE
+                    + 1,
+                )
+            ],
         )
 
     def test_writes_catalog_and_per_app_json(self):
@@ -129,7 +145,11 @@ class CatalogTests(unittest.TestCase):
             ):
                 build_catalog.write_catalog(catalog)
             self.assertTrue((docs / "catalog.json").is_file())
-            self.assertTrue((docs / "apps" / "maker-popular" / "app.json").is_file())
+            catalog_path = docs / "catalog.json"
+            app_path = docs / "apps" / "maker-popular" / "app.json"
+            self.assertTrue(app_path.is_file())
+            self.assertNotIn(b"\r", catalog_path.read_bytes())
+            self.assertNotIn(b"\r", app_path.read_bytes())
 
 
 if __name__ == "__main__":

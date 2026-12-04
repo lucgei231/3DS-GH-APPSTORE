@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timedelta, timezone
 import json
 import os
 import shutil
@@ -20,11 +19,16 @@ DOCS = ROOT / "docs"
 APPS_DIR = DOCS / "apps"
 API = "https://api.github.com"
 TOPICS = ("3ds", "3ds-homebrew", "homebrew")
-SEARCH_RESULT_LIMIT = 1000
 SEARCH_PAGE_SIZE = 100
-REPOSITORY_SEARCH_START = date(2008, 1, 1)
+SEARCH_RESULT_LIMIT = 1_000
+MAX_REPOSITORIES = 200
 RELEASE_CHECK_WORKERS = 8
 RELEASE_CHECK_BATCH_SIZE = 40
+MIN_CORE_REQUESTS = (
+    MAX_REPOSITORIES
+    + len(TOPICS) * (SEARCH_RESULT_LIMIT // SEARCH_PAGE_SIZE)
+    + 1
+)
 
 
 class GitHubApi:
@@ -44,7 +48,7 @@ class GitHubApi:
             "X-GitHub-Api-Version": "2022-11-28",
         }
         if self.token:
-            headers["Authorization"] = f"Bearer {self.token}"
+            headers["Authorization"] = "Bearer " + self.token
         request = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
@@ -68,67 +72,43 @@ class NotFound(Exception):
 
 def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
     repositories: dict[str, dict[str, Any]] = {}
-    search_end = datetime.now(timezone.utc).date()
     for topic in TOPICS:
-        candidates = _search_topic_repositories(
-            api, topic, REPOSITORY_SEARCH_START, search_end
-        )
+        candidates = _search_topic_repositories(api, topic)
         for repo in candidates:
             repositories[repo["full_name"].lower()] = repo
-    return sorted(
+    ranked = sorted(
         repositories.values(),
-        key=lambda repo: (-int(repo.get("stargazers_count", 0)), repo["full_name"].lower()),
+        key=lambda repo: (
+            -int(repo.get("stargazers_count", 0)),
+            repo["full_name"].lower(),
+        ),
     )
+    return ranked[:MAX_REPOSITORIES]
 
 
-def _search_topic_repositories(
-    api: GitHubApi, topic: str, start_date: date, end_date: date
-) -> list[dict[str, Any]]:
-    query = urllib.parse.urlencode(
-        {
-            "q": f"topic:{topic} created:{start_date.isoformat()}..{end_date.isoformat()}",
-            "sort": "stars",
-            "order": "desc",
-            "per_page": SEARCH_PAGE_SIZE,
-            "page": 1,
-        }
-    )
-    result = api.get(f"{API}/search/repositories?{query}")
-    total_count = int(result.get("total_count", 0))
-    print(
-        f"Searching topic '{topic}' created {start_date}..{end_date} "
-        f"({total_count} repositories)...",
-        flush=True,
-    )
-    if total_count > SEARCH_RESULT_LIMIT:
-        if start_date >= end_date:
-            raise RuntimeError(
-                f"GitHub search found more than {SEARCH_RESULT_LIMIT} repositories "
-                f"for topic '{topic}' created on {start_date}; cannot retrieve all results."
-            )
-        midpoint = start_date + (end_date - start_date) // 2
-        return _search_topic_repositories(
-            api, topic, start_date, midpoint
-        ) + _search_topic_repositories(
-            api, topic, midpoint + timedelta(days=1), end_date
+def _search_topic_repositories(api: GitHubApi, topic: str) -> list[dict[str, Any]]:
+    def search_page(page: int) -> dict[str, Any]:
+        query = urllib.parse.urlencode(
+            {
+                "q": f"topic:{topic}",
+                "sort": "stars",
+                "order": "desc",
+                "per_page": SEARCH_PAGE_SIZE,
+                "page": page,
+            }
         )
+        return api.get(f"{API}/search/repositories?{query}")
 
-    repositories = []
-    page_count = (total_count + SEARCH_PAGE_SIZE - 1) // SEARCH_PAGE_SIZE
-    for page in range(1, page_count + 1):
-        if page == 1:
-            page_result = result
-        else:
-            query = urllib.parse.urlencode(
-                {
-                    "q": f"topic:{topic} created:{start_date.isoformat()}..{end_date.isoformat()}",
-                    "sort": "stars",
-                    "order": "desc",
-                    "per_page": SEARCH_PAGE_SIZE,
-                    "page": page,
-                }
-            )
-            page_result = api.get(f"{API}/search/repositories?{query}")
+    result = search_page(1)
+    total_count = int(result.get("total_count", 0))
+    print(f"Searching topic '{topic}' ({total_count} repositories)...", flush=True)
+    repositories = list(result.get("items", []))
+    page_count = min(
+        (total_count + SEARCH_PAGE_SIZE - 1) // SEARCH_PAGE_SIZE,
+        SEARCH_RESULT_LIMIT // SEARCH_PAGE_SIZE,
+    )
+    for page in range(2, page_count + 1):
+        page_result = search_page(page)
         items = page_result.get("items", [])
         repositories.extend(items)
         if len(items) < SEARCH_PAGE_SIZE:
@@ -184,7 +164,11 @@ def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | N
 def build_catalog(api: GitHubApi) -> dict[str, Any]:
     apps = []
     candidates = repository_candidates(api)
-    print(f"Found {len(candidates)} unique repositories; checking latest releases.", flush=True)
+    print(
+        f"Found {len(candidates)} of the top {MAX_REPOSITORIES} repositories; "
+        "checking latest releases.",
+        flush=True,
+    )
     with ThreadPoolExecutor(max_workers=RELEASE_CHECK_WORKERS) as executor:
         for start in range(0, len(candidates), RELEASE_CHECK_BATCH_SIZE):
             batch = candidates[start : start + RELEASE_CHECK_BATCH_SIZE]
@@ -216,13 +200,17 @@ def write_catalog(catalog: dict[str, Any]) -> None:
         app_dir = APPS_DIR / slug
         app_dir.mkdir(parents=True, exist_ok=True)
         (app_dir / "app.json").write_text(
-            json.dumps(app, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+            json.dumps(app, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
         )
     for app_dir in APPS_DIR.iterdir():
         if app_dir.is_dir() and app_dir.name not in expected:
             shutil.rmtree(app_dir)
     (DOCS / "catalog.json").write_text(
-        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -239,6 +227,12 @@ def main() -> None:
     if limit <= 60:
         raise RuntimeError(
             "GitHub API token is not being accepted (core quota is unauthenticated)."
+        )
+    if remaining < MIN_CORE_REQUESTS:
+        raise RuntimeError(
+            f"Only {remaining} GitHub API core requests remain; "
+            f"at least {MIN_CORE_REQUESTS} are required for the search and "
+            "release scan."
         )
     print(f"GitHub API core quota: {remaining}/{limit} requests remaining.", flush=True)
     catalog = build_catalog(api)
