@@ -32,7 +32,7 @@ AccessControlInfo:
     - fs:USER
     - gsp::Gpu
     - hid:USER
-    - http:C
+    - soc:U
   SystemCallAccess:
     ControlMemory: 1
     QueryMemory: 2

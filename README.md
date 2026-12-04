@@ -14,9 +14,10 @@ the app's catalog API; it is not the user interface.
 - Downloads selected release assets to the SD card.
 - Installs CIA files through the 3DS AM title-install service after download.
 - Copies 3DSX files directly into `/3ds/` for Homebrew Launcher.
-- Uses the 3DS HTTP service for GitHub Pages and release downloads. HTTPS
-  certificate verification is disabled for compatibility with the console's
-  legacy TLS certificate store; use trusted networks when downloading files.
+- Uses the devkitPro libcurl port for GitHub Pages and release downloads,
+  because the 3DS system HTTP service cannot connect to servers requiring
+  modern TLS. Certificate-chain verification remains disabled for compatibility
+  with the console; use trusted networks when downloading files.
 
 The app's browse screen uses a five-column grid with GitHub profile avatars.
 Tap the bottom-screen tab labels or use L/R to switch between Browse, Details,
@@ -27,7 +28,8 @@ selected release.
 
 ## Build the 3DS app
 
-Install devkitPro with the 3DS development tools (`3ds-dev`), then run:
+Install devkitPro with the 3DS development tools (`3ds-dev`) and port libraries
+(`3ds-curl`), then run:
 
 ```sh
 make
@@ -48,7 +50,9 @@ the app's generated SMDH and can be installed from the 3DS.
 ## Catalog API and GitHub Pages
 
 The workflow runs once daily at midnight UTC to avoid unnecessary GitHub API
-requests. It searches the GitHub repository API for the three topic tags,
+requests. You can also start it on demand from the **Actions** tab by choosing
+**Build GitHub Pages catalog** and clicking **Run workflow**. It searches the
+GitHub repository API for the three topic tags,
 splits large topic searches into creation-date ranges to work around GitHub's
 1,000-result search cap, checks every candidate's latest release, and writes:
 

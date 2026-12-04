@@ -1,11 +1,13 @@
 #include <3ds.h>
 #include <citro2d.h>
+#include <curl/curl.h>
 
 #include <algorithm>
 #include <cctype>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <malloc.h>
 #include <string>
 #include <utility>
 #include <vector>
@@ -17,9 +19,7 @@ const char *kPagesRoot = "https://lucgei231.github.io/3DS-GH-APPSTORE/";
 const char *kAppRoot = "sdmc:/3ds/GH-App-Store";
 const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x1000;
-const u64 kHttpResponseTimeout = 30ULL * 1000 * 1000 * 1000;
-const u32 kHttpStateReadyToDownload = 0x8;
-const u32 kHttpStateFinished = 0xA;
+const u32 kSocBufferSize = 0x100000;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
@@ -223,6 +223,7 @@ size_t selectedAsset = 0;
 std::string statusMessage = "Press X to refresh the catalog.";
 float downloadProgress = 0.0f;
 bool catalogLoading = false;
+bool networkReady = false;
 
 const u32 kBackground = C2D_Color32(13, 21, 34, 255);
 const u32 kPanel = C2D_Color32(25, 37, 54, 255);
@@ -455,184 +456,120 @@ void setStatus(const std::string &message) {
 	render();
 }
 
-std::string absoluteRedirect(const std::string &base, const std::string &location) {
-	if (location.compare(0, 7, "http://") == 0 || location.compare(0, 8, "https://") == 0)
-		return location;
-	const size_t scheme = base.find("://");
-	if (scheme == std::string::npos) return location;
-	const size_t hostEnd = base.find('/', scheme + 3);
-	const std::string origin = hostEnd == std::string::npos ? base : base.substr(0, hostEnd);
-	if (!location.empty() && location[0] == '/') return origin + location;
-	const size_t pathEnd = base.rfind('/');
-	return (pathEnd == std::string::npos || pathEnd < scheme + 3 ? origin : base.substr(0, pathEnd + 1)) + location;
-}
+struct HttpTransfer {
+	FILE *file;
+	std::string *memory;
+	std::string label;
+	std::string failure;
+	u64 received;
+	u64 lastUpdate;
+	bool hasUpdated;
 
-Result getHttpRequestError(httpcContext &context, u32 &requestError) {
-	u32 *commandBuffer = getThreadCommandBuffer();
-	commandBuffer[0] = IPC_MakeHeader(0x7, 1, 0);
-	commandBuffer[1] = context.httphandle;
+	HttpTransfer(FILE *output, std::string *buffer, const std::string &name)
+		: file(output), memory(buffer), label(name), received(0), lastUpdate(0),
+		  hasUpdated(false) {}
+};
 
-	Result result = svcSendSyncRequest(context.servhandle);
-	if (R_FAILED(result)) return result;
-	requestError = commandBuffer[2];
-	return commandBuffer[1];
-}
-
-bool openHttp(const std::string &initialUrl, httpcContext &context, std::string &finalUrl) {
-	std::string url = initialUrl;
-	for (int redirects = 0; redirects <= 5; ++redirects) {
-		Result result = httpcOpenContext(&context, HTTPC_METHOD_GET, url.c_str(), 1);
-		if (R_FAILED(result)) {
-			char message[80];
-			snprintf(message, sizeof(message), "HTTP open failed: %08lX", static_cast<unsigned long>(result));
-			setStatus(message);
-			return false;
-		}
-		if (url.compare(0, 8, "https://") == 0) {
-			result = httpcSetSSLOpt(&context, SSLCOPT_DisableVerify);
-			if (R_FAILED(result)) {
-				httpcCloseContext(&context);
-				char message[80];
-				snprintf(message, sizeof(message), "HTTPS setup failed: %08lX",
-				         static_cast<unsigned long>(result));
-				setStatus(message);
-				return false;
-			}
-		}
-		httpcAddRequestHeaderField(&context, "User-Agent", "GH-App-Store/1.0");
-		result = httpcBeginRequest(&context);
-		if (R_FAILED(result)) {
-			httpcCloseContext(&context);
-			char message[80];
-			snprintf(message, sizeof(message), "HTTP request failed: %08lX", static_cast<unsigned long>(result));
-			setStatus(message);
-			return false;
-		}
-		const u64 requestStarted = osGetTime();
-		HTTPC_RequestStatus requestState;
-		u32 code = 0;
-		do {
-			result = httpcGetRequestState(&context, &requestState);
-			if (R_FAILED(result)) {
-				httpcCancelConnection(&context);
-				httpcCloseContext(&context);
-				char message[80];
-				snprintf(message, sizeof(message), "HTTP state failed: %08lX",
-				         static_cast<unsigned long>(result));
-				setStatus(message);
-				return false;
-			}
-			const u32 stateValue = static_cast<u32>(requestState);
-			if (stateValue >= kHttpStateReadyToDownload &&
-			    stateValue <= kHttpStateFinished) {
-				result = httpcGetResponseStatusCode(&context, &code);
-				if (R_SUCCEEDED(result)) break;
-				if (stateValue >= 9) {
-					u32 requestError = 0;
-					Result requestErrorResult = getHttpRequestError(context, requestError);
-					httpcCancelConnection(&context);
-					httpcCloseContext(&context);
-					char message[96];
-					if (R_SUCCEEDED(requestErrorResult))
-						snprintf(message, sizeof(message), "HTTP request error: %08lX",
-						         static_cast<unsigned long>(requestError));
-					else
-						snprintf(message, sizeof(message), "HTTP status failed: %08lX (%08lX)",
-						         static_cast<unsigned long>(result),
-						         static_cast<unsigned long>(requestErrorResult));
-					setStatus(message);
-					return false;
-				}
-			} else if (stateValue > kHttpStateFinished) {
-				httpcCancelConnection(&context);
-				httpcCloseContext(&context);
-				char message[80];
-				snprintf(message, sizeof(message), "Unexpected HTTP state: %lu",
-				         static_cast<unsigned long>(stateValue));
-				setStatus(message);
-				return false;
-			}
-			if (osGetTime() - requestStarted >= kHttpResponseTimeout / 1000000) {
-				httpcCancelConnection(&context);
-				httpcCloseContext(&context);
-				setStatus("Timed out waiting for the HTTP response.");
-				return false;
-			}
-			svcSleepThread(1000000);
-		} while (true);
-
-		if (code >= 300 && code <= 399) {
-			char location[2048];
-			result = httpcGetResponseHeader(&context, "Location", location, sizeof(location));
-			httpcCancelConnection(&context);
-			httpcCloseContext(&context);
-			if (R_FAILED(result) || redirects == 5) {
-				setStatus("The download redirect could not be followed.");
-				return false;
-			}
-			url = absoluteRedirect(url, location);
-			continue;
-		}
-		if (code < 200 || code >= 300) {
-			httpcCancelConnection(&context);
-			httpcCloseContext(&context);
-			char message[80];
-			snprintf(message, sizeof(message), "Server returned HTTP %lu.", static_cast<unsigned long>(code));
-			setStatus(message);
-			return false;
-		}
-		finalUrl = url;
-		return true;
+size_t receiveHttpData(char *data, size_t size, size_t count, void *userData) {
+	HttpTransfer *transfer = static_cast<HttpTransfer *>(userData);
+	if (size && count > static_cast<size_t>(-1) / size) return 0;
+	const size_t bytes = size * count;
+	if (transfer->file && fwrite(data, 1, bytes, transfer->file) != bytes) {
+		transfer->failure = "SD card write failed.";
+		return 0;
 	}
-	setStatus("Too many download redirects.");
-	return false;
+	if (transfer->memory) {
+		if (transfer->memory->size() > kCatalogLimit ||
+		    bytes > kCatalogLimit - transfer->memory->size()) {
+			transfer->failure = "Catalog is larger than the 3DS limit.";
+			return 0;
+		}
+		transfer->memory->append(data, bytes);
+	}
+	transfer->received += bytes;
+	return bytes;
 }
 
-bool receiveHttp(httpcContext &context, FILE *file, std::string *memory, const std::string &label) {
-	u8 buffer[kTransferChunk];
-	u32 reportedSize = 0;
-	httpcGetDownloadSizeState(&context, NULL, &reportedSize);
-	u64 received = 0;
-	Result result;
-	do {
-		u32 amount = 0;
-		result = httpcDownloadData(&context, buffer, sizeof(buffer), &amount);
-		if (amount) {
-			if (file && fwrite(buffer, 1, amount, file) != amount) {
-				setStatus("SD card write failed.");
-				return false;
-			}
-			if (memory) {
-				if (memory->size() + amount > kCatalogLimit) {
-					setStatus("Catalog is larger than the 3DS limit.");
-					return false;
-				}
-				memory->append(reinterpret_cast<const char *>(buffer), amount);
-			}
-			received += amount;
-			downloadProgress = reportedSize
-				? std::min(0.99f, static_cast<float>(received) / reportedSize)
-				: 0.1f + static_cast<float>((received / (1024 * 32)) % 8) * 0.1f;
-			static u64 lastUpdate = 0;
-			const u64 now = osGetTime();
-			if (now - lastUpdate >= 300 || received == amount) {
-				lastUpdate = now;
-				char progress[100];
-				if (reportedSize)
-					snprintf(progress, sizeof(progress), "%s %lu%% (%lu KB)", label.c_str(),
-					         static_cast<unsigned long>(received * 100 / reportedSize),
-					         static_cast<unsigned long>(received / 1024));
-				else
-					snprintf(progress, sizeof(progress), "%s %lu KB", label.c_str(),
-					         static_cast<unsigned long>(received / 1024));
-				statusMessage = progress;
-				draw();
-			}
-		}
-	} while (result == static_cast<Result>(HTTPC_RESULTCODE_DOWNLOADPENDING));
-	if (R_FAILED(result)) {
+int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t downloaded,
+                       curl_off_t totalUpload, curl_off_t uploaded) {
+	(void)totalUpload;
+	(void)uploaded;
+	HttpTransfer *transfer = static_cast<HttpTransfer *>(userData);
+	if (downloaded >= 0) transfer->received = static_cast<u64>(downloaded);
+	downloadProgress = totalDownload > 0
+		? std::min(0.99f, static_cast<float>(transfer->received) /
+		                 static_cast<float>(totalDownload))
+		: 0.1f + static_cast<float>((transfer->received / (1024 * 32)) % 8) * 0.1f;
+	const u64 now = osGetTime();
+	if (!transfer->hasUpdated || now - transfer->lastUpdate >= 300) {
+		transfer->lastUpdate = now;
+		transfer->hasUpdated = true;
+		char progress[100];
+		if (totalDownload > 0)
+			snprintf(progress, sizeof(progress), "%s %lu%% (%lu KB)", transfer->label.c_str(),
+			         static_cast<unsigned long>(transfer->received * 100 /
+			                                    static_cast<u64>(totalDownload)),
+			         static_cast<unsigned long>(transfer->received / 1024));
+		else
+			snprintf(progress, sizeof(progress), "%s %lu KB", transfer->label.c_str(),
+			         static_cast<unsigned long>(transfer->received / 1024));
+		statusMessage = progress;
+		draw();
+	}
+	return 0;
+}
+
+bool performHttp(const std::string &url, FILE *file, std::string *memory,
+                 const std::string &label) {
+	if (!networkReady) {
+		setStatus("The HTTPS network client is not available.");
+		return false;
+	}
+	CURL *curl = curl_easy_init();
+	if (!curl) {
+		setStatus("Could not create an HTTPS request.");
+		return false;
+	}
+	HttpTransfer transfer(file, memory, label);
+	curl_easy_setopt(curl, CURLOPT_URL, url.c_str());
+	curl_easy_setopt(curl, CURLOPT_USERAGENT, "GH-App-Store/1.0");
+	curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 1L);
+	curl_easy_setopt(curl, CURLOPT_MAXREDIRS, 8L);
+	curl_easy_setopt(curl, CURLOPT_PROTOCOLS_STR, "http,https");
+	curl_easy_setopt(curl, CURLOPT_REDIR_PROTOCOLS_STR, "http,https");
+	curl_easy_setopt(curl, CURLOPT_CONNECTTIMEOUT, 30L);
+	curl_easy_setopt(curl, CURLOPT_LOW_SPEED_LIMIT, 1L);
+	curl_easy_setopt(curl, CURLOPT_LOW_SPEED_TIME, 45L);
+	curl_easy_setopt(curl, CURLOPT_NOSIGNAL, 1L);
+	curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 0L);
+	curl_easy_setopt(curl, CURLOPT_SSL_VERIFYHOST, 2L);
+	curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, receiveHttpData);
+	curl_easy_setopt(curl, CURLOPT_WRITEDATA, &transfer);
+	curl_easy_setopt(curl, CURLOPT_NOPROGRESS, 0L);
+	curl_easy_setopt(curl, CURLOPT_XFERINFOFUNCTION, updateHttpProgress);
+	curl_easy_setopt(curl, CURLOPT_XFERINFODATA, &transfer);
+
+	const CURLcode result = curl_easy_perform(curl);
+	long responseCode = 0;
+	curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &responseCode);
+	curl_easy_cleanup(curl);
+	if (!transfer.failure.empty()) {
+		setStatus(transfer.failure);
+		return false;
+	}
+	if (result != CURLE_OK) {
+		char message[128];
+		if (responseCode >= 400)
+			snprintf(message, sizeof(message), "Server returned HTTP %ld.", responseCode);
+		else
+			snprintf(message, sizeof(message), "HTTPS request failed: %s",
+			         curl_easy_strerror(result));
+		setStatus(message);
+		return false;
+	}
+	if (responseCode < 200 || responseCode >= 300) {
 		char message[80];
-		snprintf(message, sizeof(message), "Download failed: %08lX", static_cast<unsigned long>(result));
+		snprintf(message, sizeof(message), "Server returned HTTP %ld.", responseCode);
 		setStatus(message);
 		return false;
 	}
@@ -640,13 +577,7 @@ bool receiveHttp(httpcContext &context, FILE *file, std::string *memory, const s
 }
 
 bool downloadString(const std::string &url, std::string &out) {
-	httpcContext context;
-	std::string finalUrl;
-	if (!openHttp(url, context, finalUrl)) return false;
-	const bool success = receiveHttp(context, NULL, &out, "Catalog");
-	if (!success) httpcCancelConnection(&context);
-	httpcCloseContext(&context);
-	return success;
+	return performHttp(url, NULL, &out, "Catalog");
 }
 
 bool downloadFile(const std::string &url, const std::string &path) {
@@ -655,14 +586,7 @@ bool downloadFile(const std::string &url, const std::string &path) {
 		setStatus("Could not create the download file on SD.");
 		return false;
 	}
-	httpcContext context;
-	std::string finalUrl;
-	bool success = openHttp(url, context, finalUrl);
-	if (success) {
-		success = receiveHttp(context, file, NULL, "Downloading");
-		if (!success) httpcCancelConnection(&context);
-		httpcCloseContext(&context);
-	}
+	bool success = performHttp(url, file, NULL, "Downloading");
 	if (fclose(file) != 0) {
 		setStatus("Could not finish writing to the SD card.");
 		success = false;
@@ -878,10 +802,34 @@ int main() {
 	}
 	fsInit();
 	amInit();
-	httpcInit(0);
+	u32 *socBuffer = static_cast<u32 *>(memalign(0x1000, kSocBufferSize));
+	bool socReady = false;
+	bool curlReady = false;
+	if (!socBuffer) {
+		setStatus("Could not allocate the HTTPS network buffer.");
+	} else {
+		Result socResult = socInit(socBuffer, kSocBufferSize);
+		if (R_FAILED(socResult)) {
+			char message[80];
+			snprintf(message, sizeof(message), "Network setup failed: %08lX",
+			         static_cast<unsigned long>(socResult));
+			setStatus(message);
+			free(socBuffer);
+			socBuffer = NULL;
+		} else {
+			socReady = true;
+			CURLcode curlResult = curl_global_init(CURL_GLOBAL_DEFAULT);
+			if (curlResult == CURLE_OK) {
+				curlReady = true;
+				networkReady = true;
+			} else {
+				setStatus("Could not initialize the HTTPS client.");
+			}
+		}
+	}
 	mkdir("sdmc:/3ds/GH-App-Store", 0777);
 	draw();
-	loadCatalog();
+	if (networkReady) loadCatalog();
 
 	while (aptMainLoop()) {
 		hidScanInput();
@@ -957,7 +905,9 @@ int main() {
 		render();
 	}
 
-	httpcExit();
+	if (curlReady) curl_global_cleanup();
+	if (socReady) socExit();
+	if (socBuffer) free(socBuffer);
 	amExit();
 	fsExit();
 	C2D_TextBufDelete(textBuffer);
