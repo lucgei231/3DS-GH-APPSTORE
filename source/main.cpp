@@ -19,6 +19,7 @@ const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x1000;
 const u64 kHttpResponseTimeout = 30ULL * 1000 * 1000 * 1000;
 const u32 kHttpStateReadyToDownload = 0x8;
+const u32 kHttpStateFinished = 0xA;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
@@ -466,6 +467,17 @@ std::string absoluteRedirect(const std::string &base, const std::string &locatio
 	return (pathEnd == std::string::npos || pathEnd < scheme + 3 ? origin : base.substr(0, pathEnd + 1)) + location;
 }
 
+Result getHttpRequestError(httpcContext &context, u32 &requestError) {
+	u32 *commandBuffer = getThreadCommandBuffer();
+	commandBuffer[0] = IPC_MakeHeader(0x7, 1, 0);
+	commandBuffer[1] = context.httphandle;
+
+	Result result = svcSendSyncRequest(context.servhandle);
+	if (R_FAILED(result)) return result;
+	requestError = commandBuffer[2];
+	return commandBuffer[1];
+}
+
 bool openHttp(const std::string &initialUrl, httpcContext &context, std::string &finalUrl) {
 	std::string url = initialUrl;
 	for (int redirects = 0; redirects <= 5; ++redirects) {
@@ -498,6 +510,7 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 		}
 		const u64 requestStarted = osGetTime();
 		HTTPC_RequestStatus requestState;
+		u32 code = 0;
 		do {
 			result = httpcGetRequestState(&context, &requestState);
 			if (R_FAILED(result)) {
@@ -510,12 +523,31 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 				return false;
 			}
 			const u32 stateValue = static_cast<u32>(requestState);
-			if (stateValue == kHttpStateReadyToDownload) break;
-			if (stateValue > kHttpStateReadyToDownload) {
+			if (stateValue >= kHttpStateReadyToDownload &&
+			    stateValue <= kHttpStateFinished) {
+				result = httpcGetResponseStatusCode(&context, &code);
+				if (R_SUCCEEDED(result)) break;
+				if (stateValue >= 9) {
+					u32 requestError = 0;
+					Result requestErrorResult = getHttpRequestError(context, requestError);
+					httpcCancelConnection(&context);
+					httpcCloseContext(&context);
+					char message[96];
+					if (R_SUCCEEDED(requestErrorResult))
+						snprintf(message, sizeof(message), "HTTP request error: %08lX",
+						         static_cast<unsigned long>(requestError));
+					else
+						snprintf(message, sizeof(message), "HTTP status failed: %08lX (%08lX)",
+						         static_cast<unsigned long>(result),
+						         static_cast<unsigned long>(requestErrorResult));
+					setStatus(message);
+					return false;
+				}
+			} else if (stateValue > kHttpStateFinished) {
 				httpcCancelConnection(&context);
 				httpcCloseContext(&context);
 				char message[80];
-				snprintf(message, sizeof(message), "HTTP passed ready state: %lu",
+				snprintf(message, sizeof(message), "Unexpected HTTP state: %lu",
 				         static_cast<unsigned long>(stateValue));
 				setStatus(message);
 				return false;
@@ -529,17 +561,6 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 			svcSleepThread(1000000);
 		} while (true);
 
-		u32 code = 0;
-		result = httpcGetResponseStatusCode(&context, &code);
-		if (R_FAILED(result)) {
-			httpcCancelConnection(&context);
-			httpcCloseContext(&context);
-			char message[80];
-			snprintf(message, sizeof(message), "HTTP status failed at state 8: %08lX",
-			         static_cast<unsigned long>(result));
-			setStatus(message);
-			return false;
-		}
 		if (code >= 300 && code <= 399) {
 			char location[2048];
 			result = httpcGetResponseHeader(&context, "Location", location, sizeof(location));
