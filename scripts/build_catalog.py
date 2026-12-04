@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 APPS_DIR = DOCS / "apps"
 API = "https://api.github.com"
-TOPICS = ("3ds", "3ds-homebrew", "homebrew")
+TOPICS = ("3ds", "3ds-homebrew")
 PRIORITIZED_OWNER = "lucgei231"
 SEARCH_PAGE_SIZE = 100
 SEARCH_RESULT_LIMIT = 1_000
@@ -74,8 +74,6 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
         candidates = _search_topic_repositories(api, topic)
         for repo in candidates:
             repositories[repo["full_name"].lower()] = repo
-    for repo in _owner_repositories(api, PRIORITIZED_OWNER):
-        repositories.setdefault(repo["full_name"].lower(), repo)
     ranked = sorted(
         repositories.values(),
         key=lambda repo: (
@@ -84,22 +82,6 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
         ),
     )
     return ranked
-
-
-def _owner_repositories(api: GitHubApi, owner: str) -> list[dict[str, Any]]:
-    repositories = []
-    page = 1
-    while True:
-        result = api.get(
-            f"{API}/users/{owner}/repos?type=public&sort=updated"
-            f"&per_page={SEARCH_PAGE_SIZE}&page={page}"
-        )
-        if not isinstance(result, list):
-            raise RuntimeError(f"GitHub API returned an invalid repository list for {owner}.")
-        repositories.extend(result)
-        if len(result) < SEARCH_PAGE_SIZE:
-            return repositories
-        page += 1
 
 
 def _search_topic_repositories(api: GitHubApi, topic: str) -> list[dict[str, Any]]:

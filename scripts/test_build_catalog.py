@@ -12,6 +12,7 @@ import build_catalog
 
 class FakeApi:
     def __init__(self):
+        self.searched_topics = []
         self.repos = [
             {
                 "full_name": "maker/popular",
@@ -35,10 +36,12 @@ class FakeApi:
 
     def get(self, url):
         if "/users/lucgei231/repos?" in url:
-            return []
+            raise AssertionError("Repository collection must only search configured topics.")
         if "/search/repositories?" in url:
+            query = parse_qs(urlparse(url).query)["q"][0]
+            topic = query.split(":", 1)[1].split()[0]
+            self.searched_topics.append(topic)
             if "page=1" in url:
-                topic = "3ds-homebrew" if "3ds-homebrew" in url else "homebrew"
                 items = [repo for repo in self.repos if topic in repo["topics"]]
                 return {"items": items, "total_count": len(items)}
             return {"items": [], "total_count": 0}
@@ -63,13 +66,7 @@ class TopCandidatesSearchApi:
 
     def get(self, url):
         if "/users/lucgei231/repos?" in url:
-            return [
-                {
-                    "full_name": "lucgei231/low-star-app",
-                    "stargazers_count": 0,
-                    "owner": {"login": "lucgei231"},
-                }
-            ]
+            raise AssertionError("Repository collection must only search configured topics.")
         params = parse_qs(urlparse(url).query)
         query = params["q"][0]
         topic = query.split(":", 1)[1].split()[0]
@@ -149,21 +146,23 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(request.get_header("Authorization"), "Bearer workflow-token")
 
     def test_selects_only_releases_with_supported_assets(self):
-        catalog = build_catalog.build_catalog(FakeApi())
+        api = FakeApi()
+        catalog = build_catalog.build_catalog(api)
         self.assertEqual(len(catalog["apps"]), 1)
         app = catalog["apps"][0]
         self.assertEqual(app["slug"], "maker-popular")
         self.assertEqual([asset["format"] for asset in app["assets"]], ["cia", "3dsx"])
         self.assertEqual(app["stars"], 250)
+        self.assertEqual(build_catalog.TOPICS, ("3ds", "3ds-homebrew"))
+        self.assertEqual(api.searched_topics, list(build_catalog.TOPICS))
 
     def test_searches_all_date_partitions_and_ranks_candidates(self):
         api = TopCandidatesSearchApi()
         repos = build_catalog.repository_candidates(api)
         self.assertEqual(
             len(repos),
-            len(build_catalog.TOPICS) * 300 + 1,
+            len(build_catalog.TOPICS) * 300,
         )
-        self.assertIn("lucgei231/low-star-app", [repo["full_name"] for repo in repos])
         self.assertEqual(
             [repo["stargazers_count"] for repo in repos],
             sorted(
@@ -233,7 +232,7 @@ class CatalogTests(unittest.TestCase):
             list(range(902, 1001)),
         )
 
-    def test_owner_repositories_are_included_only_with_supported_release_assets(self):
+    def test_candidate_repositories_are_included_only_with_supported_release_assets(self):
         candidates = [
             {
                 "full_name": "lucgei231/qualifying",

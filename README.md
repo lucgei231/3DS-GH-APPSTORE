@@ -7,8 +7,8 @@ the app's catalog API; it is not the user interface.
 
 ## What it does
 
-- Queries the catalog generated from repositories tagged `3ds`, `3ds-homebrew`,
-  or `homebrew`.
+- Queries the catalog generated only from repositories tagged `3ds` or
+  `3ds-homebrew`.
 - Lists up to 100 qualifying apps, ranked by stars. Public repositories owned
   by `lucgei231` are included and prioritized regardless of stars.
 - Downloads selected release assets to the SD card.
@@ -66,9 +66,9 @@ the app's generated SMDH and can be installed from the 3DS.
 The workflow runs once daily at midnight UTC to avoid unnecessary GitHub API
 requests. You can also start it on demand from the **Actions** tab by choosing
 **Build GitHub Pages catalog** and clicking **Run workflow**. It searches the
-GitHub repository API for the three topic tags, also includes all public
-repositories owned by `lucgei231`, merges duplicates, and checks every
-candidate's latest release. It writes:
+GitHub repository API only for the `3ds` and `3ds-homebrew` topic tags, merges
+duplicates, and checks matching candidates' latest releases. Repositories
+owned by `lucgei231` are included only when they match one of those topics. It writes:
 
 - `docs/catalog.json` — the sorted catalog consumed by the 3DS app.
 - `docs/apps/<owner>-<repository>/app.json` — one record per qualifying app.
@@ -83,13 +83,14 @@ project's GitHub release assets. Enable GitHub Pages for the repository with
 place a plain-text URL in
 `/3ds/GH-App-Store/catalog-url.txt` on the SD card.
 
-The workflow searches every repository matching the topics, splitting large
+The workflow searches every repository matching either of the two topics, splitting large
 searches by creation date to work around GitHub's 1,000-result-per-query limit.
 It checks each unique candidate's latest release, then publishes up to 100
 qualifying apps with a CIA or 3DSX asset. Qualifying public repositories owned
-by `lucgei231` are prioritized regardless of stars; remaining slots go to the
-highest-starred qualifying apps. The script checks that the authenticated API
-quota can cover all release checks before starting them.
+by `lucgei231` are prioritized regardless of stars when they match a topic;
+remaining slots go to the highest-starred qualifying apps. The script checks
+that the authenticated API quota can cover all release checks before starting
+them.
 
 Catalog generation uses only the Python standard library. Run its tests with:
 
