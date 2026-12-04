@@ -9,7 +9,7 @@ the app's catalog API; it is not the user interface.
 
 - Queries the catalog generated from repositories tagged `3ds`, `3ds-homebrew`,
   or `homebrew`.
-- Lists up to 100 repositories, ordered by stars, when their latest GitHub
+- Lists every matching repository, ordered by stars, when its latest GitHub
   release includes a `.cia` and/or `.3dsx` asset.
 - Downloads selected release assets to the SD card.
 - Installs CIA files through the 3DS AM title-install service after download.
@@ -49,7 +49,8 @@ the app's generated SMDH and can be installed from the 3DS.
 
 The workflow runs once daily at midnight UTC to avoid unnecessary GitHub API
 requests. It searches the GitHub repository API for the three topic tags,
-checks each candidate's latest release, and writes:
+splits large topic searches into creation-date ranges to work around GitHub's
+1,000-result search cap, checks every candidate's latest release, and writes:
 
 - `docs/catalog.json` — the sorted catalog consumed by the 3DS app.
 - `docs/apps/<owner>-<repository>/app.json` — one record per qualifying app.

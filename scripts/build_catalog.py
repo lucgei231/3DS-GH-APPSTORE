@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
 import json
 import os
 import shutil
@@ -19,8 +20,9 @@ DOCS = ROOT / "docs"
 APPS_DIR = DOCS / "apps"
 API = "https://api.github.com"
 TOPICS = ("3ds", "3ds-homebrew", "homebrew")
-MAX_RESULTS_PER_TOPIC = 1000
-CATALOG_LIMIT = 100
+SEARCH_RESULT_LIMIT = 1000
+SEARCH_PAGE_SIZE = 100
+REPOSITORY_SEARCH_START = date(2008, 1, 1)
 RELEASE_CHECK_WORKERS = 8
 RELEASE_CHECK_BATCH_SIZE = 40
 
@@ -28,8 +30,14 @@ RELEASE_CHECK_BATCH_SIZE = 40
 class GitHubApi:
     def __init__(self) -> None:
         self.token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+        self._last_search_request = 0.0
 
     def get(self, url: str) -> dict[str, Any]:
+        if "/search/" in url:
+            elapsed = time.monotonic() - self._last_search_request
+            if elapsed < 2.1:
+                time.sleep(2.1 - elapsed)
+            self._last_search_request = time.monotonic()
         headers = {
             "Accept": "application/vnd.github+json",
             "User-Agent": "3ds-gh-app-store-catalog",
@@ -60,27 +68,72 @@ class NotFound(Exception):
 
 def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
     repositories: dict[str, dict[str, Any]] = {}
+    search_end = datetime.now(timezone.utc).date()
     for topic in TOPICS:
-        for page in range(1, MAX_RESULTS_PER_TOPIC // 100 + 1):
-            print(f"Searching topic '{topic}' (page {page})...", flush=True)
-            query = urllib.parse.urlencode(
-                {
-                    "q": f"topic:{topic}",
-                    "sort": "stars",
-                    "order": "desc",
-                    "per_page": 100,
-                    "page": page,
-                }
-            )
-            result = api.get(f"{API}/search/repositories?{query}")
-            for repo in result.get("items", []):
-                repositories[repo["full_name"].lower()] = repo
-            if page * 100 >= result.get("total_count", 0) or len(result.get("items", [])) < 100:
-                break
+        candidates = _search_topic_repositories(
+            api, topic, REPOSITORY_SEARCH_START, search_end
+        )
+        for repo in candidates:
+            repositories[repo["full_name"].lower()] = repo
     return sorted(
         repositories.values(),
         key=lambda repo: (-int(repo.get("stargazers_count", 0)), repo["full_name"].lower()),
     )
+
+
+def _search_topic_repositories(
+    api: GitHubApi, topic: str, start_date: date, end_date: date
+) -> list[dict[str, Any]]:
+    query = urllib.parse.urlencode(
+        {
+            "q": f"topic:{topic} created:{start_date.isoformat()}..{end_date.isoformat()}",
+            "sort": "stars",
+            "order": "desc",
+            "per_page": SEARCH_PAGE_SIZE,
+            "page": 1,
+        }
+    )
+    result = api.get(f"{API}/search/repositories?{query}")
+    total_count = int(result.get("total_count", 0))
+    print(
+        f"Searching topic '{topic}' created {start_date}..{end_date} "
+        f"({total_count} repositories)...",
+        flush=True,
+    )
+    if total_count > SEARCH_RESULT_LIMIT:
+        if start_date >= end_date:
+            raise RuntimeError(
+                f"GitHub search found more than {SEARCH_RESULT_LIMIT} repositories "
+                f"for topic '{topic}' created on {start_date}; cannot retrieve all results."
+            )
+        midpoint = start_date + (end_date - start_date) // 2
+        return _search_topic_repositories(
+            api, topic, start_date, midpoint
+        ) + _search_topic_repositories(
+            api, topic, midpoint + timedelta(days=1), end_date
+        )
+
+    repositories = []
+    page_count = (total_count + SEARCH_PAGE_SIZE - 1) // SEARCH_PAGE_SIZE
+    for page in range(1, page_count + 1):
+        if page == 1:
+            page_result = result
+        else:
+            query = urllib.parse.urlencode(
+                {
+                    "q": f"topic:{topic} created:{start_date.isoformat()}..{end_date.isoformat()}",
+                    "sort": "stars",
+                    "order": "desc",
+                    "per_page": SEARCH_PAGE_SIZE,
+                    "page": page,
+                }
+            )
+            page_result = api.get(f"{API}/search/repositories?{query}")
+        items = page_result.get("items", [])
+        repositories.extend(items)
+        if len(items) < SEARCH_PAGE_SIZE:
+            break
+    return repositories
 
 
 def app_from_release(api: GitHubApi, repo: dict[str, Any]) -> dict[str, Any] | None:
@@ -139,16 +192,12 @@ def build_catalog(api: GitHubApi) -> dict[str, Any]:
             for app in results:
                 if app:
                     apps.append(app)
-                    if len(apps) == CATALOG_LIMIT:
-                        break
             checked = min(start + len(batch), len(candidates))
             print(
                 f"Checked releases: {checked}/{len(candidates)} "
                 f"({len(apps)} qualifying apps found).",
                 flush=True,
             )
-            if len(apps) == CATALOG_LIMIT:
-                break
     return {
         "schema_version": 1,
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),

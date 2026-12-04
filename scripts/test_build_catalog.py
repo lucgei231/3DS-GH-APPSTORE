@@ -2,8 +2,10 @@ import io
 import os
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
 
 import build_catalog
 
@@ -53,6 +55,22 @@ class FakeApi:
         raise build_catalog.NotFound(url)
 
 
+class PartitionedSearchApi:
+    def get(self, url):
+        query = parse_qs(urlparse(url).query)["q"][0]
+        date_range = query.split("created:", 1)[1]
+        start, end = date_range.split("..")
+        today = datetime.now(timezone.utc).date().isoformat()
+        if start == build_catalog.REPOSITORY_SEARCH_START.isoformat() and end == today:
+            return {"total_count": build_catalog.SEARCH_RESULT_LIMIT + 1, "items": []}
+
+        name = "older" if start == build_catalog.REPOSITORY_SEARCH_START.isoformat() else "newer"
+        return {
+            "total_count": 1,
+            "items": [{"full_name": f"maker/{name}", "stargazers_count": 1}],
+        }
+
+
 class CatalogTests(unittest.TestCase):
     def test_api_uses_configured_token(self):
         with patch.dict(os.environ, {"GITHUB_TOKEN": "test-token"}):
@@ -83,6 +101,24 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(app["slug"], "maker-popular")
         self.assertEqual([asset["format"] for asset in app["assets"]], ["cia", "3dsx"])
         self.assertEqual(app["stars"], 250)
+
+    def test_includes_all_qualifying_apps_past_previous_limit(self):
+        repos = [{"full_name": f"maker/app-{index}"} for index in range(125)]
+        with patch.object(build_catalog, "repository_candidates", return_value=repos), patch.object(
+            build_catalog,
+            "app_from_release",
+            side_effect=lambda api, repo: {"slug": repo["full_name"]},
+        ):
+            catalog = build_catalog.build_catalog(FakeApi())
+        self.assertEqual(len(catalog["apps"]), len(repos))
+
+    def test_search_splits_topic_queries_over_github_result_limit(self):
+        with patch.object(build_catalog, "TOPICS", ("3ds",)):
+            repos = build_catalog.repository_candidates(PartitionedSearchApi())
+        self.assertEqual(
+            [repo["full_name"] for repo in repos],
+            ["maker/newer", "maker/older"],
+        )
 
     def test_writes_catalog_and_per_app_json(self):
         catalog = build_catalog.build_catalog(FakeApi())
