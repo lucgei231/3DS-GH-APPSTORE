@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
   "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
   "html_url": "https://github.com/KaykCaputo/Whats3DS",
-  "stars": 25,
+  "stars": 26,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -29,23 +29,23 @@
     "whatsmeow"
   ],
   "release": {
-    "tag_name": "v0.1.5",
-    "name": "v0.1.5",
-    "published_at": "2026-12-03T12:23:29Z",
-    "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.5"
+    "tag_name": "v0.1.6",
+    "name": "v0.1.6",
+    "published_at": "2026-12-04T11:29:26Z",
+    "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.6"
   },
   "assets": [
     {
       "name": "whats3ds.3dsx",
       "format": "3dsx",
-      "size": 42869988,
-      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.5/whats3ds.3dsx"
+      "size": 42985216,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.3dsx"
     },
     {
       "name": "whats3ds.cia",
       "format": "cia",
-      "size": 42988480,
-      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.5/whats3ds.cia"
+      "size": 43099072,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.cia"
     }
   ]
 }

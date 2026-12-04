@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:11:42Z",
+  "generated_at": "2026-12-04T12:53:36Z",
   "source": "GitHub repository topics and latest releases",
   "apps": [
     {
@@ -48,7 +48,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3148,
+      "stars": 3147,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -87,7 +87,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1353,
+      "stars": 1354,
       "topics": [
         "3ds",
         "cpp",
@@ -123,7 +123,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/7305572?v=4",
       "description": "A theme and boot splash manager for the Nintendo 3DS console",
       "html_url": "https://github.com/astronautlevel2/Anemone3DS",
-      "stars": 1182,
+      "stars": 1183,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -195,7 +195,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/72305261?v=4",
       "description": "Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3",
       "html_url": "https://github.com/EstebanPdN/zelda-alttp-3ds",
-      "stars": 822,
+      "stars": 823,
       "topics": [
         "game-port",
         "homebrew",
@@ -331,7 +331,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
       "description": "3DShell - (Pronounced 3D Shell) is a multi purpose file manager for the Nintendo 3DS. Heavily inspired by the CyanogenMod/LineageOS file manager.",
       "html_url": "https://github.com/joel16/3DShell",
-      "stars": 370,
+      "stars": 369,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -526,7 +526,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/2081018?v=4",
       "description": "3DS SharedFontTool",
       "html_url": "https://github.com/dnasdw/SharedFontTool",
-      "stars": 240,
+      "stars": 239,
       "topics": [
         "3ds",
         "bcfnt",
@@ -568,7 +568,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 227,
+      "stars": 228,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -798,7 +798,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/3747104?v=4",
       "description": "3DS Music Player",
       "html_url": "https://github.com/deltabeard/ctrmus",
-      "stars": 153,
+      "stars": 152,
       "topics": [
         "c",
         "homebrew",
@@ -901,7 +901,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/119087427?v=4",
       "description": "Discord client for Nintendo 3DS",
       "html_url": "https://github.com/2b-zipper/TriCord",
-      "stars": 139,
+      "stars": 140,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1001,7 +1001,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/160965093?v=4",
       "description": "Play your GeForce NOW games on the New Nintendo 3DS. A native, unofficial cloud gaming client with hardware video decoding, gyro aim, custom button mapping and a calm OLED-black design.",
       "html_url": "https://github.com/p0mpurin/Kasumi",
-      "stars": 134,
+      "stars": 135,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1047,7 +1047,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 125,
+      "stars": 131,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1074,6 +1074,57 @@
           "format": "cia",
           "size": 4842432,
           "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.cia"
+        }
+      ]
+    },
+    {
+      "slug": "ankushkun-sh23ds",
+      "name": "sh23ds",
+      "owner": "ankushKun",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
+      "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
+      "html_url": "https://github.com/ankushKun/sh23ds",
+      "stars": 108,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "cia",
+        "citro3d",
+        "devkitpro",
+        "game-engine",
+        "game-port",
+        "homebrew",
+        "horror-game",
+        "libctru",
+        "luma3ds",
+        "native-port",
+        "new-3ds",
+        "nintendo-3ds",
+        "pica200",
+        "retro-gaming",
+        "reverse-engineering",
+        "silent-hill",
+        "silent-hill-2",
+        "survival-horror"
+      ],
+      "release": {
+        "tag_name": "v0.3.0",
+        "name": "sh23ds v0.3.0",
+        "published_at": "2026-10-31T16:12:04Z",
+        "html_url": "https://github.com/ankushKun/sh23ds/releases/tag/v0.3.0"
+      },
+      "assets": [
+        {
+          "name": "sh23ds.3dsx",
+          "format": "3dsx",
+          "size": 1179860,
+          "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.3dsx"
+        },
+        {
+          "name": "sh23ds.cia",
+          "format": "cia",
+          "size": 1168320,
+          "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.cia"
         }
       ]
     },
@@ -1124,57 +1175,6 @@
           "format": "cia",
           "size": 14701504,
           "download_url": "https://github.com/Fishason/DSSH/releases/download/v1.3.0/DSSH.cia"
-        }
-      ]
-    },
-    {
-      "slug": "ankushkun-sh23ds",
-      "name": "sh23ds",
-      "owner": "ankushKun",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
-      "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
-      "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 107,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "cia",
-        "citro3d",
-        "devkitpro",
-        "game-engine",
-        "game-port",
-        "homebrew",
-        "horror-game",
-        "libctru",
-        "luma3ds",
-        "native-port",
-        "new-3ds",
-        "nintendo-3ds",
-        "pica200",
-        "retro-gaming",
-        "reverse-engineering",
-        "silent-hill",
-        "silent-hill-2",
-        "survival-horror"
-      ],
-      "release": {
-        "tag_name": "v0.3.0",
-        "name": "sh23ds v0.3.0",
-        "published_at": "2026-10-31T16:12:04Z",
-        "html_url": "https://github.com/ankushKun/sh23ds/releases/tag/v0.3.0"
-      },
-      "assets": [
-        {
-          "name": "sh23ds.3dsx",
-          "format": "3dsx",
-          "size": 1179860,
-          "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.3dsx"
-        },
-        {
-          "name": "sh23ds.cia",
-          "format": "cia",
-          "size": 1168320,
-          "download_url": "https://github.com/ankushKun/sh23ds/releases/download/v0.3.0/sh23ds.cia"
         }
       ]
     },
@@ -1240,46 +1240,6 @@
       ]
     },
     {
-      "slug": "r-yatian-tyss",
-      "name": "TYSS",
-      "owner": "R-YaTian",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/47445484?v=4",
-      "description": "RYaTian's Save Studio for 3DS",
-      "html_url": "https://github.com/R-YaTian/TYSS",
-      "stars": 81,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v1.1.2",
-        "name": "v1.1.2",
-        "published_at": "2025-09-11T10:49:35Z",
-        "html_url": "https://github.com/R-YaTian/TYSS/releases/tag/v1.1.2"
-      },
-      "assets": [
-        {
-          "name": "TYSS.3dsx",
-          "format": "3dsx",
-          "size": 5345816,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.3dsx"
-        },
-        {
-          "name": "TYSS.cia",
-          "format": "cia",
-          "size": 5235648,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.cia"
-        },
-        {
-          "name": "TYSS_mode3.cia",
-          "format": "cia",
-          "size": 5235648,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS_mode3.cia"
-        }
-      ]
-    },
-    {
       "slug": "core-2-extreme-battery_mark_for_3ds",
       "name": "Battery_mark_for_3DS",
       "owner": "Core-2-Extreme",
@@ -1312,6 +1272,46 @@
           "format": "cia",
           "size": 5481408,
           "download_url": "https://github.com/Core-2-Extreme/Battery_mark_for_3DS/releases/download/v2.1.0/Battery_mark_for_3DS.cia"
+        }
+      ]
+    },
+    {
+      "slug": "r-yatian-tyss",
+      "name": "TYSS",
+      "owner": "R-YaTian",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/47445484?v=4",
+      "description": "RYaTian's Save Studio for 3DS",
+      "html_url": "https://github.com/R-YaTian/TYSS",
+      "stars": 80,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v1.1.2",
+        "name": "v1.1.2",
+        "published_at": "2025-09-11T10:49:35Z",
+        "html_url": "https://github.com/R-YaTian/TYSS/releases/tag/v1.1.2"
+      },
+      "assets": [
+        {
+          "name": "TYSS.3dsx",
+          "format": "3dsx",
+          "size": 5345816,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.3dsx"
+        },
+        {
+          "name": "TYSS.cia",
+          "format": "cia",
+          "size": 5235648,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.cia"
+        },
+        {
+          "name": "TYSS_mode3.cia",
+          "format": "cia",
+          "size": 5235648,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS_mode3.cia"
         }
       ]
     },
@@ -1451,7 +1451,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/12371401?v=4",
       "description": "An implementation of the waithax / slowhax 3DS Kernel11 exploit.",
       "html_url": "https://github.com/Mrrraou/waithax",
-      "stars": 64,
+      "stars": 63,
       "topics": [
         "homebrew",
         "vulnerability"
@@ -1621,6 +1621,37 @@
       ]
     },
     {
+      "slug": "mkworldbigfan-mycoolmusicplayer",
+      "name": "MyCoolMusicPlayer",
+      "owner": "mkworldbigfan",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
+      "description": "repo for a cool music player that i made!",
+      "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer",
+      "stars": 55,
+      "topics": [
+        "2ds",
+        "3ds",
+        "3ds-homebrew",
+        "cia",
+        "fbi",
+        "homebrew"
+      ],
+      "release": {
+        "tag_name": "Release4wecanpleasestop",
+        "name": "1.2 !!",
+        "published_at": "2026-11-30T07:31:21Z",
+        "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/tag/Release4wecanpleasestop"
+      },
+      "assets": [
+        {
+          "name": "mycool3dsmp.cia",
+          "format": "cia",
+          "size": 6886336,
+          "download_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/download/Release4wecanpleasestop/mycool3dsmp.cia"
+        }
+      ]
+    },
+    {
       "slug": "oreo639-limeplayer3ds",
       "name": "LimePlayer3DS",
       "owner": "oreo639",
@@ -1647,37 +1678,6 @@
           "format": "3dsx",
           "size": 1043248,
           "download_url": "https://github.com/oreo639/LimePlayer3DS/releases/download/v0.0.10/LimePlayer3DS.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "mkworldbigfan-mycoolmusicplayer",
-      "name": "MyCoolMusicPlayer",
-      "owner": "mkworldbigfan",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
-      "description": "repo for a cool music player that i made!",
-      "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer",
-      "stars": 53,
-      "topics": [
-        "2ds",
-        "3ds",
-        "3ds-homebrew",
-        "cia",
-        "fbi",
-        "homebrew"
-      ],
-      "release": {
-        "tag_name": "Release4wecanpleasestop",
-        "name": "1.2 !!",
-        "published_at": "2026-11-30T07:31:21Z",
-        "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/tag/Release4wecanpleasestop"
-      },
-      "assets": [
-        {
-          "name": "mycool3dsmp.cia",
-          "format": "cia",
-          "size": 6886336,
-          "download_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/download/Release4wecanpleasestop/mycool3dsmp.cia"
         }
       ]
     },
@@ -2270,7 +2270,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/72305261?v=4",
       "description": "Nintendo 3DS dual-screen port of Star Fox / Starwing (SNES), based on Starfox Enhanced.",
       "html_url": "https://github.com/EstebanPdN/starwing-3ds",
-      "stars": 28,
+      "stars": 29,
       "topics": [
         "game-port",
         "homebrew",
@@ -2340,7 +2340,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 25,
+      "stars": 26,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -2364,23 +2364,23 @@
         "whatsmeow"
       ],
       "release": {
-        "tag_name": "v0.1.5",
-        "name": "v0.1.5",
-        "published_at": "2026-12-03T12:23:29Z",
-        "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.5"
+        "tag_name": "v0.1.6",
+        "name": "v0.1.6",
+        "published_at": "2026-12-04T11:29:26Z",
+        "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.6"
       },
       "assets": [
         {
           "name": "whats3ds.3dsx",
           "format": "3dsx",
-          "size": 42869988,
-          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.5/whats3ds.3dsx"
+          "size": 42985216,
+          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.3dsx"
         },
         {
           "name": "whats3ds.cia",
           "format": "cia",
-          "size": 42988480,
-          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.5/whats3ds.cia"
+          "size": 43099072,
+          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.cia"
         }
       ]
     },
@@ -2452,13 +2452,13 @@
         {
           "name": "clownsec_player.3dsx",
           "format": "3dsx",
-          "size": 7419992,
+          "size": 7422600,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
         },
         {
           "name": "clownsec_player.cia",
           "format": "cia",
-          "size": 6960064,
+          "size": 6955968,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
         }
       ]
@@ -3463,6 +3463,37 @@
       ]
     },
     {
+      "slug": "planetdogecodes-pocket-compiler",
+      "name": "Pocket-Compiler",
+      "owner": "PlanetDogeCodes",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/142177581?v=4",
+      "description": "An almost fully featured HTML/JS/CSS compiler application made for 3DS/n3DS consoles.",
+      "html_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler",
+      "stars": 8,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "3dshacks",
+        "homebrew",
+        "n3ds",
+        "o3ds"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "v1.0.0",
+        "published_at": "2026-08-03T18:09:28Z",
+        "html_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "PocketCompiler.v1-0-0.3dsx",
+          "format": "3dsx",
+          "size": 714388,
+          "download_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler/releases/download/v1.0.0/PocketCompiler.v1-0-0.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "psidex-3des",
       "name": "3DES",
       "owner": "psidex",
@@ -3545,37 +3576,6 @@
           "format": "cia",
           "size": 893723584,
           "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.cia"
-        }
-      ]
-    },
-    {
-      "slug": "planetdogecodes-pocket-compiler",
-      "name": "Pocket-Compiler",
-      "owner": "PlanetDogeCodes",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/142177581?v=4",
-      "description": "An almost fully featured HTML/JS/CSS compiler application made for 3DS/n3DS consoles.",
-      "html_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler",
-      "stars": 7,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "3dshacks",
-        "homebrew",
-        "n3ds",
-        "o3ds"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "v1.0.0",
-        "published_at": "2026-08-03T18:09:28Z",
-        "html_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "PocketCompiler.v1-0-0.3dsx",
-          "format": "3dsx",
-          "size": 714388,
-          "download_url": "https://github.com/PlanetDogeCodes/Pocket-Compiler/releases/download/v1.0.0/PocketCompiler.v1-0-0.3dsx"
         }
       ]
     },
