@@ -19,7 +19,6 @@ const size_t kCatalogLimit = 2 * 1024 * 1024;
 const u32 kTransferChunk = 0x1000;
 const u64 kHttpResponseTimeout = 30ULL * 1000 * 1000 * 1000;
 const u32 kHttpStateReadyToDownload = 0x8;
-const u32 kHttpStateFinished = 0xA;
 
 struct Json {
 	enum Type { Null, Boolean, Number, String, Array, Object } type;
@@ -511,13 +510,12 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 				return false;
 			}
 			const u32 stateValue = static_cast<u32>(requestState);
-			if (stateValue >= kHttpStateReadyToDownload &&
-			    stateValue <= kHttpStateFinished) break;
-			if (stateValue > kHttpStateFinished) {
+			if (stateValue == kHttpStateReadyToDownload) break;
+			if (stateValue > kHttpStateReadyToDownload) {
 				httpcCancelConnection(&context);
 				httpcCloseContext(&context);
 				char message[80];
-				snprintf(message, sizeof(message), "Unexpected HTTP state: %lu",
+				snprintf(message, sizeof(message), "HTTP passed ready state: %lu",
 				         static_cast<unsigned long>(stateValue));
 				setStatus(message);
 				return false;
@@ -528,7 +526,7 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 				setStatus("Timed out waiting for the HTTP response.");
 				return false;
 			}
-			svcSleepThread(100000000);
+			svcSleepThread(1000000);
 		} while (true);
 
 		u32 code = 0;
@@ -537,7 +535,7 @@ bool openHttp(const std::string &initialUrl, httpcContext &context, std::string 
 			httpcCancelConnection(&context);
 			httpcCloseContext(&context);
 			char message[80];
-			snprintf(message, sizeof(message), "HTTP response failed: %08lX",
+			snprintf(message, sizeof(message), "HTTP status failed at state 8: %08lX",
 			         static_cast<unsigned long>(result));
 			setStatus(message);
 			return false;
