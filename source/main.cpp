@@ -1270,7 +1270,7 @@ void applySearch() {
 
 void searchCatalog() {
 	static SwkbdState keyboard;
-	static char input[128];
+	static char input[193];
 	memset(input, 0, sizeof(input));
 	if (!searchQuery.empty())
 		strncpy(input, searchQuery.c_str(), sizeof(input) - 1);

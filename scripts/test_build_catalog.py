@@ -189,7 +189,7 @@ class CatalogTests(unittest.TestCase):
                 )
         self.assertEqual(api.pages, expected_pages)
 
-    def test_checks_every_candidate_but_limits_catalog_to_200_qualifying_apps(self):
+    def test_checks_every_candidate_but_limits_catalog_to_100_qualifying_apps(self):
         candidates = [
             {
                 "full_name": f"maker/app-{index}",
@@ -230,7 +230,7 @@ class CatalogTests(unittest.TestCase):
                 for app in catalog["apps"]
                 if app["owner"] != build_catalog.PRIORITIZED_OWNER
             ),
-            list(range(802, 1001)),
+            list(range(902, 1001)),
         )
 
     def test_owner_repositories_are_included_only_with_supported_release_assets(self):

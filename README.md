@@ -9,7 +9,7 @@ the app's catalog API; it is not the user interface.
 
 - Queries the catalog generated from repositories tagged `3ds`, `3ds-homebrew`,
   or `homebrew`.
-- Lists up to 200 qualifying apps, ranked by stars. Public repositories owned
+- Lists up to 100 qualifying apps, ranked by stars. Public repositories owned
   by `lucgei231` are included and prioritized regardless of stars.
 - Downloads selected release assets to the SD card.
 - Installs CIA files through the 3DS AM title-install service after download.
@@ -85,7 +85,7 @@ place a plain-text URL in
 
 The workflow searches every repository matching the topics, splitting large
 searches by creation date to work around GitHub's 1,000-result-per-query limit.
-It checks each unique candidate's latest release, then publishes up to 200
+It checks each unique candidate's latest release, then publishes up to 100
 qualifying apps with a CIA or 3DSX asset. Qualifying public repositories owned
 by `lucgei231` are prioritized regardless of stars; remaining slots go to the
 highest-starred qualifying apps. The script checks that the authenticated API
