@@ -9,6 +9,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <malloc.h>
+#include <set>
 #include <string>
 #include <utility>
 #include <vector>
@@ -235,11 +236,41 @@ std::string statusMessage = "Press X to refresh the catalog.";
 float downloadProgress = 0.0f;
 bool catalogLoading = false;
 bool networkReady = false;
-bool avatarCaching = false;
-bool avatarDownloadActive = false;
 bool userCancelledDownload = false;
-size_t avatarCacheChecked = 0;
-size_t avatarCacheTotal = 0;
+struct AvatarCacheProgress {
+	bool running;
+	bool downloading;
+	size_t checked;
+	size_t total;
+	size_t failed;
+	float transfer;
+
+	AvatarCacheProgress()
+		: running(false), downloading(false), checked(0), total(0), failed(0),
+		  transfer(0.0f) {}
+};
+AvatarCacheProgress avatarCacheProgress;
+LightLock avatarCacheLock;
+Thread avatarCacheThread = NULL;
+bool avatarCacheFinalizePending = false;
+std::vector<size_t> avatarCacheApps;
+
+AvatarCacheProgress readAvatarCacheProgress() {
+	LightLock_Lock(&avatarCacheLock);
+	const AvatarCacheProgress progress = avatarCacheProgress;
+	LightLock_Unlock(&avatarCacheLock);
+	return progress;
+}
+
+void updateAvatarCacheProgress(bool downloading, float transfer,
+                               size_t checked, size_t failed) {
+	LightLock_Lock(&avatarCacheLock);
+	avatarCacheProgress.downloading = downloading;
+	avatarCacheProgress.transfer = transfer;
+	avatarCacheProgress.checked = checked;
+	avatarCacheProgress.failed = failed;
+	LightLock_Unlock(&avatarCacheLock);
+}
 
 const u32 kBackground = C2D_Color32(241, 245, 249, 255);
 const u32 kPanel = C2D_Color32(255, 255, 255, 255);
@@ -335,17 +366,18 @@ void drawTopScreen() {
 			drawText(("SEARCH: " + searchQuery).substr(0, 30), 205, 15, 0.28f, kAccent);
 		else
 			drawText("Y  SEARCH", 320, 15, 0.28f, kMuted);
-		if (avatarCaching) {
-			float progress = avatarCacheTotal
-				? static_cast<float>(avatarCacheChecked) /
-				  static_cast<float>(avatarCacheTotal)
+		const AvatarCacheProgress cache = readAvatarCacheProgress();
+		if (cache.running) {
+			float progress = cache.total
+				? static_cast<float>(cache.checked) /
+				  static_cast<float>(cache.total)
 				: 1.0f;
-			if (avatarCacheChecked < avatarCacheTotal)
-				progress += downloadProgress / static_cast<float>(avatarCacheTotal);
-			drawLoadingPanel(avatarDownloadActive ? "DOWNLOADING APP ICON"
-			                                      : "CHECKING ICON CACHE",
-			                 std::to_string(avatarCacheChecked) + " / " +
-			                 std::to_string(avatarCacheTotal) + " checked",
+			if (cache.checked < cache.total)
+				progress += cache.transfer / static_cast<float>(cache.total);
+			drawLoadingPanel(cache.downloading ? "DOWNLOADING APP ICONS"
+			                                   : "CHECKING SAVED ICONS",
+			                 std::to_string(cache.checked) + " / " +
+			                 std::to_string(cache.total) + " apps",
 			                 progress);
 			return;
 		}
@@ -421,18 +453,20 @@ void drawBottomTabs() {
 
 void drawBrowseScreen() {
 	drawBottomTabs();
-	if (avatarCaching) {
+	const AvatarCacheProgress cache = readAvatarCacheProgress();
+	if (cache.running) {
 		drawPanel(12, 57, 296, 165, kPanel);
-		drawText("PREPARING APP ICONS", 31, 83, 0.37f, kAccent);
-		drawText(std::to_string(avatarCacheChecked) + " / " +
-		         std::to_string(avatarCacheTotal) + " icons", 22, 120, 0.30f, kMuted);
+		drawText(cache.downloading ? "DOWNLOADING APP ICONS" : "CHECKING SAVED ICONS",
+		         24, 83, 0.34f, kAccent);
+		drawText(std::to_string(cache.checked) + " / " +
+		         std::to_string(cache.total) + " apps", 22, 120, 0.30f, kMuted);
 		drawPanel(22, 151, 276, 14, kTrack);
-		float progress = avatarCacheTotal
-			? static_cast<float>(avatarCacheChecked) /
-			  static_cast<float>(avatarCacheTotal)
+		float progress = cache.total
+			? static_cast<float>(cache.checked) /
+			  static_cast<float>(cache.total)
 			: 1.0f;
-		if (avatarCacheChecked < avatarCacheTotal)
-			progress += downloadProgress / static_cast<float>(avatarCacheTotal);
+		if (cache.checked < cache.total)
+			progress += cache.transfer / static_cast<float>(cache.total);
 		if (progress > 0.0f)
 			drawPanelFront(22, 151, 276.0f * std::min(progress, 1.0f), 14, kAccent);
 		return;
@@ -536,12 +570,14 @@ struct HttpTransfer {
 	u64 lastUpdate;
 	bool hasUpdated;
 	bool cancellable;
+	bool backgroundCache;
 	bool cancelled;
 
 	HttpTransfer(FILE *output, std::string *buffer, const std::string &name,
-	             bool canCancel)
+	             bool canCancel, bool isBackgroundCache)
 		: file(output), memory(buffer), label(name), received(0), lastUpdate(0),
-		  hasUpdated(false), cancellable(canCancel), cancelled(false) {}
+		  hasUpdated(false), cancellable(canCancel),
+		  backgroundCache(isBackgroundCache), cancelled(false) {}
 };
 
 size_t receiveHttpData(char *data, size_t size, size_t count, void *userData) {
@@ -578,6 +614,15 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 		}
 	}
 	if (downloaded >= 0) transfer->received = static_cast<u64>(downloaded);
+	if (transfer->backgroundCache) {
+		const float transferProgress = totalDownload > 0
+			? std::min(0.99f, static_cast<float>(transfer->received) /
+			                 static_cast<float>(totalDownload))
+			: 0.0f;
+		AvatarCacheProgress cache = readAvatarCacheProgress();
+		updateAvatarCacheProgress(true, transferProgress, cache.checked, cache.failed);
+		return 0;
+	}
 	downloadProgress = totalDownload > 0
 		? std::min(0.99f, static_cast<float>(transfer->received) /
 		                 static_cast<float>(totalDownload))
@@ -602,17 +647,18 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 }
 
 bool performHttp(const std::string &url, FILE *file, std::string *memory,
-                 const std::string &label, bool cancellable = false) {
+                 const std::string &label, bool cancellable = false,
+                 bool backgroundCache = false) {
 	if (!networkReady) {
-		setStatus("The HTTPS network client is not available.");
+		if (!backgroundCache) setStatus("The HTTPS network client is not available.");
 		return false;
 	}
 	CURL *curl = curl_easy_init();
 	if (!curl) {
-		setStatus("Could not create an HTTPS request.");
+		if (!backgroundCache) setStatus("Could not create an HTTPS request.");
 		return false;
 	}
-	HttpTransfer transfer(file, memory, label, cancellable);
+	HttpTransfer transfer(file, memory, label, cancellable, backgroundCache);
 	curl_easy_setopt(curl, CURLOPT_URL, url.c_str());
 	curl_easy_setopt(curl, CURLOPT_USERAGENT, "GH-App-Store/1.0");
 	curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 1L);
@@ -637,7 +683,7 @@ bool performHttp(const std::string &url, FILE *file, std::string *memory,
 	curl_easy_cleanup(curl);
 	if (transfer.cancelled) return false;
 	if (!transfer.failure.empty()) {
-		setStatus(transfer.failure);
+		if (!backgroundCache) setStatus(transfer.failure);
 		return false;
 	}
 	if (result != CURLE_OK) {
@@ -647,13 +693,13 @@ bool performHttp(const std::string &url, FILE *file, std::string *memory,
 		else
 			snprintf(message, sizeof(message), "HTTPS request failed: %s",
 			         curl_easy_strerror(result));
-		setStatus(message);
+		if (!backgroundCache) setStatus(message);
 		return false;
 	}
 	if (responseCode < 200 || responseCode >= 300) {
 		char message[80];
 		snprintf(message, sizeof(message), "Server returned HTTP %ld.", responseCode);
-		setStatus(message);
+		if (!backgroundCache) setStatus(message);
 		return false;
 	}
 	return true;
@@ -664,15 +710,16 @@ bool downloadString(const std::string &url, std::string &out) {
 }
 
 bool downloadFile(const std::string &url, const std::string &path,
-                  const std::string &label = "Downloading", bool cancellable = false) {
+                  const std::string &label = "Downloading", bool cancellable = false,
+                  bool backgroundCache = false) {
 	FILE *file = fopen(path.c_str(), "wb");
 	if (!file) {
-		setStatus("Could not create the download file on SD.");
+		if (!backgroundCache) setStatus("Could not create the download file on SD.");
 		return false;
 	}
-	bool success = performHttp(url, file, NULL, label, cancellable);
+	bool success = performHttp(url, file, NULL, label, cancellable, backgroundCache);
 	if (fclose(file) != 0) {
-		setStatus("Could not finish writing to the SD card.");
+		if (!backgroundCache) setStatus("Could not finish writing to the SD card.");
 		success = false;
 	}
 	if (!success) remove(path.c_str());
@@ -805,6 +852,8 @@ bool writeAvatarTextureCache(const std::string &path, const std::vector<u8> &til
 	return written && closed;
 }
 
+void loadVisibleAvatars();
+
 bool cacheAvatar(App &app) {
 	if (app.avatar.empty()) return false;
 	const std::string texturePath = avatarTextureCachePath(app);
@@ -831,9 +880,11 @@ bool cacheAvatar(App &app) {
 
 	std::string url = app.avatar;
 	url += url.find('?') == std::string::npos ? "?s=64" : "&s=64";
-	avatarDownloadActive = true;
-	const bool downloaded = downloadFile(url, pngPath, "Profile icon");
-	avatarDownloadActive = false;
+	AvatarCacheProgress cache = readAvatarCacheProgress();
+	updateAvatarCacheProgress(true, 0.0f, cache.checked, cache.failed);
+	const bool downloaded = downloadFile(url, pngPath, "Profile icon", false, true);
+	cache = readAvatarCacheProgress();
+	updateAvatarCacheProgress(false, 0.0f, cache.checked, cache.failed);
 	if (!downloaded) return false;
 	if (!decodeAvatarPng(pngPath, tiled)) {
 		remove(pngPath.c_str());
@@ -864,29 +915,71 @@ bool loadAvatar(App &app) {
 	return uploadAvatarTexture(app, tiled.data());
 }
 
-void cacheCatalogAvatars() {
-	avatarCaching = true;
-	avatarCacheChecked = 0;
-	avatarCacheTotal = apps.size();
+void cacheCatalogAvatars(void *) {
+	const size_t total = avatarCacheApps.size();
 	size_t failed = 0;
-	downloadProgress = 0.0f;
-	draw();
-	for (size_t i = 0; i < apps.size(); ++i) {
-		if (!cacheAvatar(apps[i])) ++failed;
-		++avatarCacheChecked;
-		downloadProgress = 0.0f;
-		if (avatarCacheChecked % 4 == 0 || avatarCacheChecked == avatarCacheTotal)
-			draw();
+	LightLock_Lock(&avatarCacheLock);
+	avatarCacheProgress.running = true;
+	avatarCacheProgress.downloading = false;
+	avatarCacheProgress.checked = 0;
+	avatarCacheProgress.total = total;
+	avatarCacheProgress.failed = 0;
+	avatarCacheProgress.transfer = 0.0f;
+	LightLock_Unlock(&avatarCacheLock);
+	for (size_t i = 0; i < total; ++i) {
+		if (!cacheAvatar(apps[avatarCacheApps[i]])) ++failed;
+		updateAvatarCacheProgress(false, 0.0f, i + 1, failed);
 	}
-	avatarCaching = false;
-	avatarCacheTotal = 0;
-	avatarCacheChecked = 0;
-	if (failed) {
+	LightLock_Lock(&avatarCacheLock);
+	avatarCacheProgress.running = false;
+	avatarCacheProgress.downloading = false;
+	avatarCacheProgress.transfer = 0.0f;
+	LightLock_Unlock(&avatarCacheLock);
+}
+
+void startAvatarCache() {
+	avatarCacheApps.clear();
+	std::set<std::string> cachedPaths;
+	for (size_t i = 0; i < apps.size(); ++i) {
+		if (apps[i].avatar.empty()) continue;
+		const std::string path = avatarCachePath(apps[i]);
+		if (cachedPaths.insert(path).second) avatarCacheApps.push_back(i);
+	}
+	LightLock_Lock(&avatarCacheLock);
+	avatarCacheProgress.running = true;
+	avatarCacheProgress.downloading = false;
+	avatarCacheProgress.checked = 0;
+	avatarCacheProgress.total = avatarCacheApps.size();
+	avatarCacheProgress.failed = 0;
+	avatarCacheProgress.transfer = 0.0f;
+	LightLock_Unlock(&avatarCacheLock);
+	avatarCacheThread = threadCreate(cacheCatalogAvatars, NULL, 0x20000, 0x32, -2, false);
+	if (!avatarCacheThread) {
+		LightLock_Lock(&avatarCacheLock);
+		avatarCacheProgress.running = false;
+		LightLock_Unlock(&avatarCacheLock);
+		setStatus("Could not start the icon cache worker; showing placeholders.");
+		loadVisibleAvatars();
+		return;
+	}
+	avatarCacheFinalizePending = true;
+}
+
+void finishAvatarCacheIfReady() {
+	if (!avatarCacheFinalizePending) return;
+	const AvatarCacheProgress cache = readAvatarCacheProgress();
+	if (cache.running) return;
+	threadJoin(avatarCacheThread, U64_MAX);
+	threadFree(avatarCacheThread);
+	avatarCacheThread = NULL;
+	avatarCacheFinalizePending = false;
+	if (cache.failed) {
 		char message[96];
 		snprintf(message, sizeof(message), "Catalog loaded; %lu profile icons failed.",
-		         static_cast<unsigned long>(failed));
+		         static_cast<unsigned long>(cache.failed));
 		setStatus(message);
 	}
+	loadVisibleAvatars();
 }
 
 void loadVisibleAvatars() {
@@ -1015,13 +1108,9 @@ void loadCatalog() {
 	char message[80];
 	snprintf(message, sizeof(message), "Loaded %lu homebrew releases.",
 	         static_cast<unsigned long>(apps.size()));
-	avatarCaching = true;
-	avatarCacheChecked = 0;
-	avatarCacheTotal = apps.size();
 	setStatus(message);
 	activeTab = Browse;
-	cacheCatalogAvatars();
-	loadVisibleAvatars();
+	startAvatarCache();
 	draw();
 }
 
@@ -1163,6 +1252,7 @@ void changeTab(int direction) {
 } // namespace
 
 int main() {
+	LightLock_Init(&avatarCacheLock);
 	gfxInitDefault();
 	if (!C3D_Init(C3D_DEFAULT_CMDBUF_SIZE) || !C2D_Init(C2D_DEFAULT_MAX_OBJECTS)) {
 		gfxExit();
@@ -1214,6 +1304,11 @@ int main() {
 		hidScanInput();
 		const u32 down = hidKeysDown();
 		if (down & KEY_START) break;
+		if (avatarCacheFinalizePending) {
+			finishAvatarCacheIfReady();
+			draw();
+			continue;
+		}
 		if (down & KEY_L) changeTab(-1);
 		if (down & KEY_R) changeTab(1);
 		if (down & KEY_TOUCH) {
@@ -1279,6 +1374,12 @@ int main() {
 		render();
 	}
 
+	if (avatarCacheThread) {
+		threadJoin(avatarCacheThread, U64_MAX);
+		threadFree(avatarCacheThread);
+		avatarCacheThread = NULL;
+		avatarCacheFinalizePending = false;
+	}
 	releaseAvatarTextures();
 	if (curlReady) curl_global_cleanup();
 	if (socReady) socExit();

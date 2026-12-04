@@ -31,8 +31,10 @@ bottom-screen tab labels or use L/R to switch between Browse, Download, and
 Queue. Press B during an app download to cancel it and return to Browse.
 Profile images are cached by creator under `/3ds/GH-App-Store/avatars/`;
 existing app-keyed images are reused and migrated, and only missing or invalid
-cached images are downloaded. The current page's cached icons are loaded as
-needed as you browse.
+cached images are downloaded. Cache checks and missing-image downloads run in
+the background; a centered progress panel stays visible until the initial icon
+pass finishes. The current page's cached icons are loaded as needed as you
+browse.
 
 ## Build the 3DS app
 
