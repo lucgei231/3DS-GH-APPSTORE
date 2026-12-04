@@ -35,10 +35,13 @@ is saved to `/3ds/GH-App-Store/settings.cfg` and restored on the next launch.
 Press B during an app download to cancel it and return to Browse.
 Profile images are cached by creator under `/3ds/GH-App-Store/avatars/`;
 existing app-keyed images are reused and migrated, and only missing or invalid
-cached images are downloaded. Cache checks and missing-image downloads run in
-the background; a centered progress panel stays visible until the initial icon
-pass finishes. The current page's cached icons are loaded as needed as you
-browse.
+cached images are downloaded. The app saves the last catalog whose icon pass
+completed to `/3ds/GH-App-Store/catalog-cache.json`. On launch or refresh, it
+compares the app list with that saved catalog; if unchanged, it skips the
+catalog-wide image check/download screen and loads the current page's cached
+icons. When the app list changes, cache checks and missing-image downloads run
+in the background with a centered progress panel. Images for other pages load
+in the background as you browse.
 
 ## Build the 3DS app
 

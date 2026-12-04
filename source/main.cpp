@@ -283,6 +283,7 @@ LightLock avatarCacheLock;
 Thread avatarCacheThread = NULL;
 bool avatarCacheFinalizePending = false;
 std::vector<size_t> avatarCacheApps;
+std::string catalogCacheCandidate;
 struct PendingAvatarTexture {
 	size_t appIndex;
 	std::string texturePath;
@@ -392,6 +393,50 @@ std::string readCatalogUrl() {
 	while (!url.empty() && (url[url.size() - 1] == '\r' || url[url.size() - 1] == '\n' ||
 	       url[url.size() - 1] == ' ' || url[url.size() - 1] == '\t')) url.erase(url.size() - 1);
 	return url.empty() ? std::string(kPagesRoot) + "catalog.json" : url;
+}
+
+bool jsonValuesEqual(const Json &left, const Json &right) {
+	if (left.type != right.type || left.text != right.text ||
+	    left.items.size() != right.items.size() ||
+	    left.fields.size() != right.fields.size())
+		return false;
+	for (size_t i = 0; i < left.items.size(); ++i)
+		if (!jsonValuesEqual(left.items[i], right.items[i])) return false;
+	for (size_t i = 0; i < left.fields.size(); ++i) {
+		const Json *match = right.get(left.fields[i].first.c_str());
+		if (!match || !jsonValuesEqual(left.fields[i].second, *match)) return false;
+	}
+	return true;
+}
+
+bool cachedCatalogMatches(const Json &appsList) {
+	FILE *file = fopen("sdmc:/3ds/GH-App-Store/catalog-cache.json", "rb");
+	if (!file) return false;
+	std::string cached;
+	char buffer[1024];
+	while (cached.size() <= kCatalogLimit) {
+		const size_t count = fread(buffer, 1, sizeof(buffer), file);
+		cached.append(buffer, count);
+		if (count < sizeof(buffer)) break;
+	}
+	const bool readFailed = ferror(file) != 0;
+	fclose(file);
+	if (readFailed || cached.size() > kCatalogLimit) return false;
+	Json root;
+	JsonParser parser(cached);
+	if (!parser.parse(root) || root.type != Json::Object) return false;
+	const Json *oldApps = root.get("apps");
+	return oldApps && jsonValuesEqual(*oldApps, appsList);
+}
+
+bool saveCatalogCache() {
+	FILE *file = fopen("sdmc:/3ds/GH-App-Store/catalog-cache.json", "wb");
+	if (!file) return false;
+	const bool written =
+		fwrite(catalogCacheCandidate.data(), 1, catalogCacheCandidate.size(), file) ==
+		catalogCacheCandidate.size();
+	const bool closed = fclose(file) == 0;
+	return written && closed;
 }
 
 u32 avatarColor(size_t index) {
@@ -1152,6 +1197,8 @@ void finishAvatarCacheIfReady() {
 		snprintf(message, sizeof(message), "Catalog loaded; %lu profile icons failed.",
 		         static_cast<unsigned long>(cache.failed));
 		setStatus(message);
+	} else if (!saveCatalogCache()) {
+		setStatus("Icons cached, but the catalog cache could not be saved.");
 	}
 	loadVisibleAvatars();
 }
@@ -1303,6 +1350,7 @@ void parseCatalog(const std::string &body) {
 		setStatus("The catalog has no apps list.");
 		return;
 	}
+	const bool catalogUnchanged = cachedCatalogMatches(*appList);
 	std::vector<App> loaded;
 	for (size_t i = 0; i < appList->items.size(); ++i) {
 		const Json &item = appList->items[i];
@@ -1343,7 +1391,13 @@ void parseCatalog(const std::string &body) {
 	         static_cast<unsigned long>(apps.size()));
 	setStatus(message);
 	activeTab = Browse;
-	startAvatarCache();
+	if (catalogUnchanged) {
+		setStatus("Catalog unchanged; skipping the icon download screen.");
+		loadVisibleAvatars();
+	} else {
+		catalogCacheCandidate = body;
+		startAvatarCache();
+	}
 	draw();
 }
 
