@@ -19,12 +19,15 @@ the app's catalog API; it is not the user interface.
   modern TLS. Certificate-chain verification remains disabled for compatibility
   with the console; use trusted networks when downloading files.
 
-The app's browse screen uses a five-column grid with GitHub profile avatars.
-Tap the bottom-screen tab labels or use L/R to switch between Browse, Details,
-and Downloads; use the D-pad to select apps and release formats. Press A to
-download and install a CIA, or download and copy a 3DSX directly to the `/3ds/`
-Homebrew Launcher folder. Press Y to process every supported asset in the
-selected release.
+The Browse screen shows a five-column, two-row app grid on the top screen, with
+cached GitHub profile avatars. Use the D-pad to move the selection; the bottom
+screen shows the selected app's GitHub description and creator. Press Y to
+search app names, creators, repositories, and descriptions. Press A to open
+that app's release/download page, select a CIA or 3DSX, and press A to download
+and install it. CIA files are installed through the 3DS title installer;
+3DSX files are copied to the `/3ds/` Homebrew Launcher folder. Tap the
+bottom-screen tab labels or use L/R to switch between Browse, Download, and
+Queue.
 
 ## Build the 3DS app
 
