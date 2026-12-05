@@ -21,6 +21,10 @@ APPS_DIR = DOCS / "apps"
 API = "https://api.github.com"
 TOPICS = ("3ds", "3ds-homebrew")
 PRIORITIZED_OWNER = "lucgei231"
+PINNED_REPOSITORIES = ("QuizFabric/QuizFabric-3DS",)
+PINNED_REPOSITORY_SLUGS = frozenset(
+    full_name.replace("/", "-").casefold() for full_name in PINNED_REPOSITORIES
+)
 SEARCH_PAGE_SIZE = 100
 SEARCH_RESULT_LIMIT = 1_000
 SEARCH_START_DATE = date(2008, 1, 1)
@@ -74,6 +78,11 @@ def repository_candidates(api: GitHubApi) -> list[dict[str, Any]]:
         candidates = _search_topic_repositories(api, topic)
         for repo in candidates:
             repositories[repo["full_name"].lower()] = repo
+    for full_name in PINNED_REPOSITORIES:
+        repo = api.get(f"{API}/repos/{full_name}")
+        if not isinstance(repo, dict) or not repo.get("full_name"):
+            raise RuntimeError(f"GitHub API returned invalid repository data for {full_name}.")
+        repositories[repo["full_name"].lower()] = repo
     ranked = sorted(
         repositories.values(),
         key=lambda repo: (
@@ -200,6 +209,7 @@ def build_catalog(
             )
     apps.sort(
         key=lambda app: (
+            app["slug"].casefold() not in PINNED_REPOSITORY_SLUGS,
             app["owner"].casefold() != PRIORITIZED_OWNER,
             -app["stars"],
             app["slug"],
@@ -209,7 +219,7 @@ def build_catalog(
     return {
         "schema_version": 1,
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "source": "GitHub repository topics, lucgei231 repositories, and latest releases",
+        "source": "GitHub repository topics, pinned repositories, and latest releases",
         "apps": apps,
     }
 

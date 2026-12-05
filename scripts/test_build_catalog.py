@@ -35,8 +35,19 @@ class FakeApi:
         ]
 
     def get(self, url):
-        if "/users/lucgei231/repos?" in url:
-            raise AssertionError("Repository collection must only search configured topics.")
+        if url.endswith("/repos/QuizFabric/QuizFabric-3DS"):
+            return {
+                "full_name": "QuizFabric/QuizFabric-3DS",
+                "name": "QuizFabric-3DS",
+                "owner": {
+                    "login": "QuizFabric",
+                    "avatar_url": "https://example.test/quizfabric.png",
+                },
+                "description": "A Kahoot-like quiz app for the 3DS",
+                "html_url": "https://github.com/QuizFabric/QuizFabric-3DS",
+                "stargazers_count": 1,
+                "topics": [],
+            }
         if "/search/repositories?" in url:
             query = parse_qs(urlparse(url).query)["q"][0]
             topic = query.split(":", 1)[1].split()[0]
@@ -57,6 +68,20 @@ class FakeApi:
                     {"name": "source.zip", "size": 4096, "browser_download_url": "https://asset.test/source.zip"},
                 ],
             }
+        if url.endswith("/repos/QuizFabric/QuizFabric-3DS/releases/latest"):
+            return {
+                "tag_name": "b50",
+                "name": "build 50",
+                "published_at": "2026-10-23T08:57:30Z",
+                "html_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/tag/b50",
+                "assets": [
+                    {
+                        "name": "QuizFabric3DSProd.3dsx",
+                        "size": 1366116,
+                        "browser_download_url": "https://asset.test/QuizFabric3DSProd.3dsx",
+                    }
+                ],
+            }
         raise build_catalog.NotFound(url)
 
 
@@ -65,8 +90,13 @@ class TopCandidatesSearchApi:
         self.pages = []
 
     def get(self, url):
-        if "/users/lucgei231/repos?" in url:
-            raise AssertionError("Repository collection must only search configured topics.")
+        if url.endswith("/repos/QuizFabric/QuizFabric-3DS"):
+            return {
+                "full_name": "QuizFabric/QuizFabric-3DS",
+                "stargazers_count": 0,
+                "owner": {"login": "QuizFabric"},
+                "topics": [],
+            }
         params = parse_qs(urlparse(url).query)
         query = params["q"][0]
         topic = query.split(":", 1)[1].split()[0]
@@ -148,11 +178,23 @@ class CatalogTests(unittest.TestCase):
     def test_selects_only_releases_with_supported_assets(self):
         api = FakeApi()
         catalog = build_catalog.build_catalog(api)
-        self.assertEqual(len(catalog["apps"]), 1)
-        app = catalog["apps"][0]
-        self.assertEqual(app["slug"], "maker-popular")
-        self.assertEqual([asset["format"] for asset in app["assets"]], ["cia", "3dsx"])
-        self.assertEqual(app["stars"], 250)
+        self.assertEqual(len(catalog["apps"]), 2)
+        apps_by_slug = {app["slug"]: app for app in catalog["apps"]}
+        self.assertIn("maker-popular", apps_by_slug)
+        self.assertIn("quizfabric-quizfabric-3ds", apps_by_slug)
+        self.assertEqual(
+            [asset["format"] for asset in apps_by_slug["maker-popular"]["assets"]],
+            ["cia", "3dsx"],
+        )
+        self.assertEqual(apps_by_slug["maker-popular"]["stars"], 250)
+        self.assertEqual(
+            apps_by_slug["quizfabric-quizfabric-3ds"]["assets"][0]["format"],
+            "3dsx",
+        )
+        self.assertEqual(
+            apps_by_slug["quizfabric-quizfabric-3ds"]["release"]["tag_name"],
+            "b50",
+        )
         self.assertEqual(build_catalog.TOPICS, ("3ds", "3ds-homebrew"))
         self.assertEqual(api.searched_topics, list(build_catalog.TOPICS))
 
@@ -161,7 +203,11 @@ class CatalogTests(unittest.TestCase):
         repos = build_catalog.repository_candidates(api)
         self.assertEqual(
             len(repos),
-            len(build_catalog.TOPICS) * 300,
+            len(build_catalog.TOPICS) * 300 + 1,
+        )
+        self.assertIn(
+            "QuizFabric/QuizFabric-3DS",
+            [repo["full_name"] for repo in repos],
         )
         self.assertEqual(
             [repo["stargazers_count"] for repo in repos],
@@ -204,6 +250,13 @@ class CatalogTests(unittest.TestCase):
                 "owner": {"login": "lucgei231"},
             }
         )
+        candidates.append(
+            {
+                "full_name": "QuizFabric/QuizFabric-3DS",
+                "stargazers_count": 0,
+                "owner": {"login": "QuizFabric"},
+            }
+        )
         checked = []
 
         def qualifying_app(_api, repo):
@@ -217,8 +270,12 @@ class CatalogTests(unittest.TestCase):
         with patch("build_catalog.app_from_release", side_effect=qualifying_app):
             catalog = build_catalog.build_catalog(object(), candidates)
 
-        self.assertEqual(len(checked), 251)
+        self.assertEqual(len(checked), 252)
         self.assertEqual(len(catalog["apps"]), build_catalog.MAX_REPOSITORIES)
+        self.assertEqual(
+            catalog["apps"][0]["slug"],
+            "QuizFabric-QuizFabric-3DS",
+        )
         self.assertIn(
             "lucgei231-low-star-app",
             [app["slug"] for app in catalog["apps"]],
@@ -228,8 +285,10 @@ class CatalogTests(unittest.TestCase):
                 app["stars"]
                 for app in catalog["apps"]
                 if app["owner"] != build_catalog.PRIORITIZED_OWNER
+                and app["slug"].casefold()
+                not in build_catalog.PINNED_REPOSITORY_SLUGS
             ),
-            list(range(902, 1001)),
+            list(range(903, 1001)),
         )
 
     def test_candidate_repositories_are_included_only_with_supported_release_assets(self):

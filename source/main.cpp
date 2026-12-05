@@ -1193,12 +1193,20 @@ void finishAvatarCacheIfReady() {
 	threadFree(avatarCacheThread);
 	avatarCacheThread = NULL;
 	avatarCacheFinalizePending = false;
-	if (cache.failed) {
-		char message[96];
-		snprintf(message, sizeof(message), "Catalog loaded; %lu profile icons failed.",
+	const bool cacheSaved = saveCatalogCache();
+	if (cache.failed && cacheSaved) {
+		char message[160];
+		snprintf(message, sizeof(message),
+		         "Catalog loaded; %lu profile icons unavailable until the catalog changes.",
 		         static_cast<unsigned long>(cache.failed));
 		setStatus(message);
-	} else if (!saveCatalogCache()) {
+	} else if (cache.failed) {
+		char message[160];
+		snprintf(message, sizeof(message),
+		         "Catalog loaded; %lu profile icons failed and the catalog cache could not be saved.",
+		         static_cast<unsigned long>(cache.failed));
+		setStatus(message);
+	} else if (!cacheSaved) {
 		setStatus("Icons cached, but the catalog cache could not be saved.");
 	}
 	loadVisibleAvatars();

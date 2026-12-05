@@ -9,8 +9,9 @@ the app's catalog API; it is not the user interface.
 
 - Queries the catalog generated only from repositories tagged `3ds` or
   `3ds-homebrew`.
-- Lists up to 100 qualifying apps, ranked by stars. Public repositories owned
-  by `lucgei231` are included and prioritized regardless of stars.
+- Lists up to 100 qualifying apps. Topic-matching repositories owned by
+  `lucgei231` are prioritized regardless of stars, and
+  `QuizFabric/QuizFabric-3DS` is always checked and prioritized.
 - Downloads selected release assets to the SD card.
 - Installs CIA files through the 3DS AM title-install service after download.
 - Copies 3DSX files directly into `/3ds/` for Homebrew Launcher.
@@ -37,13 +38,13 @@ is saved to `/3ds/GH-App-Store/settings.cfg` and restored on the next launch.
 Press B during an app download to cancel it and return to Browse.
 Profile images are cached by creator under `/3ds/GH-App-Store/avatars/`;
 existing app-keyed images are reused and migrated, and only missing or invalid
-cached images are downloaded. The app saves the last catalog whose icon pass
-completed to `/3ds/GH-App-Store/catalog-cache.json`. On launch or refresh, it
-compares the app list with that saved catalog; if unchanged, it skips the
-catalog-wide image check/download screen and loads the current page's cached
-icons. When the app list changes, cache checks and missing-image downloads run
-in the background with a centered progress panel. Images for other pages load
-in the background as you browse.
+cached images are downloaded. The app saves the last catalog whose icon check
+finished to `/3ds/GH-App-Store/catalog-cache.json`, even if some icon downloads
+failed. On launch or refresh, it compares the app list with that saved catalog;
+if unchanged, it does not retry failed icon downloads. When the app list
+changes, cache checks and missing-image downloads run in the background with a
+centered progress panel. Images for other pages load in the background as you
+browse.
 
 ## Build the 3DS app
 
@@ -72,7 +73,8 @@ The workflow runs once daily at midnight UTC to avoid unnecessary GitHub API
 requests. You can also start it on demand from the **Actions** tab by choosing
 **Build GitHub Pages catalog** and clicking **Run workflow**. It searches the
 GitHub repository API only for the `3ds` and `3ds-homebrew` topic tags, merges
-duplicates, and checks matching candidates' latest releases. Repositories
+duplicates, and checks matching candidates' latest releases. It also checks
+`QuizFabric/QuizFabric-3DS` regardless of topic or star count. Repositories
 owned by `lucgei231` are included only when they match one of those topics. It writes:
 
 - `docs/catalog.json` — the sorted catalog consumed by the 3DS app.
@@ -91,11 +93,12 @@ place a plain-text URL in
 The workflow searches every repository matching either of the two topics, splitting large
 searches by creation date to work around GitHub's 1,000-result-per-query limit.
 It checks each unique candidate's latest release, then publishes up to 100
-qualifying apps with a CIA or 3DSX asset. Qualifying public repositories owned
-by `lucgei231` are prioritized regardless of stars when they match a topic;
-remaining slots go to the highest-starred qualifying apps. The script checks
-that the authenticated API quota can cover all release checks before starting
-them.
+qualifying apps with a CIA or 3DSX asset. The pinned
+`QuizFabric/QuizFabric-3DS` app is prioritized first; qualifying public
+repositories owned by `lucgei231` are prioritized next regardless of stars
+when they match a topic. Remaining slots go to the highest-starred qualifying
+apps. The script checks that the authenticated API quota can cover all release
+checks before starting them.
 
 Catalog generation uses only the Python standard library. Run its tests with:
 
