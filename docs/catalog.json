@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:15:47Z",
+  "generated_at": "2026-12-05T05:55:03Z",
   "source": "GitHub repository topics, lucgei231 repositories, and latest releases",
   "apps": [
     {
@@ -10,7 +10,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3147,
+      "stars": 3148,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -49,7 +49,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1354,
+      "stars": 1356,
       "topics": [
         "3ds",
         "cpp",
@@ -181,7 +181,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
       "description": "PSPident clone for 3DS",
       "html_url": "https://github.com/joel16/3DSident",
-      "stars": 384,
+      "stars": 385,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -217,7 +217,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
       "description": "3DShell - (Pronounced 3D Shell) is a multi purpose file manager for the Nintendo 3DS. Heavily inspired by the CyanogenMod/LineageOS file manager.",
       "html_url": "https://github.com/joel16/3DShell",
-      "stars": 369,
+      "stars": 370,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -599,7 +599,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 143,
+      "stars": 144,
       "topics": [
         "3ds",
         "devkitpro",
@@ -813,7 +813,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 132,
+      "stars": 134,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1147,6 +1147,37 @@
       ]
     },
     {
+      "slug": "mkworldbigfan-mycoolmusicplayer",
+      "name": "MyCoolMusicPlayer",
+      "owner": "mkworldbigfan",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
+      "description": "repo for a cool music player that i made!",
+      "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer",
+      "stars": 59,
+      "topics": [
+        "2ds",
+        "3ds",
+        "3ds-homebrew",
+        "cia",
+        "fbi",
+        "homebrew"
+      ],
+      "release": {
+        "tag_name": "Release4wecanpleasestop",
+        "name": "1.2 !!",
+        "published_at": "2026-11-30T07:31:21Z",
+        "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/tag/Release4wecanpleasestop"
+      },
+      "assets": [
+        {
+          "name": "mycool3dsmp.cia",
+          "format": "cia",
+          "size": 6886336,
+          "download_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/download/Release4wecanpleasestop/mycool3dsmp.cia"
+        }
+      ]
+    },
+    {
       "slug": "rsduck-craftus_reloaded",
       "name": "craftus_reloaded",
       "owner": "RSDuck",
@@ -1218,37 +1249,6 @@
           "format": "cia",
           "size": 2915264,
           "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mkworldbigfan-mycoolmusicplayer",
-      "name": "MyCoolMusicPlayer",
-      "owner": "mkworldbigfan",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
-      "description": "repo for a cool music player that i made!",
-      "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer",
-      "stars": 55,
-      "topics": [
-        "2ds",
-        "3ds",
-        "3ds-homebrew",
-        "cia",
-        "fbi",
-        "homebrew"
-      ],
-      "release": {
-        "tag_name": "Release4wecanpleasestop",
-        "name": "1.2 !!",
-        "published_at": "2026-11-30T07:31:21Z",
-        "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/tag/Release4wecanpleasestop"
-      },
-      "assets": [
-        {
-          "name": "mycool3dsmp.cia",
-          "format": "cia",
-          "size": 6886336,
-          "download_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/download/Release4wecanpleasestop/mycool3dsmp.cia"
         }
       ]
     },
@@ -2421,6 +2421,34 @@
       ]
     },
     {
+      "slug": "liamtrader43-tmn3ds",
+      "name": "TMN3DS",
+      "owner": "LiamTrader43",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
+      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
+      "html_url": "https://github.com/LiamTrader43/TMN3DS",
+      "stars": 13,
+      "topics": [
+        "3ds-homebrew",
+        "port",
+        "tmnt"
+      ],
+      "release": {
+        "tag_name": "v1.0.2",
+        "name": "TMN3DS 1.0.2",
+        "published_at": "2026-12-03T21:54:45Z",
+        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
+      },
+      "assets": [
+        {
+          "name": "TMN3DS.cia",
+          "format": "cia",
+          "size": 1348032,
+          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
+        }
+      ]
+    },
+    {
       "slug": "themezernx-themezer-3ds",
       "name": "Themezer-3DS",
       "owner": "ThemezerNX",
@@ -2456,6 +2484,41 @@
           "format": "cia",
           "size": 4076480,
           "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "weigh13-spelunkr-3ds",
+      "name": "spelunkr-3ds",
+      "owner": "Weigh13",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
+      "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
+      "html_url": "https://github.com/Weigh13/spelunkr-3ds",
+      "stars": 13,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "internet-archive",
+        "spelunkr"
+      ],
+      "release": {
+        "tag_name": "v1.1.0",
+        "name": "SPELUNKR for 3DS v1.1.0",
+        "published_at": "2026-12-01T17:48:58Z",
+        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.1.0"
+      },
+      "assets": [
+        {
+          "name": "spelunkr3ds.3dsx",
+          "format": "3dsx",
+          "size": 2775868,
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.3dsx"
+        },
+        {
+          "name": "spelunkr3ds.cia",
+          "format": "cia",
+          "size": 2208704,
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.cia"
         }
       ]
     },
@@ -2589,41 +2652,6 @@
           "format": "cia",
           "size": 1384518592,
           "download_url": "https://github.com/thatsammyy/Minecraft-Story-Mode-3DS-Edition/releases/download/1.0.0/Episode5.cia"
-        }
-      ]
-    },
-    {
-      "slug": "weigh13-spelunkr-3ds",
-      "name": "spelunkr-3ds",
-      "owner": "Weigh13",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
-      "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
-      "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-      "stars": 11,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "internet-archive",
-        "spelunkr"
-      ],
-      "release": {
-        "tag_name": "v1.1.0",
-        "name": "SPELUNKR for 3DS v1.1.0",
-        "published_at": "2026-12-01T17:48:58Z",
-        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.1.0"
-      },
-      "assets": [
-        {
-          "name": "spelunkr3ds.3dsx",
-          "format": "3dsx",
-          "size": 2775868,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.3dsx"
-        },
-        {
-          "name": "spelunkr3ds.cia",
-          "format": "cia",
-          "size": 2208704,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.cia"
         }
       ]
     },
@@ -2875,34 +2903,6 @@
           "format": "cia",
           "size": 295360,
           "download_url": "https://github.com/AntiMach/cookie-clicker-3ds/releases/download/1.0.0/CookieClicker3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "liamtrader43-tmn3ds",
-      "name": "TMN3DS",
-      "owner": "LiamTrader43",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
-      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
-      "html_url": "https://github.com/LiamTrader43/TMN3DS",
-      "stars": 8,
-      "topics": [
-        "3ds-homebrew",
-        "port",
-        "tmnt"
-      ],
-      "release": {
-        "tag_name": "v1.0.2",
-        "name": "TMN3DS 1.0.2",
-        "published_at": "2026-12-03T21:54:45Z",
-        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
-      },
-      "assets": [
-        {
-          "name": "TMN3DS.cia",
-          "format": "cia",
-          "size": 1348032,
-          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
         }
       ]
     },
