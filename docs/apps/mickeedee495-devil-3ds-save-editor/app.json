@@ -1,0 +1,52 @@
+{
+  "slug": "mickeedee495-devil-3ds-save-editor",
+  "name": "devil-3ds-save-editor",
+  "owner": "MickeeDee495",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/51221775?v=4",
+  "description": "Nintendo 3DS Save & Stash Editor (v1.0) and custom devil-3ds build (based on DevilutionX). Supports Single/Multiplayer Diablo & Hellfire saves, Stash gold & unique item injection, spells/stats, Bard/Barbarian unlocking, instant Undo, and Stash/Shop QoL controls.",
+  "html_url": "https://github.com/MickeeDee495/devil-3ds-save-editor",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "3dsx",
+    "cia",
+    "devil-3ds",
+    "devilutionx",
+    "diablo",
+    "hellfire",
+    "save-editor"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "Devil-3DS Save Editor v1.0 & Custom Build",
+    "published_at": "2026-11-15T07:48:54Z",
+    "html_url": "https://github.com/MickeeDee495/devil-3ds-save-editor/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "devil-3ds.3dsx",
+      "format": "3dsx",
+      "size": 19517152,
+      "download_url": "https://github.com/MickeeDee495/devil-3ds-save-editor/releases/download/v1.0/devil-3ds.3dsx"
+    },
+    {
+      "name": "devil-3ds.cia",
+      "format": "cia",
+      "size": 17945536,
+      "download_url": "https://github.com/MickeeDee495/devil-3ds-save-editor/releases/download/v1.0/devil-3ds.cia"
+    },
+    {
+      "name": "devil3ds_save_editor.3dsx",
+      "format": "3dsx",
+      "size": 279580,
+      "download_url": "https://github.com/MickeeDee495/devil-3ds-save-editor/releases/download/v1.0/devil3ds_save_editor.3dsx"
+    },
+    {
+      "name": "devil3ds_save_editor.cia",
+      "format": "cia",
+      "size": 498112,
+      "download_url": "https://github.com/MickeeDee495/devil-3ds-save-editor/releases/download/v1.0/devil3ds_save_editor.cia"
+    }
+  ]
+}

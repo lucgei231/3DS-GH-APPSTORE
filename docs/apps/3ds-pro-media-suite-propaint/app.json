@@ -1,0 +1,34 @@
+{
+  "slug": "3ds-pro-media-suite-propaint",
+  "name": "propaint",
+  "owner": "3DS-Pro-Media-Suite",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/343103685?v=4",
+  "description": "Layered drawing app for the Nintendo 3DS with stylus pressure.",
+  "html_url": "https://github.com/3DS-Pro-Media-Suite/propaint",
+  "stars": 4,
+  "topics": [
+    "3ds-homebrew",
+    "devkitpro",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.2",
+    "name": "Pro Paint 1.0.2",
+    "published_at": "2026-10-25T18:41:45Z",
+    "html_url": "https://github.com/3DS-Pro-Media-Suite/propaint/releases/tag/v1.0.2"
+  },
+  "assets": [
+    {
+      "name": "propaint.3dsx",
+      "format": "3dsx",
+      "size": 2638768,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/propaint/releases/download/v1.0.2/propaint.3dsx"
+    },
+    {
+      "name": "propaint.cia",
+      "format": "cia",
+      "size": 2724800,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/propaint/releases/download/v1.0.2/propaint.cia"
+    }
+  ]
+}

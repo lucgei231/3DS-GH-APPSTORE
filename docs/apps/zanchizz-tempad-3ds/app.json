@@ -1,0 +1,34 @@
+{
+  "slug": "zanchizz-tempad-3ds",
+  "name": "tempad-3ds",
+  "owner": "Zanchizz",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/143443865?v=4",
+  "description": "Simulador interactivo del TemPad de la TVA (Loki) para Nintendo 3DS Homebrew, desarrollado en C con citro2d y libctru.",
+  "html_url": "https://github.com/Zanchizz/tempad-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "citro2d",
+    "devkitpro",
+    "devkitpro-3ds",
+    "homebrew",
+    "libctru",
+    "loki",
+    "nintendo-3ds",
+    "tempad"
+  ],
+  "release": {
+    "tag_name": "0.1",
+    "name": "TemPad 3DS v0.1.0 - Initial Prototype",
+    "published_at": "2026-10-20T16:10:42Z",
+    "html_url": "https://github.com/Zanchizz/tempad-3ds/releases/tag/0.1"
+  },
+  "assets": [
+    {
+      "name": "tempad-3ds_0.1.3dsx",
+      "format": "3dsx",
+      "size": 163896,
+      "download_url": "https://github.com/Zanchizz/tempad-3ds/releases/download/0.1/tempad-3ds_0.1.3dsx"
+    }
+  ]
+}

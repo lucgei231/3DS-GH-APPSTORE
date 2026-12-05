@@ -1,0 +1,43 @@
+{
+  "slug": "ewanc26-indigo",
+  "name": "indigo",
+  "owner": "ewanc26",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/156911937?v=4",
+  "description": "A Bluesky client for the Nintendo 3DS.",
+  "html_url": "https://github.com/ewanc26/indigo",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "at-protocol",
+    "atproto",
+    "bluesky",
+    "c",
+    "citro2d",
+    "devkitpro",
+    "libctru",
+    "nintendo",
+    "nintendo-3ds",
+    "retrocomputing",
+    "social-networking"
+  ],
+  "release": {
+    "tag_name": "v0.21.0",
+    "name": "Indigo 0.21.0",
+    "published_at": "2026-11-28T07:20:59Z",
+    "html_url": "https://github.com/ewanc26/indigo/releases/tag/v0.21.0"
+  },
+  "assets": [
+    {
+      "name": "indigo-0.21.0.3dsx",
+      "format": "3dsx",
+      "size": 1740788,
+      "download_url": "https://github.com/ewanc26/indigo/releases/download/v0.21.0/indigo-0.21.0.3dsx"
+    },
+    {
+      "name": "indigo.3dsx",
+      "format": "3dsx",
+      "size": 1740788,
+      "download_url": "https://github.com/ewanc26/indigo/releases/download/v0.21.0/indigo.3dsx"
+    }
+  ]
+}

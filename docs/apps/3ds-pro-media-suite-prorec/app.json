@@ -1,0 +1,34 @@
+{
+  "slug": "3ds-pro-media-suite-prorec",
+  "name": "prorec",
+  "owner": "3DS-Pro-Media-Suite",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/343103685?v=4",
+  "description": "Audio recorder for the Nintendo 3DS with noise reduction.",
+  "html_url": "https://github.com/3DS-Pro-Media-Suite/prorec",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "devkitpro",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.1",
+    "name": "Pro Rec 1.0.1",
+    "published_at": "2026-10-25T18:41:41Z",
+    "html_url": "https://github.com/3DS-Pro-Media-Suite/prorec/releases/tag/v1.0.1"
+  },
+  "assets": [
+    {
+      "name": "prorec.3dsx",
+      "format": "3dsx",
+      "size": 1966096,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/prorec/releases/download/v1.0.1/prorec.3dsx"
+    },
+    {
+      "name": "prorec.cia",
+      "format": "cia",
+      "size": 880576,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/prorec/releases/download/v1.0.1/prorec.cia"
+    }
+  ]
+}

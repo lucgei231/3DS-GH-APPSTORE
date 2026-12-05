@@ -1,0 +1,39 @@
+{
+  "slug": "darthtigerson-abs3ds",
+  "name": "ABS3DS",
+  "owner": "DarthTigerson",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/109550180?v=4",
+  "description": "A native player for Audiobook Shelf for 3DS and New 3DS",
+  "html_url": "https://github.com/DarthTigerson/ABS3DS",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "audiobook",
+    "audiobooks",
+    "audiobookshelf",
+    "audiobookshelf-client",
+    "nintendo-3ds",
+    "self-hosted",
+    "selfhosted"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "v1.2.0",
+    "published_at": "2026-10-10T17:14:18Z",
+    "html_url": "https://github.com/DarthTigerson/ABS3DS/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "shelf3ds.3dsx",
+      "format": "3dsx",
+      "size": 1819700,
+      "download_url": "https://github.com/DarthTigerson/ABS3DS/releases/download/v1.2.0/shelf3ds.3dsx"
+    },
+    {
+      "name": "shelf3ds.cia",
+      "format": "cia",
+      "size": 1770432,
+      "download_url": "https://github.com/DarthTigerson/ABS3DS/releases/download/v1.2.0/shelf3ds.cia"
+    }
+  ]
+}

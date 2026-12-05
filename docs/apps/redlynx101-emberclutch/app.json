@@ -1,0 +1,41 @@
+{
+  "slug": "redlynx101-emberclutch",
+  "name": "emberclutch",
+  "owner": "RedLynx101",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/115397735?v=4",
+  "description": "Emberclutch: Skyreach Valley. Raise, train and ride dragons in a cozy valley: a free, open-source homebrew game for the Nintendo 3DS.",
+  "html_url": "https://github.com/RedLynx101/emberclutch",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "citro3d",
+    "devkitpro",
+    "dragons",
+    "game",
+    "homebrew",
+    "homebrew-game",
+    "nintendo-3ds",
+    "virtual-pet"
+  ],
+  "release": {
+    "tag_name": "v1.0.2",
+    "name": "Emberclutch: Skyreach Valley 1.0.2",
+    "published_at": "2026-10-05T19:21:53Z",
+    "html_url": "https://github.com/RedLynx101/emberclutch/releases/tag/v1.0.2"
+  },
+  "assets": [
+    {
+      "name": "emberclutch.3dsx",
+      "format": "3dsx",
+      "size": 78118296,
+      "download_url": "https://github.com/RedLynx101/emberclutch/releases/download/v1.0.2/emberclutch.3dsx"
+    },
+    {
+      "name": "emberclutch.cia",
+      "format": "cia",
+      "size": 78689216,
+      "download_url": "https://github.com/RedLynx101/emberclutch/releases/download/v1.0.2/emberclutch.cia"
+    }
+  ]
+}

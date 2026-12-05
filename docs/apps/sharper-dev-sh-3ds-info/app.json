@@ -1,0 +1,32 @@
+{
+  "slug": "sharper-dev-sh-3ds-info",
+  "name": "SH-3DS-Info",
+  "owner": "Sharper-Dev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/173608664?v=4",
+  "description": "Simple Nintendo 3DS homebrew that shows the system info and test input.",
+  "html_url": "https://github.com/Sharper-Dev/SH-3DS-Info",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "info",
+    "input",
+    "lua",
+    "system"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.0.0",
+    "published_at": "2026-06-12T22:45:19Z",
+    "html_url": "https://github.com/Sharper-Dev/SH-3DS-Info/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "SH.3DS.Info.cia",
+      "format": "cia",
+      "size": 1893312,
+      "download_url": "https://github.com/Sharper-Dev/SH-3DS-Info/releases/download/v1.0.0/SH.3DS.Info.cia"
+    }
+  ]
+}

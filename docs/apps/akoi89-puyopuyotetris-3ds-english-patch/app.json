@@ -1,0 +1,43 @@
+{
+  "slug": "akoi89-puyopuyotetris-3ds-english-patch",
+  "name": "puyopuyotetris-3ds-english-patch",
+  "owner": "Akoi89",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
+  "description": "Sega's official English text and voices carried onto the Japanese 3DS Puyo Puyo Tetris, DLC included",
+  "html_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "english-patch",
+    "fan-translation",
+    "localization",
+    "nintendo-3ds",
+    "puyo-puyo",
+    "puyo-puyo-tetris",
+    "python",
+    "rom-hacking",
+    "sega",
+    "tetris",
+    "translation"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.0.0 tag, current build 1.1.7 / DLC 0.3.3",
+    "published_at": "2026-09-04T22:42:56Z",
+    "html_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "PuyoPuyoTetris-DLC-JP-voices-0.3.3.cia",
+      "format": "cia",
+      "size": 102921088,
+      "download_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch/releases/download/v1.0.0/PuyoPuyoTetris-DLC-JP-voices-0.3.3.cia"
+    },
+    {
+      "name": "PuyoPuyoTetris-DLC-patched.cia",
+      "format": "cia",
+      "size": 98640768,
+      "download_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch/releases/download/v1.0.0/PuyoPuyoTetris-DLC-patched.cia"
+    }
+  ]
+}

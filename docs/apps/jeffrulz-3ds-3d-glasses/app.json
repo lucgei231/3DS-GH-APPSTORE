@@ -1,0 +1,32 @@
+{
+  "slug": "jeffrulz-3ds-3d-glasses",
+  "name": "3DS-3D-Glasses",
+  "owner": "JeffRuLz",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/14222721?v=4",
+  "description": "Use your 3DS as a pair of 3D glasses.",
+  "html_url": "https://github.com/JeffRuLz/3DS-3D-Glasses",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v2022.10.31",
+    "name": "Initial Release",
+    "published_at": "2022-11-01T04:14:05Z",
+    "html_url": "https://github.com/JeffRuLz/3DS-3D-Glasses/releases/tag/v2022.10.31"
+  },
+  "assets": [
+    {
+      "name": "3DGlasses.3dsx",
+      "format": "3dsx",
+      "size": 198932,
+      "download_url": "https://github.com/JeffRuLz/3DS-3D-Glasses/releases/download/v2022.10.31/3DGlasses.3dsx"
+    },
+    {
+      "name": "3DGlasses.cia",
+      "format": "cia",
+      "size": 542144,
+      "download_url": "https://github.com/JeffRuLz/3DS-3D-Glasses/releases/download/v2022.10.31/3DGlasses.cia"
+    }
+  ]
+}

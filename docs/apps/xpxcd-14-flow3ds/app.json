@@ -1,0 +1,35 @@
+{
+  "slug": "xpxcd-14-flow3ds",
+  "name": "flow3ds",
+  "owner": "xpxcd-14",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/292310857?v=4",
+  "description": "Flow Free clone for the Nintendo 3DS",
+  "html_url": "https://github.com/xpxcd-14/flow3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "flow3ds 1.1.0",
+    "published_at": "2026-12-05T04:16:20Z",
+    "html_url": "https://github.com/xpxcd-14/flow3ds/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "flowfree3ds.3dsx",
+      "format": "3dsx",
+      "size": 2596976,
+      "download_url": "https://github.com/xpxcd-14/flow3ds/releases/download/v1.1.0/flowfree3ds.3dsx"
+    },
+    {
+      "name": "flowfree3ds.cia",
+      "format": "cia",
+      "size": 2937792,
+      "download_url": "https://github.com/xpxcd-14/flow3ds/releases/download/v1.1.0/flowfree3ds.cia"
+    }
+  ]
+}

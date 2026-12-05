@@ -1,0 +1,37 @@
+{
+  "slug": "ndvillalona-blip-sd-game-transfer",
+  "name": "sd-game-transfer",
+  "owner": "ndvillalona-blip",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/289183198?v=4",
+  "description": "SD Game Transfer - copia archivos y respalda partidas en la SD desde una Nintendo 2DS/3DS. Por frisk.",
+  "html_url": "https://github.com/ndvillalona-blip/sd-game-transfer",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "citro2d",
+    "homebrew",
+    "nintendo-2ds",
+    "nintendo-3ds",
+    "sd-card"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "SD Game Transfer 1.2.0 - con animaciones y CIA",
+    "published_at": "2026-11-15T22:17:24Z",
+    "html_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "sd-game-transfer.3dsx",
+      "format": "3dsx",
+      "size": 202244,
+      "download_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/download/v1.2.0/sd-game-transfer.3dsx"
+    },
+    {
+      "name": "sd-game-transfer.cia",
+      "format": "cia",
+      "size": 278464,
+      "download_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/download/v1.2.0/sd-game-transfer.cia"
+    }
+  ]
+}

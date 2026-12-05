@@ -1,0 +1,36 @@
+{
+  "slug": "sjtbutler-kaizo-ironmon-3ds",
+  "name": "kaizo-ironmon-3ds",
+  "owner": "SJTButler",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/61953543?v=4",
+  "description": "An on-device randomizer + tracker for Pokémon FireRed that runs the Kaizo Ironmon ruleset entirely on a Nintendo 3DS.",
+  "html_url": "https://github.com/SJTButler/kaizo-ironmon-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "gba",
+    "gen3",
+    "pokemon",
+    "pokemon-firered"
+  ],
+  "release": {
+    "tag_name": "v0.5.0",
+    "name": "v0.5.0",
+    "published_at": "2026-09-22T20:03:15Z",
+    "html_url": "https://github.com/SJTButler/kaizo-ironmon-3ds/releases/tag/v0.5.0"
+  },
+  "assets": [
+    {
+      "name": "kaizo-v0.5.0.cia",
+      "format": "cia",
+      "size": 1286080,
+      "download_url": "https://github.com/SJTButler/kaizo-ironmon-3ds/releases/download/v0.5.0/kaizo-v0.5.0.cia"
+    },
+    {
+      "name": "KaizoIronmon3DS.cia",
+      "format": "cia",
+      "size": 1286080,
+      "download_url": "https://github.com/SJTButler/kaizo-ironmon-3ds/releases/download/v0.5.0/KaizoIronmon3DS.cia"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "lafiabrew-3ds_wigle",
+  "name": "3ds_wigle",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "WiGLE 3DS — WiGLE-Wifi-1.4 CSV Wardriver, 2.4GHz Spectrum Analyzer & 3DS UDS Beacon Radar",
+  "html_url": "https://github.com/lafiabrew/3ds_wigle",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "uds",
+    "wardriving",
+    "wifi",
+    "wigle"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_wigle v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:52Z",
+    "html_url": "https://github.com/lafiabrew/3ds_wigle/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_wigle.3dsx",
+      "format": "3dsx",
+      "size": 177988,
+      "download_url": "https://github.com/lafiabrew/3ds_wigle/releases/download/v1.0.0/3ds_wigle.3dsx"
+    },
+    {
+      "name": "3ds_wigle.cia",
+      "format": "cia",
+      "size": 199616,
+      "download_url": "https://github.com/lafiabrew/3ds_wigle/releases/download/v1.0.0/3ds_wigle.cia"
+    }
+  ]
+}

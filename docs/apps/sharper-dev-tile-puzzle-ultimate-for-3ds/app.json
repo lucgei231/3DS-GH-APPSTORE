@@ -1,0 +1,32 @@
+{
+  "slug": "sharper-dev-tile-puzzle-ultimate-for-3ds",
+  "name": "Tile-Puzzle-Ultimate-For-3DS",
+  "owner": "Sharper-Dev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/173608664?v=4",
+  "description": " Tile Puzzle Ultimate port for Nintendo 3DS",
+  "html_url": "https://github.com/Sharper-Dev/Tile-Puzzle-Ultimate-For-3DS",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "game",
+    "homebrew",
+    "nintendo",
+    "port",
+    "puzzle",
+    "tile"
+  ],
+  "release": {
+    "tag_name": "0.1.0",
+    "name": "0.1.0",
+    "published_at": "2026-10-04T17:25:04Z",
+    "html_url": "https://github.com/Sharper-Dev/Tile-Puzzle-Ultimate-For-3DS/releases/tag/0.1.0"
+  },
+  "assets": [
+    {
+      "name": "tile-puzzle.cia",
+      "format": "cia",
+      "size": 3576768,
+      "download_url": "https://github.com/Sharper-Dev/Tile-Puzzle-Ultimate-For-3DS/releases/download/0.1.0/tile-puzzle.cia"
+    }
+  ]
+}

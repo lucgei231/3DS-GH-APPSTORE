@@ -1,0 +1,28 @@
+{
+  "slug": "mbaliver-ladxhd-3ds",
+  "name": "ladxhd-3ds",
+  "owner": "MBaliver",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
+  "description": "Link's Awakening DX HD running natively on the New Nintendo 3DS, with a dual-screen interface",
+  "html_url": "https://github.com/MBaliver/ladxhd-3ds",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.9.0",
+    "name": "Beta 0.9",
+    "published_at": "2026-12-04T21:33:12Z",
+    "html_url": "https://github.com/MBaliver/ladxhd-3ds/releases/tag/v0.9.0"
+  },
+  "assets": [
+    {
+      "name": "ladxhd3ds.cia",
+      "format": "cia",
+      "size": 5042624,
+      "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.0/ladxhd3ds.cia"
+    }
+  ]
+}

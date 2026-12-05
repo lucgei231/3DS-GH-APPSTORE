@@ -1,0 +1,36 @@
+{
+  "slug": "pet-the-cat-pet_the_cat_3ds_tui",
+  "name": "pet_the_cat_3ds_tui",
+  "owner": "Pet-the-cat",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/150846870?v=4",
+  "description": "A Nintendo 3DS terminal game that allows you to pet cats.",
+  "html_url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "clicker",
+    "clicker-game",
+    "clicker-games",
+    "clickergame",
+    "cookie-clicker",
+    "game",
+    "homebrew",
+    "nintendo-3ds",
+    "pet-the-cat"
+  ],
+  "release": {
+    "tag_name": "v0.3.0",
+    "name": "v0.3.0",
+    "published_at": "2024-03-12T22:01:02Z",
+    "html_url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/releases/tag/v0.3.0"
+  },
+  "assets": [
+    {
+      "name": "pet_the_cat_3ds_tui.3dsx",
+      "format": "3dsx",
+      "size": 881960,
+      "download_url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/releases/download/v0.3.0/pet_the_cat_3ds_tui.3dsx"
+    }
+  ]
+}

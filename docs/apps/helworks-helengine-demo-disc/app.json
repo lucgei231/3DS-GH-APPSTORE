@@ -1,0 +1,37 @@
+{
+  "slug": "helworks-helengine-demo-disc",
+  "name": "helengine-demo-disc",
+  "owner": "helworks",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/280174620?v=4",
+  "description": "helengine demo disc",
+  "html_url": "https://github.com/helworks/helengine-demo-disc",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "ds",
+    "game",
+    "game-development",
+    "game-engine",
+    "gamecube",
+    "homebrew",
+    "ps2",
+    "psp",
+    "psvita",
+    "wii",
+    "wiiu"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.00",
+    "published_at": "2026-09-11T23:25:00Z",
+    "html_url": "https://github.com/helworks/helengine-demo-disc/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DS_HelengineDemoDisc_v100.3dsx",
+      "format": "3dsx",
+      "size": 26914684,
+      "download_url": "https://github.com/helworks/helengine-demo-disc/releases/download/v1.0.0/3DS_HelengineDemoDisc_v100.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "zachary-rude-cia-installer",
+  "name": "CIA-Installer",
+  "owner": "Zachary-Rude",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/84681078?v=4",
+  "description": "Simple app for installing CIA files",
+  "html_url": "https://github.com/Zachary-Rude/CIA-Installer",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "homebrew-app",
+    "installer",
+    "nintendo-3ds",
+    "nintendo-homebrew",
+    "package-installer"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "v1.1.0",
+    "published_at": "2025-06-11T18:28:29Z",
+    "html_url": "https://github.com/Zachary-Rude/CIA-Installer/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "CIA-Installer.3dsx",
+      "format": "3dsx",
+      "size": 983644,
+      "download_url": "https://github.com/Zachary-Rude/CIA-Installer/releases/download/v1.1.0/CIA-Installer.3dsx"
+    },
+    {
+      "name": "CIA-Installer.cia",
+      "format": "cia",
+      "size": 1030080,
+      "download_url": "https://github.com/Zachary-Rude/CIA-Installer/releases/download/v1.1.0/CIA-Installer.cia"
+    }
+  ]
+}

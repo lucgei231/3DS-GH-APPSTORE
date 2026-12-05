@@ -1,0 +1,39 @@
+{
+  "slug": "imphuochuynh-spacecadetpinball-3ds",
+  "name": "SpaceCadetPinball-3DS",
+  "owner": "imphuochuynh",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/202040799?v=4",
+  "description": "Space Cadet Pinball rebuilt for the 3DS’s two screens: the table on top with a camera that follows the ball, the score panel and high scores below.",
+  "html_url": "https://github.com/imphuochuynh/SpaceCadetPinball-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "nintendo-3ds",
+    "pinball",
+    "port",
+    "retro-gaming",
+    "space-cadet-pinball"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "Space Cadet Pinball for 3DS v1.0",
+    "published_at": "2026-11-05T23:28:31Z",
+    "html_url": "https://github.com/imphuochuynh/SpaceCadetPinball-3DS/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "SpaceCadetPinball.3dsx",
+      "format": "3dsx",
+      "size": 944756,
+      "download_url": "https://github.com/imphuochuynh/SpaceCadetPinball-3DS/releases/download/v1.0/SpaceCadetPinball.3dsx"
+    },
+    {
+      "name": "SpaceCadetPinball.cia",
+      "format": "cia",
+      "size": 1020352,
+      "download_url": "https://github.com/imphuochuynh/SpaceCadetPinball-3DS/releases/download/v1.0/SpaceCadetPinball.cia"
+    }
+  ]
+}

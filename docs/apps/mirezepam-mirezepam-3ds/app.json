@@ -1,0 +1,39 @@
+{
+  "slug": "mirezepam-mirezepam-3ds",
+  "name": "mirezepam-3ds",
+  "owner": "Mirezepam",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/101729388?v=4",
+  "description": "Remote desktop for the Old 3DS: a lightweight alternative to Moonlight + Sunshine for 3DS models without the New 3DS video decoder.",
+  "html_url": "https://github.com/Mirezepam/mirezepam-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "game-streaming",
+    "homebrew",
+    "libctru",
+    "moonlight-alternative",
+    "nintendo-3ds",
+    "old-3ds",
+    "remote-desktop"
+  ],
+  "release": {
+    "tag_name": "v0.8",
+    "name": "Mirezepam v0.8",
+    "published_at": "2026-12-02T01:36:26Z",
+    "html_url": "https://github.com/Mirezepam/mirezepam-3ds/releases/tag/v0.8"
+  },
+  "assets": [
+    {
+      "name": "mirezepam.3dsx",
+      "format": "3dsx",
+      "size": 578892,
+      "download_url": "https://github.com/Mirezepam/mirezepam-3ds/releases/download/v0.8/mirezepam.3dsx"
+    },
+    {
+      "name": "mirezepam.cia",
+      "format": "cia",
+      "size": 428992,
+      "download_url": "https://github.com/Mirezepam/mirezepam-3ds/releases/download/v0.8/mirezepam.cia"
+    }
+  ]
+}

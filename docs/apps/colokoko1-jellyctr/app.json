@@ -1,0 +1,29 @@
+{
+  "slug": "colokoko1-jellyctr",
+  "name": "JellyCTR",
+  "owner": "colokoko1",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/137961150?v=4",
+  "description": "A Jellyfin client for the 3DS.",
+  "html_url": "https://github.com/colokoko1/JellyCTR",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "jellyfin",
+    "jellyfin-client"
+  ],
+  "release": {
+    "tag_name": "v0.2.0",
+    "name": "v0.2.0",
+    "published_at": "2026-02-15T15:39:12Z",
+    "html_url": "https://github.com/colokoko1/JellyCTR/releases/tag/v0.2.0"
+  },
+  "assets": [
+    {
+      "name": "jellyctr.3dsx",
+      "format": "3dsx",
+      "size": 1317092,
+      "download_url": "https://github.com/colokoko1/JellyCTR/releases/download/v0.2.0/jellyctr.3dsx"
+    }
+  ]
+}

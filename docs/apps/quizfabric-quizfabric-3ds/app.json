@@ -1,0 +1,37 @@
+{
+  "slug": "quizfabric-quizfabric-3ds",
+  "name": "QuizFabric-3DS",
+  "owner": "QuizFabric",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/345785510?v=4",
+  "description": "A Kahoot-like quiz app for the 3DS",
+  "html_url": "https://github.com/QuizFabric/QuizFabric-3DS",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "homebrew-3ds",
+    "nintendo-3ds",
+    "nintendo-3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "b50",
+    "name": "build 50",
+    "published_at": "2026-10-23T08:57:30Z",
+    "html_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/tag/b50"
+  },
+  "assets": [
+    {
+      "name": "QuizFabric3DSProd.3dsx",
+      "format": "3dsx",
+      "size": 1366116,
+      "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.3dsx"
+    },
+    {
+      "name": "QuizFabric3DSProd.cia",
+      "format": "cia",
+      "size": 834496,
+      "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.cia"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "techcrafter-spodge",
+  "name": "Spodge",
+  "owner": "Techcrafter",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/55914671?v=4",
+  "description": "A free homebrew game for the 3DS where you have to avoid flying objects.",
+  "html_url": "https://github.com/Techcrafter/Spodge",
+  "stars": 2,
+  "topics": [
+    "3ds-homebrew",
+    "space-game"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "Spodge Version 1.1",
+    "published_at": "2021-09-14T12:29:34Z",
+    "html_url": "https://github.com/Techcrafter/Spodge/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "Spodge.3dsx",
+      "format": "3dsx",
+      "size": 529540,
+      "download_url": "https://github.com/Techcrafter/Spodge/releases/download/v1.1/Spodge.3dsx"
+    }
+  ]
+}

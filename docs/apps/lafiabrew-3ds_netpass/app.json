@@ -1,0 +1,36 @@
+{
+  "slug": "lafiabrew-3ds_netpass",
+  "name": "3ds_netpass",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "NetPass — 3DS Play Coin Maxer (300 Coins), Pedometer Step Tracker & StreetPass CECD Box Vault",
+  "html_url": "https://github.com/lafiabrew/3ds_netpass",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "cecd",
+    "homebrew",
+    "play-coins",
+    "streetpass"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_netpass v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:59Z",
+    "html_url": "https://github.com/lafiabrew/3ds_netpass/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_netpass.3dsx",
+      "format": "3dsx",
+      "size": 175428,
+      "download_url": "https://github.com/lafiabrew/3ds_netpass/releases/download/v1.0.0/3ds_netpass.3dsx"
+    },
+    {
+      "name": "3ds_netpass.cia",
+      "format": "cia",
+      "size": 197056,
+      "download_url": "https://github.com/lafiabrew/3ds_netpass/releases/download/v1.0.0/3ds_netpass.cia"
+    }
+  ]
+}

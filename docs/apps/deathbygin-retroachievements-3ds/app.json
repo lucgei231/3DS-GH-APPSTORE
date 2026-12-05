@@ -1,0 +1,33 @@
+{
+  "slug": "deathbygin-retroachievements-3ds",
+  "name": "retroachievements-3ds",
+  "owner": "deathbygin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+  "description": "Vibe-coded RetroAchievements app for 3DS.",
+  "html_url": "https://github.com/deathbygin/retroachievements-3ds",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "release",
+    "name": "RetroAchievements 3DS 1.0.0",
+    "published_at": "2026-10-12T21:52:53Z",
+    "html_url": "https://github.com/deathbygin/retroachievements-3ds/releases/tag/release"
+  },
+  "assets": [
+    {
+      "name": "RetroAchievements.3dsx",
+      "format": "3dsx",
+      "size": 1207160,
+      "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.3dsx"
+    },
+    {
+      "name": "RetroAchievements.cia",
+      "format": "cia",
+      "size": 847296,
+      "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.cia"
+    }
+  ]
+}

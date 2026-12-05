@@ -1,0 +1,37 @@
+{
+  "slug": "lafiabrew-3ds_rngtool",
+  "name": "3ds_rngtool",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "PokeRNG — Pokemon RNG Shiny Frame Finder, TSV/G7TID Calculator & Luma3DS Rosalina Cheats Generator",
+  "html_url": "https://github.com/lafiabrew/3ds_rngtool",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "cheats",
+    "homebrew",
+    "luma3ds",
+    "pokemon",
+    "rng"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_rngtool v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:56Z",
+    "html_url": "https://github.com/lafiabrew/3ds_rngtool/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_rngtool.3dsx",
+      "format": "3dsx",
+      "size": 174812,
+      "download_url": "https://github.com/lafiabrew/3ds_rngtool/releases/download/v1.0.0/3ds_rngtool.3dsx"
+    },
+    {
+      "name": "3ds_rngtool.cia",
+      "format": "cia",
+      "size": 196032,
+      "download_url": "https://github.com/lafiabrew/3ds_rngtool/releases/download/v1.0.0/3ds_rngtool.cia"
+    }
+  ]
+}

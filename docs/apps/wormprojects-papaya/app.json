@@ -1,0 +1,36 @@
+{
+  "slug": "wormprojects-papaya",
+  "name": "Papaya",
+  "owner": "wormprojects",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/134822007?v=4",
+  "description": "Music player for the 3DS",
+  "html_url": "https://github.com/wormprojects/Papaya",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c",
+    "homebrew",
+    "music-player"
+  ],
+  "release": {
+    "tag_name": "v1.6.1",
+    "name": "v1.6.1",
+    "published_at": "2026-11-18T04:32:05Z",
+    "html_url": "https://github.com/wormprojects/Papaya/releases/tag/v1.6.1"
+  },
+  "assets": [
+    {
+      "name": "papaya.3dsx",
+      "format": "3dsx",
+      "size": 2271752,
+      "download_url": "https://github.com/wormprojects/Papaya/releases/download/v1.6.1/papaya.3dsx"
+    },
+    {
+      "name": "papaya.cia",
+      "format": "cia",
+      "size": 1779648,
+      "download_url": "https://github.com/wormprojects/Papaya/releases/download/v1.6.1/papaya.cia"
+    }
+  ]
+}

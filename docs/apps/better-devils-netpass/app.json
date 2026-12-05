@@ -1,0 +1,44 @@
+{
+  "slug": "better-devils-netpass",
+  "name": "netpass",
+  "owner": "better-devils",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/168243518?v=4",
+  "description": "NetPass is the new way to experience StreetPass by choosing a lobby and swapping passes with other players.",
+  "html_url": "https://github.com/better-devils/netpass",
+  "stars": 3,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "mii",
+    "miiverse",
+    "nintendo-2ds",
+    "nintendo-3ds",
+    "nintendo-3ds-games",
+    "nintendo-3ds-homebrew",
+    "nintendo-homebrew",
+    "streetpass",
+    "streetpass-relay"
+  ],
+  "release": {
+    "tag_name": "v2.1.3",
+    "name": "v2.1.3",
+    "published_at": "2026-11-08T21:25:48Z",
+    "html_url": "https://github.com/better-devils/netpass/releases/tag/v2.1.3"
+  },
+  "assets": [
+    {
+      "name": "netpass.3dsx",
+      "format": "3dsx",
+      "size": 8276368,
+      "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.3dsx"
+    },
+    {
+      "name": "netpass.cia",
+      "format": "cia",
+      "size": 8287168,
+      "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.cia"
+    }
+  ]
+}

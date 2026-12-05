@@ -1,0 +1,29 @@
+{
+  "slug": "mcrx0-3dsmsc",
+  "name": "3dsmsc",
+  "owner": "mcrx0",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/50674897?v=4",
+  "description": "3DSMSC is a lightweight Nintendo 3DS homebrew music player.",
+  "html_url": "https://github.com/mcrx0/3dsmsc",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "3dsxl",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.5.2",
+    "name": "3DSMSC 0.5.2",
+    "published_at": "2026-10-03T14:18:19Z",
+    "html_url": "https://github.com/mcrx0/3dsmsc/releases/tag/v0.5.2"
+  },
+  "assets": [
+    {
+      "name": "3dsmsc-v0.5.2.3dsx",
+      "format": "3dsx",
+      "size": 1322596,
+      "download_url": "https://github.com/mcrx0/3dsmsc/releases/download/v0.5.2/3dsmsc-v0.5.2.3dsx"
+    }
+  ]
+}

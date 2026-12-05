@@ -1,0 +1,39 @@
+{
+  "slug": "nscabezon-3dsstream",
+  "name": "3DSStream",
+  "owner": "NSCabezon",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/563761?v=4",
+  "description": "Stream stereoscopic 3D video + audio to a New Nintendo 3DS (glasses-free). Hardware H.264 receiver CIA, Mac tools, spatial video support.",
+  "html_url": "https://github.com/NSCabezon/3DSStream",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "h264",
+    "libctru",
+    "nintendo-3ds",
+    "opus",
+    "spatial-video",
+    "stereoscopic-3d",
+    "video-streaming"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3D Streaming 1.0.0",
+    "published_at": "2026-10-14T15:42:09Z",
+    "html_url": "https://github.com/NSCabezon/3DSStream/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DSStream.3dsx",
+      "format": "3dsx",
+      "size": 308108,
+      "download_url": "https://github.com/NSCabezon/3DSStream/releases/download/v1.0.0/3DSStream.3dsx"
+    },
+    {
+      "name": "3DSStream.cia",
+      "format": "cia",
+      "size": 396224,
+      "download_url": "https://github.com/NSCabezon/3DSStream/releases/download/v1.0.0/3DSStream.cia"
+    }
+  ]
+}

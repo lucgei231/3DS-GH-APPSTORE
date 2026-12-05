@@ -1,0 +1,30 @@
+{
+  "slug": "just-joel-3ds-mini-graphics-engine",
+  "name": "3ds-mini-graphics-engine",
+  "owner": "Just-Joel",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/104386326?v=4",
+  "description": "A WIP mini doom-like graphics engine ported to the 3ds by me. Thanks to 3DSage's \"Let's Program Doom\" tutorial series.",
+  "html_url": "https://github.com/Just-Joel/3ds-mini-graphics-engine",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "doom",
+    "graphics-engine",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "release v1.1.0",
+    "published_at": "2022-12-04T14:54:35Z",
+    "html_url": "https://github.com/Just-Joel/3ds-mini-graphics-engine/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "Mini_Graphics_Ultimate.3dsx",
+      "format": "3dsx",
+      "size": 197872,
+      "download_url": "https://github.com/Just-Joel/3ds-mini-graphics-engine/releases/download/v1.1.0/Mini_Graphics_Ultimate.3dsx"
+    }
+  ]
+}

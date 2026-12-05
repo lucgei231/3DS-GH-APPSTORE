@@ -1,0 +1,32 @@
+{
+  "slug": "keito00-kt3-player-3ds",
+  "name": "kt3-player-3ds",
+  "owner": "KEITO00",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/306203495?v=4",
+  "description": "A player for .kt3 files on the Nintendo 3DS (homebrew)",
+  "html_url": "https://github.com/KEITO00/kt3-player-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "kt3",
+    "ktc",
+    "music-player",
+    "rust"
+  ],
+  "release": {
+    "tag_name": "v1.3.0",
+    "name": "v1.3.0",
+    "published_at": "2026-11-11T13:41:32Z",
+    "html_url": "https://github.com/KEITO00/kt3-player-3ds/releases/tag/v1.3.0"
+  },
+  "assets": [
+    {
+      "name": "kt3-player-3ds.3dsx",
+      "format": "3dsx",
+      "size": 813440,
+      "download_url": "https://github.com/KEITO00/kt3-player-3ds/releases/download/v1.3.0/kt3-player-3ds.3dsx"
+    }
+  ]
+}

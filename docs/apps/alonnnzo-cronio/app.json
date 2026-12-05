@@ -1,0 +1,39 @@
+{
+  "slug": "alonnnzo-cronio",
+  "name": "cronio",
+  "owner": "alonnnzo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/129792525?v=4",
+  "description": "Tu agente de código en una Nintendo 3DS: permisos, preguntas y avisos de Claude Code desde la consola.",
+  "html_url": "https://github.com/alonnnzo/cronio",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "electron",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.3.4",
+    "name": "Cronio 0.3.4 (beta)",
+    "published_at": "2026-11-18T09:34:11Z",
+    "html_url": "https://github.com/alonnnzo/cronio/releases/tag/v0.3.4"
+  },
+  "assets": [
+    {
+      "name": "agent-companion.3dsx",
+      "format": "3dsx",
+      "size": 373672,
+      "download_url": "https://github.com/alonnnzo/cronio/releases/download/v0.3.4/agent-companion.3dsx"
+    },
+    {
+      "name": "agent-companion.cia",
+      "format": "cia",
+      "size": 384448,
+      "download_url": "https://github.com/alonnnzo/cronio/releases/download/v0.3.4/agent-companion.cia"
+    }
+  ]
+}

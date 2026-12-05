@@ -1,0 +1,36 @@
+{
+  "slug": "lafiabrew-3ds_padtest",
+  "name": "3ds_padtest",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "PadTest — 3DS Circle Pad Drift & Deadzone Analyzer, Button Matrix & Dead-Pixel Screen Tester",
+  "html_url": "https://github.com/lafiabrew/3ds_padtest",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "calibration",
+    "controller",
+    "hardware",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_padtest v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:17:03Z",
+    "html_url": "https://github.com/lafiabrew/3ds_padtest/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_padtest.3dsx",
+      "format": "3dsx",
+      "size": 172720,
+      "download_url": "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.3dsx"
+    },
+    {
+      "name": "3ds_padtest.cia",
+      "format": "cia",
+      "size": 195520,
+      "download_url": "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.cia"
+    }
+  ]
+}

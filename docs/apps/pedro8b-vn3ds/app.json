@@ -1,0 +1,38 @@
+{
+  "slug": "pedro8b-vn3ds",
+  "name": "VN3DS",
+  "owner": "Pedro8b",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/75921899?v=4",
+  "description": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
+  "html_url": "https://github.com/Pedro8b/VN3DS",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "devkitpro",
+    "higurashi",
+    "homebrew",
+    "nintendo-3ds",
+    "visual-novel",
+    "vnds"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "VN3DS v1.0.0",
+    "published_at": "2026-10-07T18:49:42Z",
+    "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "VN3DS.3dsx",
+      "format": "3dsx",
+      "size": 2090168,
+      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx"
+    },
+    {
+      "name": "VN3DS.cia",
+      "format": "cia",
+      "size": 2253760,
+      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "maexle4-flappybird-3ds",
+  "name": "FlappyBird-3DS",
+  "owner": "Maexle4",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/163132776?v=4",
+  "description": "It's an Flappy Bird clone for the 3DS",
+  "html_url": "https://github.com/Maexle4/FlappyBird-3DS",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "flappy-bird",
+    "flappybird"
+  ],
+  "release": {
+    "tag_name": "3DS",
+    "name": "Flappy Bird for 3DS",
+    "published_at": "2026-07-13T09:14:18Z",
+    "html_url": "https://github.com/Maexle4/FlappyBird-3DS/releases/tag/3DS"
+  },
+  "assets": [
+    {
+      "name": "FlappyBird.3dsx",
+      "format": "3dsx",
+      "size": 186492,
+      "download_url": "https://github.com/Maexle4/FlappyBird-3DS/releases/download/3DS/FlappyBird.3dsx"
+    }
+  ]
+}

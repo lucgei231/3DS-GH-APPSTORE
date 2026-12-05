@@ -1,0 +1,38 @@
+{
+  "slug": "meerok-meer-3dstify",
+  "name": "Meer-3DStify",
+  "owner": "meerok",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/234498539?v=4",
+  "description": "🎧 3DStify by Meer — a Spotify-style MP3 player for the Nintendo 3DS. Plays music from your SD card with album art, shuffle/repeat, queue, EQ and sleep timer. Install the CIA by QR code.",
+  "html_url": "https://github.com/meerok/Meer-3DStify",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "cia",
+    "citro2d",
+    "homebrew",
+    "mp3-player",
+    "music-player",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3DStify v1.0.0",
+    "published_at": "2026-11-24T02:36:08Z",
+    "html_url": "https://github.com/meerok/Meer-3DStify/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DStify.3dsx",
+      "format": "3dsx",
+      "size": 592592,
+      "download_url": "https://github.com/meerok/Meer-3DStify/releases/download/v1.0.0/3DStify.3dsx"
+    },
+    {
+      "name": "3DStify.cia",
+      "format": "cia",
+      "size": 493504,
+      "download_url": "https://github.com/meerok/Meer-3DStify/releases/download/v1.0.0/3DStify.cia"
+    }
+  ]
+}

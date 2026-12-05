@@ -1,0 +1,33 @@
+{
+  "slug": "lhansen-dev-rom-io",
+  "name": "rom-io",
+  "owner": "lhansen-dev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/309860729?v=4",
+  "description": "Download your ROMs to a 3DS over the home network: a stdlib Python server and a libctru homebrew client with parallel HTTP range downloads and CIA installation.",
+  "html_url": "https://github.com/lhansen-dev/rom-io",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c",
+    "devkitpro",
+    "homebrew",
+    "libctru",
+    "nintendo-3ds",
+    "python"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "v0.1.0",
+    "published_at": "2026-10-29T06:32:16Z",
+    "html_url": "https://github.com/lhansen-dev/rom-io/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "rom-io.3dsx",
+      "format": "3dsx",
+      "size": 177276,
+      "download_url": "https://github.com/lhansen-dev/rom-io/releases/download/v0.1.0/rom-io.3dsx"
+    }
+  ]
+}

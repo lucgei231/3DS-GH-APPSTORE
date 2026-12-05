@@ -1,0 +1,35 @@
+{
+  "slug": "miro-ali-akbar-3dstopdf",
+  "name": "3DSToPDF",
+  "owner": "Miro-Ali-Akbar",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/113117782?v=4",
+  "description": "A pdf reader for the 3DS! Simply put the pdf in sdmc/pdf and start the program. Available for both homebrew and CIA",
+  "html_url": "https://github.com/Miro-Ali-Akbar/3DSToPDF",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "pdf-viewer"
+  ],
+  "release": {
+    "tag_name": "v0.1.30",
+    "name": "3DS PDF Reader v0.1.30",
+    "published_at": "2026-05-27T18:15:19Z",
+    "html_url": "https://github.com/Miro-Ali-Akbar/3DSToPDF/releases/tag/v0.1.30"
+  },
+  "assets": [
+    {
+      "name": "3dsToPdf.3dsx",
+      "format": "3dsx",
+      "size": 39799668,
+      "download_url": "https://github.com/Miro-Ali-Akbar/3DSToPDF/releases/download/v0.1.30/3dsToPdf.3dsx"
+    },
+    {
+      "name": "3dsToPdf.cia",
+      "format": "cia",
+      "size": 39896512,
+      "download_url": "https://github.com/Miro-Ali-Akbar/3DSToPDF/releases/download/v0.1.30/3dsToPdf.cia"
+    }
+  ]
+}

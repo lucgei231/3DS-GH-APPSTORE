@@ -1,0 +1,50 @@
+{
+  "slug": "beryt8-tridingine-3dslib",
+  "name": "Tridingine-3DSlib",
+  "owner": "BerYT8",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/128639104?v=4",
+  "description": "Cross-platform framework game development library for PC and Nintendo 3DS. Write your game once, build it for both platforms.",
+  "html_url": "https://github.com/BerYT8/Tridingine-3DSlib",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-games",
+    "3ds-homebrew",
+    "c",
+    "cpp",
+    "cross-platform",
+    "crossplatform",
+    "framework",
+    "lib",
+    "library",
+    "linux",
+    "video-game",
+    "videogame",
+    "videogame-development",
+    "videogames",
+    "videogames-programmers",
+    "windows",
+    "windows-10",
+    "windows-11"
+  ],
+  "release": {
+    "tag_name": "v0.1.2-alpha",
+    "name": "Tridingine-3DSlib v0.1.2-alpha — Added NET",
+    "published_at": "2026-09-06T10:08:15Z",
+    "html_url": "https://github.com/BerYT8/Tridingine-3DSlib/releases/tag/v0.1.2-alpha"
+  },
+  "assets": [
+    {
+      "name": "orbit_game-v0.1.2-alpha.3dsx",
+      "format": "3dsx",
+      "size": 7213328,
+      "download_url": "https://github.com/BerYT8/Tridingine-3DSlib/releases/download/v0.1.2-alpha/orbit_game-v0.1.2-alpha.3dsx"
+    },
+    {
+      "name": "orbit_game-v0.1.2-alpha.cia",
+      "format": "cia",
+      "size": 6985984,
+      "download_url": "https://github.com/BerYT8/Tridingine-3DSlib/releases/download/v0.1.2-alpha/orbit_game-v0.1.2-alpha.cia"
+    }
+  ]
+}

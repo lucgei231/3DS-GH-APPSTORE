@@ -1,0 +1,40 @@
+{
+  "slug": "selloa-3ds-random-game-launcher",
+  "name": "3DS-Random-Game-Launcher",
+  "owner": "selloa",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65969186?v=4",
+  "description": "A Nintendo 3DS homebrew application that randomly selects, displays and then launches your installed games",
+  "html_url": "https://github.com/selloa/3DS-Random-Game-Launcher",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "3ds-hacks",
+    "3ds-homebrew",
+    "3ds-randomtitlepicker",
+    "devkitpro",
+    "devkitproarm",
+    "launcher-application",
+    "random-game",
+    "randomizer"
+  ],
+  "release": {
+    "tag_name": "v0.2.2",
+    "name": "v0.2.2",
+    "published_at": "2026-07-04T15:30:26Z",
+    "html_url": "https://github.com/selloa/3DS-Random-Game-Launcher/releases/tag/v0.2.2"
+  },
+  "assets": [
+    {
+      "name": "3DS-Random-Game-Launcher-v0.2.2.3dsx",
+      "format": "3dsx",
+      "size": 626136,
+      "download_url": "https://github.com/selloa/3DS-Random-Game-Launcher/releases/download/v0.2.2/3DS-Random-Game-Launcher-v0.2.2.3dsx"
+    },
+    {
+      "name": "3DS-Random-Game-Launcher-v0.2.2.cia",
+      "format": "cia",
+      "size": 671680,
+      "download_url": "https://github.com/selloa/3DS-Random-Game-Launcher/releases/download/v0.2.2/3DS-Random-Game-Launcher-v0.2.2.cia"
+    }
+  ]
+}

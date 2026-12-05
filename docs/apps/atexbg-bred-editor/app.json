@@ -1,0 +1,38 @@
+{
+  "slug": "atexbg-bred-editor",
+  "name": "bred-editor",
+  "owner": "AtexBg",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/151460611?v=4",
+  "description": "A simple Pokémon Blue/Red save editor for the 3DS.",
+  "html_url": "https://github.com/AtexBg/bred-editor",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "c",
+    "gameboy",
+    "homebrew",
+    "pokemon",
+    "save-editor",
+    "user-friendly"
+  ],
+  "release": {
+    "tag_name": "b0.4.0",
+    "name": "Beta 0.4.0",
+    "published_at": "2026-06-01T16:22:31Z",
+    "html_url": "https://github.com/AtexBg/bred-editor/releases/tag/b0.4.0"
+  },
+  "assets": [
+    {
+      "name": "bred-editor.3dsx",
+      "format": "3dsx",
+      "size": 217244,
+      "download_url": "https://github.com/AtexBg/bred-editor/releases/download/b0.4.0/bred-editor.3dsx"
+    },
+    {
+      "name": "bred-editor.cia",
+      "format": "cia",
+      "size": 262592,
+      "download_url": "https://github.com/AtexBg/bred-editor/releases/download/b0.4.0/bred-editor.cia"
+    }
+  ]
+}

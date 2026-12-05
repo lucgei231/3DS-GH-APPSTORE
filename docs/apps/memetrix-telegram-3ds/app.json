@@ -1,0 +1,30 @@
+{
+  "slug": "memetrix-telegram-3ds",
+  "name": "telegram-3ds",
+  "owner": "Memetrix",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/168015970?v=4",
+  "description": "AAhead — Telegram for New Nintendo 3DS. Chats, stickers, voice messages and audio calls.",
+  "html_url": "https://github.com/Memetrix/telegram-3ds",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "cpp",
+    "homebrew",
+    "nintendo-3ds",
+    "telegram"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "AAhead 0.1.0 — Telegram on your New 3DS",
+    "published_at": "2026-09-08T12:52:39Z",
+    "html_url": "https://github.com/Memetrix/telegram-3ds/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "Telegram-3DS.cia",
+      "format": "cia",
+      "size": 34948032,
+      "download_url": "https://github.com/Memetrix/telegram-3ds/releases/download/v0.1.0/Telegram-3DS.cia"
+    }
+  ]
+}

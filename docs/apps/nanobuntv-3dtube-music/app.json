@@ -1,0 +1,38 @@
+{
+  "slug": "nanobuntv-3dtube-music",
+  "name": "3DTube-Music",
+  "owner": "NanoBunTV",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/38265095?v=4",
+  "description": "A homebrew YouTube Music client for the Nintendo 3DS",
+  "html_url": "https://github.com/NanoBunTV/3DTube-Music",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds",
+    "nintendo-3ds-homebrew",
+    "youtube",
+    "youtube-music"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3DTube Music v1.0.0",
+    "published_at": "2026-10-13T20:16:52Z",
+    "html_url": "https://github.com/NanoBunTV/3DTube-Music/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DTubeMusic.3dsx",
+      "format": "3dsx",
+      "size": 6027564,
+      "download_url": "https://github.com/NanoBunTV/3DTube-Music/releases/download/v1.0.0/3DTubeMusic.3dsx"
+    },
+    {
+      "name": "3DTubeMusic.cia",
+      "format": "cia",
+      "size": 4314048,
+      "download_url": "https://github.com/NanoBunTV/3DTube-Music/releases/download/v1.0.0/3DTubeMusic.cia"
+    }
+  ]
+}

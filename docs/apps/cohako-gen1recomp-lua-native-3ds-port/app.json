@@ -1,0 +1,32 @@
+{
+  "slug": "cohako-gen1recomp-lua-native-3ds-port",
+  "name": "gen1recomp-lua-native-3ds-port",
+  "owner": "cohako",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/23673253?v=4",
+  "description": "Gen1Recomp - Lua Native 3ds Port",
+  "html_url": "https://github.com/cohako/gen1recomp-lua-native-3ds-port",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "love2d",
+    "lovepotion",
+    "lua",
+    "nintendo-3ds",
+    "pokemon"
+  ],
+  "release": {
+    "tag_name": "v0.0.1",
+    "name": "0.0.1",
+    "published_at": "2026-09-26T00:11:59Z",
+    "html_url": "https://github.com/cohako/gen1recomp-lua-native-3ds-port/releases/tag/v0.0.1"
+  },
+  "assets": [
+    {
+      "name": "gen1recomp-0.0.1-3ds.cia",
+      "format": "cia",
+      "size": 24675264,
+      "download_url": "https://github.com/cohako/gen1recomp-lua-native-3ds-port/releases/download/v0.0.1/gen1recomp-0.0.1-3ds.cia"
+    }
+  ]
+}

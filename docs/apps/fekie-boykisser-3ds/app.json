@@ -1,0 +1,26 @@
+{
+  "slug": "fekie-boykisser-3ds",
+  "name": "boykisser-3ds",
+  "owner": "fekie",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/68732833?v=4",
+  "description": "A silly little Rust Homebrew program for the 3ds.",
+  "html_url": "https://github.com/fekie/boykisser-3ds",
+  "stars": 2,
+  "topics": [
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.0.0",
+    "published_at": "2023-11-22T08:03:45Z",
+    "html_url": "https://github.com/fekie/boykisser-3ds/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "boykisser-3ds.3dsx",
+      "format": "3dsx",
+      "size": 680312,
+      "download_url": "https://github.com/fekie/boykisser-3ds/releases/download/v1.0.0/boykisser-3ds.3dsx"
+    }
+  ]
+}

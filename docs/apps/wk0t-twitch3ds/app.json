@@ -1,0 +1,31 @@
+{
+  "slug": "wk0t-twitch3ds",
+  "name": "Twitch3ds",
+  "owner": "wk0t",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/115666458?v=4",
+  "description": "Twitch homebrew client for New 3DS / New 2DS: H.264 video via MVD, AAC audio, chat, account login and update checks.",
+  "html_url": "https://github.com/wk0t/Twitch3ds",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "c",
+    "homebrew",
+    "nintendo",
+    "streaming",
+    "twitch"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "Twitch 3DS 1.0",
+    "published_at": "2026-07-10T14:11:44Z",
+    "html_url": "https://github.com/wk0t/Twitch3ds/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "twitch3ds.3dsx",
+      "format": "3dsx",
+      "size": 1638976,
+      "download_url": "https://github.com/wk0t/Twitch3ds/releases/download/v1.0.0/twitch3ds.3dsx"
+    }
+  ]
+}

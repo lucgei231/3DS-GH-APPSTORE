@@ -1,0 +1,41 @@
+{
+  "slug": "codescv-psx3ds",
+  "name": "psx3ds",
+  "owner": "codescv",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/124190?v=4",
+  "description": "Extreme-optimized PlayStation 1 (PSX) emulator for Nintendo 3DS — ARM11v6K Dynarec JIT, 100% Inline GTE, Batched PICA200 Hardware GPU, CHD v5 & Multi-Core SPU/CD-ROM",
+  "html_url": "https://github.com/codescv/psx3ds",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "armv6",
+    "chd",
+    "dynarec",
+    "emulator",
+    "jit",
+    "nintendo-3ds",
+    "pica200",
+    "playstation",
+    "psx"
+  ],
+  "release": {
+    "tag_name": "v0.2.11",
+    "name": "PSX3DS v0.2.11 — Kickoff Perf, UI Log/Telem Switches & Sleep Audio Fix",
+    "published_at": "2026-12-05T08:36:48Z",
+    "html_url": "https://github.com/codescv/psx3ds/releases/tag/v0.2.11"
+  },
+  "assets": [
+    {
+      "name": "psx3ds.3dsx",
+      "format": "3dsx",
+      "size": 1647328,
+      "download_url": "https://github.com/codescv/psx3ds/releases/download/v0.2.11/psx3ds.3dsx"
+    },
+    {
+      "name": "psx3ds.cia",
+      "format": "cia",
+      "size": 1059776,
+      "download_url": "https://github.com/codescv/psx3ds/releases/download/v0.2.11/psx3ds.cia"
+    }
+  ]
+}
