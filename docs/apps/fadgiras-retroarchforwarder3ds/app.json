@@ -1,0 +1,33 @@
+{
+  "slug": "fadgiras-retroarchforwarder3ds",
+  "name": "RetroArchForwarder3DS",
+  "owner": "Fadgiras",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/47023417?v=4",
+  "description": "Build HOME menu forwarders for RetroArch games, on the 3DS itself - box art and banner included",
+  "html_url": "https://github.com/Fadgiras/RetroArchForwarder3DS",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "cia",
+    "devkitpro",
+    "forwarder",
+    "homebrew",
+    "libretro",
+    "luma3ds",
+    "retroarch"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "v1.1.0",
+    "published_at": "2026-09-21T08:28:00Z",
+    "html_url": "https://github.com/Fadgiras/RetroArchForwarder3DS/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "fwdgen.3dsx",
+      "format": "3dsx",
+      "size": 1192032,
+      "download_url": "https://github.com/Fadgiras/RetroArchForwarder3DS/releases/download/v1.1.0/fwdgen.3dsx"
+    }
+  ]
+}

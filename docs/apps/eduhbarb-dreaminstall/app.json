@@ -1,0 +1,38 @@
+{
+  "slug": "eduhbarb-dreaminstall",
+  "name": "DreamInstall",
+  "owner": "eduhbarb",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/95145702?v=4",
+  "description": "DreamInstall: Android app that installs Nintendo 3DS CIA titles straight to the SD card. Based on ihaveamac/custom-install.",
+  "html_url": "https://github.com/eduhbarb/DreamInstall",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "android",
+    "custom-install",
+    "dreaminstall",
+    "jetpack-compose",
+    "kotlin",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.4.3",
+    "name": "DreamInstall 1.4.3",
+    "published_at": "2026-11-15T03:16:12Z",
+    "html_url": "https://github.com/eduhbarb/DreamInstall/releases/tag/v1.4.3"
+  },
+  "assets": [
+    {
+      "name": "DreamInstallFinalize.3dsx",
+      "format": "3dsx",
+      "size": 171420,
+      "download_url": "https://github.com/eduhbarb/DreamInstall/releases/download/v1.4.3/DreamInstallFinalize.3dsx"
+    },
+    {
+      "name": "DreamInstallFinalize.cia",
+      "format": "cia",
+      "size": 334784,
+      "download_url": "https://github.com/eduhbarb/DreamInstall/releases/download/v1.4.3/DreamInstallFinalize.cia"
+    }
+  ]
+}

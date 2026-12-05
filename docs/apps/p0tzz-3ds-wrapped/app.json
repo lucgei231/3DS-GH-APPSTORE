@@ -1,0 +1,41 @@
+{
+  "slug": "p0tzz-3ds-wrapped",
+  "name": "3ds-wrapped",
+  "owner": "P0tzz",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/74210665?v=4",
+  "description": "Tu año en la 3DS al estilo Wrapped: app homebrew que lee el Registro de actividad + web con tus juegos, horas y rachas.",
+  "html_url": "https://github.com/P0tzz/3ds-wrapped",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "activity-log",
+    "estadisticas",
+    "homebrew",
+    "javascript",
+    "libctru",
+    "nintendo-3ds",
+    "qr-code",
+    "wrapped"
+  ],
+  "release": {
+    "tag_name": "v0.6.0",
+    "name": "3DS Wrapped v0.6.0",
+    "published_at": "2026-11-16T09:58:52Z",
+    "html_url": "https://github.com/P0tzz/3ds-wrapped/releases/tag/v0.6.0"
+  },
+  "assets": [
+    {
+      "name": "3ds-wrapped.3dsx",
+      "format": "3dsx",
+      "size": 231916,
+      "download_url": "https://github.com/P0tzz/3ds-wrapped/releases/download/v0.6.0/3ds-wrapped.3dsx"
+    },
+    {
+      "name": "3ds-wrapped.cia",
+      "format": "cia",
+      "size": 244672,
+      "download_url": "https://github.com/P0tzz/3ds-wrapped/releases/download/v0.6.0/3ds-wrapped.cia"
+    }
+  ]
+}

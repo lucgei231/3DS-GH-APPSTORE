@@ -1,0 +1,37 @@
+{
+  "slug": "lafiabrew-3ds_pieceduel",
+  "name": "3ds_pieceduel",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "PieceDuel — Stereoscopic 3D 4-in-a-Row Strategy Game for Nintendo 3DS (AI, Puzzles, UDS/LAN/Web PvP)",
+  "html_url": "https://github.com/lafiabrew/3ds_pieceduel",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "c11",
+    "citro2d",
+    "game",
+    "homebrew",
+    "libctru"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_pieceduel v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:31Z",
+    "html_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_pieceduel.3dsx",
+      "format": "3dsx",
+      "size": 298092,
+      "download_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.3dsx"
+    },
+    {
+      "name": "3ds_pieceduel.cia",
+      "format": "cia",
+      "size": 282560,
+      "download_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.cia"
+    }
+  ]
+}

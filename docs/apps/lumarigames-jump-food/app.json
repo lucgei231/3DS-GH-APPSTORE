@@ -1,0 +1,28 @@
+{
+  "slug": "lumarigames-jump-food",
+  "name": "JUMP-FOOD",
+  "owner": "LuMariGames",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/176740851?v=4",
+  "description": "THE JUMPING ONIGIRI for 3DS",
+  "html_url": "https://github.com/LuMariGames/JUMP-FOOD",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "game"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "JUMP FOOD First Release",
+    "published_at": "2024-12-21T04:57:16Z",
+    "html_url": "https://github.com/LuMariGames/JUMP-FOOD/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "jump_food.3dsx",
+      "format": "3dsx",
+      "size": 335268,
+      "download_url": "https://github.com/LuMariGames/JUMP-FOOD/releases/download/v1.0.0/jump_food.3dsx"
+    }
+  ]
+}

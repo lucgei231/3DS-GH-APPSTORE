@@ -1,0 +1,33 @@
+{
+  "slug": "j-v-project-3ds",
+  "name": "Project-3DS",
+  "owner": "j-v",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/558633?v=4",
+  "description": "Project DIVA on the 3DS - a port of Project DS",
+  "html_url": "https://github.com/j-v/Project-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "project-diva"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "Project 3DS v0.1.0",
+    "published_at": "2026-11-17T03:50:55Z",
+    "html_url": "https://github.com/j-v/Project-3DS/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "project-3ds-v0.1.0.3dsx",
+      "format": "3dsx",
+      "size": 909244,
+      "download_url": "https://github.com/j-v/Project-3DS/releases/download/v0.1.0/project-3ds-v0.1.0.3dsx"
+    },
+    {
+      "name": "project-3ds-v0.1.0.cia",
+      "format": "cia",
+      "size": 399296,
+      "download_url": "https://github.com/j-v/Project-3DS/releases/download/v0.1.0/project-3ds-v0.1.0.cia"
+    }
+  ]
+}

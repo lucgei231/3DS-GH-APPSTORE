@@ -1,0 +1,29 @@
+{
+  "slug": "0rientd-2048-port-3ds",
+  "name": "2048-port-3ds",
+  "owner": "0rientd",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/10491532?v=4",
+  "description": "This is a project to port 2048 game for Linux to the Nintendo 3DS",
+  "html_url": "https://github.com/0rientd/2048-port-3ds",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "linux",
+    "port"
+  ],
+  "release": {
+    "tag_name": "v1.1.1",
+    "name": "Introduces Leaderboard",
+    "published_at": "2026-03-19T21:43:32Z",
+    "html_url": "https://github.com/0rientd/2048-port-3ds/releases/tag/v1.1.1"
+  },
+  "assets": [
+    {
+      "name": "2048-port-3ds.3dsx",
+      "format": "3dsx",
+      "size": 136500,
+      "download_url": "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx"
+    }
+  ]
+}

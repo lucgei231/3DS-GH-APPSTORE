@@ -1,0 +1,35 @@
+{
+  "slug": "dmang-dev-hash-bench-3ds",
+  "name": "hash-bench-3ds",
+  "owner": "dmang-dev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/282426319?v=4",
+  "description": "Nintendo 3DS hashing-algorithm benchmark — 32 algos on a 268-804 MHz ARM11 (devkitARM + libctru)",
+  "html_url": "https://github.com/dmang-dev/hash-bench-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "arm11",
+    "benchmark",
+    "cryptography",
+    "devkitarm",
+    "hashing",
+    "homebrew",
+    "libctru",
+    "nintendo",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.0.0 — initial public release",
+    "published_at": "2026-05-14T23:20:28Z",
+    "html_url": "https://github.com/dmang-dev/hash-bench-3ds/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "hash-bench-3ds.3dsx",
+      "format": "3dsx",
+      "size": 153356,
+      "download_url": "https://github.com/dmang-dev/hash-bench-3ds/releases/download/v1.0.0/hash-bench-3ds.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "ts-dev-debug-v2-gbemu43ds",
+  "name": "GBEMU43DS",
+  "owner": "TS-DEV-DEBUG-V2",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/266275506?v=4",
+  "description": "Gameboy emulator for the 3DS with lots of features, Gameboy camera emulation via 3DS Camera, Gameboy Color Emulation, GB Printer emu, etc",
+  "html_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "emulator",
+    "gameboy",
+    "gb",
+    "gb-emulator",
+    "gbc-emulator",
+    "solo-project"
+  ],
+  "release": {
+    "tag_name": "v1.2",
+    "name": "Release 1.2 Public",
+    "published_at": "2026-07-17T01:07:11Z",
+    "html_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS/releases/tag/v1.2"
+  },
+  "assets": [
+    {
+      "name": "gbemu-3ds.3dsx",
+      "format": "3dsx",
+      "size": 443152,
+      "download_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS/releases/download/v1.2/gbemu-3ds.3dsx"
+    },
+    {
+      "name": "gbemu-3ds.cia",
+      "format": "cia",
+      "size": 377280,
+      "download_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS/releases/download/v1.2/gbemu-3ds.cia"
+    }
+  ]
+}

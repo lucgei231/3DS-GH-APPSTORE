@@ -1,0 +1,27 @@
+{
+  "slug": "jackrbaca1-3ds-studio",
+  "name": "3DS-Studio",
+  "owner": "jackrbaca1",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/190977596?v=4",
+  "description": "Windows editor for homebrew 3DS platformers. Paint levels, import art, build .3dsx/.cia for real hardware. Tauri + devkitPro.",
+  "html_url": "https://github.com/jackrbaca1/3DS-Studio",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "3DS Studio v0.1.0",
+    "published_at": "2026-08-25T21:13:58Z",
+    "html_url": "https://github.com/jackrbaca1/3DS-Studio/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "3DSStudio-ExamplePlatformer-v0.1.0.3dsx",
+      "format": "3dsx",
+      "size": 278432,
+      "download_url": "https://github.com/jackrbaca1/3DS-Studio/releases/download/v0.1.0/3DSStudio-ExamplePlatformer-v0.1.0.3dsx"
+    }
+  ]
+}

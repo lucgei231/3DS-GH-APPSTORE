@@ -1,0 +1,28 @@
+{
+  "slug": "rokvisi-3ds-controller",
+  "name": "3DS-Controller",
+  "owner": "rokvisi",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/11851293?v=4",
+  "description": "Sending keystrokes from the 3DS to a computer.",
+  "html_url": "https://github.com/rokvisi/3DS-Controller",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "controller"
+  ],
+  "release": {
+    "tag_name": "v0.1",
+    "name": "HandController",
+    "published_at": "2021-10-08T16:29:55Z",
+    "html_url": "https://github.com/rokvisi/3DS-Controller/releases/tag/v0.1"
+  },
+  "assets": [
+    {
+      "name": "HandController.3dsx",
+      "format": "3dsx",
+      "size": 583624,
+      "download_url": "https://github.com/rokvisi/3DS-Controller/releases/download/v0.1/HandController.3dsx"
+    }
+  ]
+}

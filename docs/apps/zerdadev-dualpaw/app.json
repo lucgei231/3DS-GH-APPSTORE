@@ -1,0 +1,33 @@
+{
+  "slug": "zerdadev-dualpaw",
+  "name": "DualPaw",
+  "owner": "ZerdaDev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/260776031?v=4",
+  "description": "A work-in-progress e621 client for the Nintendo 3DS, written in C.",
+  "html_url": "https://github.com/ZerdaDev/DualPaw",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "devkitarm",
+    "devkitpro",
+    "e621",
+    "e621-api",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.1.5-alpha",
+    "name": "Alpha 0.1.5 - The Settings Update",
+    "published_at": "2026-02-11T05:38:09Z",
+    "html_url": "https://github.com/ZerdaDev/DualPaw/releases/tag/v0.1.5-alpha"
+  },
+  "assets": [
+    {
+      "name": "dualpaw.3dsx",
+      "format": "3dsx",
+      "size": 1482708,
+      "download_url": "https://github.com/ZerdaDev/DualPaw/releases/download/v0.1.5-alpha/dualpaw.3dsx"
+    }
+  ]
+}

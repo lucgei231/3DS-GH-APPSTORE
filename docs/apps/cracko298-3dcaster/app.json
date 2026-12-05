@@ -1,0 +1,33 @@
+{
+  "slug": "cracko298-3dcaster",
+  "name": "3DCaster",
+  "owner": "Cracko298",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/78656905?v=4",
+  "description": "A Ray-Caster for Nintendo 3DS that spiraled into it's own Dungeon Crawler Player/Editor & Engine.",
+  "html_url": "https://github.com/Cracko298/3DCaster",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "hacking",
+    "homebrew",
+    "modding",
+    "nintendo-3ds",
+    "nintendo-3ds-homebrew",
+    "raycast",
+    "raycasting"
+  ],
+  "release": {
+    "tag_name": "v0.9.1",
+    "name": "Pre-Release Version 0.9.1",
+    "published_at": "2026-07-21T23:02:37Z",
+    "html_url": "https://github.com/Cracko298/3DCaster/releases/tag/v0.9.1"
+  },
+  "assets": [
+    {
+      "name": "3DCaster.3dsx",
+      "format": "3dsx",
+      "size": 290760,
+      "download_url": "https://github.com/Cracko298/3DCaster/releases/download/v0.9.1/3DCaster.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "kejran-ctraft",
+  "name": "ctraft",
+  "owner": "kejran",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6992153?v=4",
+  "description": "Homebrew minecraft engine for Nintendo 3DS",
+  "html_url": "https://github.com/kejran/ctraft",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "minecraft"
+  ],
+  "release": {
+    "tag_name": "v0.0.0",
+    "name": "v0.0.0",
+    "published_at": "2022-08-04T22:11:46Z",
+    "html_url": "https://github.com/kejran/ctraft/releases/tag/v0.0.0"
+  },
+  "assets": [
+    {
+      "name": "ctraft.3dsx",
+      "format": "3dsx",
+      "size": 408600,
+      "download_url": "https://github.com/kejran/ctraft/releases/download/v0.0.0/ctraft.3dsx"
+    }
+  ]
+}

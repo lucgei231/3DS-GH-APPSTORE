@@ -1,0 +1,35 @@
+{
+  "slug": "larm504-sdlpop-3ds",
+  "name": "SDLPoP-3DS",
+  "owner": "larm504",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/196240934?v=4",
+  "description": "A native Nintendo 3DS homebrew port of SDLPoP (Prince of Persia)",
+  "html_url": "https://github.com/larm504/SDLPoP-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "c",
+    "devkitpro",
+    "game",
+    "homebrew",
+    "nintendo-3ds",
+    "port",
+    "prince-of-persia",
+    "sdl",
+    "sdlpop"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "v1.1 - Mouse cursor fix",
+    "published_at": "2026-08-19T20:50:22Z",
+    "html_url": "https://github.com/larm504/SDLPoP-3DS/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "prince.cia",
+      "format": "cia",
+      "size": 1340352,
+      "download_url": "https://github.com/larm504/SDLPoP-3DS/releases/download/v1.1/prince.cia"
+    }
+  ]
+}

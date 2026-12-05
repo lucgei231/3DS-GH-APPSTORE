@@ -1,0 +1,30 @@
+{
+  "slug": "peterwarrington-3ds-printing",
+  "name": "3ds-printing",
+  "owner": "PeterWarrington",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/28735593?v=4",
+  "description": "Network printing 3DS homebrew application",
+  "html_url": "https://github.com/PeterWarrington/3ds-printing",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "ipp",
+    "printing"
+  ],
+  "release": {
+    "tag_name": "release-1",
+    "name": "Release 1",
+    "published_at": "2023-07-31T19:13:39Z",
+    "html_url": "https://github.com/PeterWarrington/3ds-printing/releases/tag/release-1"
+  },
+  "assets": [
+    {
+      "name": "printing-3ds.3dsx",
+      "format": "3dsx",
+      "size": 256792,
+      "download_url": "https://github.com/PeterWarrington/3ds-printing/releases/download/release-1/printing-3ds.3dsx"
+    }
+  ]
+}

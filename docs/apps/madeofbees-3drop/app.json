@@ -1,0 +1,33 @@
+{
+  "slug": "madeofbees-3drop",
+  "name": "3Drop",
+  "owner": "MadeOfBees",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/9198297?v=4",
+  "description": "Homebrew development first CIA installer and launcher designed to make development as fast as possible. Fast download speeds on old 3ds consoles and more. ",
+  "html_url": "https://github.com/MadeOfBees/3Drop",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "devkitpro",
+    "file-transfer",
+    "ftp",
+    "luma3ds",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1",
+    "name": "v1",
+    "published_at": "2026-11-24T08:49:18Z",
+    "html_url": "https://github.com/MadeOfBees/3Drop/releases/tag/v1"
+  },
+  "assets": [
+    {
+      "name": "3drop.cia",
+      "format": "cia",
+      "size": 970176,
+      "download_url": "https://github.com/MadeOfBees/3Drop/releases/download/v1/3drop.cia"
+    }
+  ]
+}

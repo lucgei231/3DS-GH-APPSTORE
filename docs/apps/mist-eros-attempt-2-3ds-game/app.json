@@ -1,0 +1,31 @@
+{
+  "slug": "mist-eros-attempt-2-3ds-game",
+  "name": "Attempt-2-3ds-game",
+  "owner": "Mist-Eros",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/285421149?v=4",
+  "description": "Second attempt at my elemental tower defense game, this time natively for the 3DS",
+  "html_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "c",
+    "citro2d",
+    "devkitpro",
+    "homebrew",
+    "tower-defense"
+  ],
+  "release": {
+    "tag_name": "v0.7.0",
+    "name": "Elemental Defense v0.7.0 — 1000 rounds, no tower cap, one-screen cute UI",
+    "published_at": "2026-11-04T23:51:05Z",
+    "html_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game/releases/tag/v0.7.0"
+  },
+  "assets": [
+    {
+      "name": "ElementalDefense.3dsx",
+      "format": "3dsx",
+      "size": 6831800,
+      "download_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game/releases/download/v0.7.0/ElementalDefense.3dsx"
+    }
+  ]
+}

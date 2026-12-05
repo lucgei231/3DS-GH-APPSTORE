@@ -1,0 +1,37 @@
+{
+  "slug": "atexbg-fbge-installer",
+  "name": "fbge-installer",
+  "owner": "AtexBg",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/151460611?v=4",
+  "description": "A 3DS homebrew tool used to easily install another of my softwares : the 3ds-fbge project.",
+  "html_url": "https://github.com/AtexBg/fbge-installer",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "fordummies",
+    "helper",
+    "homebrew",
+    "installer",
+    "linux"
+  ],
+  "release": {
+    "tag_name": "0.6.0",
+    "name": "0.6.0",
+    "published_at": "2026-05-01T16:06:09Z",
+    "html_url": "https://github.com/AtexBg/fbge-installer/releases/tag/0.6.0"
+  },
+  "assets": [
+    {
+      "name": "fbge-installer.3dsx",
+      "format": "3dsx",
+      "size": 6713480,
+      "download_url": "https://github.com/AtexBg/fbge-installer/releases/download/0.6.0/fbge-installer.3dsx"
+    },
+    {
+      "name": "fbge-installer.cia",
+      "format": "cia",
+      "size": 6796736,
+      "download_url": "https://github.com/AtexBg/fbge-installer/releases/download/0.6.0/fbge-installer.cia"
+    }
+  ]
+}

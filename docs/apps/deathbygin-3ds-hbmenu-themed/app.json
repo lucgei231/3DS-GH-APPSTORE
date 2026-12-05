@@ -1,0 +1,27 @@
+{
+  "slug": "deathbygin-3ds-hbmenu-themed",
+  "name": "3ds-hbmenu-themed",
+  "owner": "deathbygin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+  "description": "Vibe coded junk adding themes and theme menu support to hbmenu for 3DS.",
+  "html_url": "https://github.com/deathbygin/3ds-hbmenu-themed",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew"
+  ],
+  "release": {
+    "tag_name": "hbmenutheme",
+    "name": "1.0",
+    "published_at": "2026-01-21T11:14:54Z",
+    "html_url": "https://github.com/deathbygin/3ds-hbmenu-themed/releases/tag/hbmenutheme"
+  },
+  "assets": [
+    {
+      "name": "boot.3dsx",
+      "format": "3dsx",
+      "size": 407020,
+      "download_url": "https://github.com/deathbygin/3ds-hbmenu-themed/releases/download/hbmenutheme/boot.3dsx"
+    }
+  ]
+}

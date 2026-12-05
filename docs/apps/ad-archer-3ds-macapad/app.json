@@ -1,0 +1,42 @@
+{
+  "slug": "ad-archer-3ds-macapad",
+  "name": "3ds-macapad",
+  "owner": "AD-Archer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/89430358?v=4",
+  "description": "Turn your 3DS into a macropad for your Mac. Macapad protocol client",
+  "html_url": "https://github.com/AD-Archer/3ds-macapad",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "devkitpro",
+    "mac",
+    "macapad",
+    "macos",
+    "macos-app",
+    "macro",
+    "macropad",
+    "macros",
+    "streamdeck"
+  ],
+  "release": {
+    "tag_name": "v1.0.6",
+    "name": "Macapad v1.0.6",
+    "published_at": "2026-10-12T20:14:20Z",
+    "html_url": "https://github.com/AD-Archer/3ds-macapad/releases/tag/v1.0.6"
+  },
+  "assets": [
+    {
+      "name": "macapad.3dsx",
+      "format": "3dsx",
+      "size": 523048,
+      "download_url": "https://github.com/AD-Archer/3ds-macapad/releases/download/v1.0.6/macapad.3dsx"
+    },
+    {
+      "name": "macapad.cia",
+      "format": "cia",
+      "size": 426432,
+      "download_url": "https://github.com/AD-Archer/3ds-macapad/releases/download/v1.0.6/macapad.cia"
+    }
+  ]
+}

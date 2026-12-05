@@ -1,0 +1,27 @@
+{
+  "slug": "crazykitty357-bmp2jpg-3ds",
+  "name": "bmp2jpg-3DS",
+  "owner": "CrazyKitty357",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/73915693?v=4",
+  "description": "a 3ds homebrew application for converting bitmaps to jpgs",
+  "html_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "3dsx"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "v1.1.0",
+    "published_at": "2025-07-21T00:32:06Z",
+    "html_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "bmp2jpg.3dsx",
+      "format": "3dsx",
+      "size": 239488,
+      "download_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS/releases/download/v1.1.0/bmp2jpg.3dsx"
+    }
+  ]
+}

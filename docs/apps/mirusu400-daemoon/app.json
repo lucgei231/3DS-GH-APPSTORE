@@ -1,0 +1,27 @@
+{
+  "slug": "mirusu400-daemoon",
+  "name": "DaeMoon",
+  "owner": "mirusu400",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/25397908?v=4",
+  "description": "Save data sync for 3DS and Switch, by a self-hostable server.",
+  "html_url": "https://github.com/mirusu400/DaeMoon",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "switch"
+  ],
+  "release": {
+    "tag_name": "v0.1.2",
+    "name": "Release v0.1.2",
+    "published_at": "2026-09-12T13:14:10Z",
+    "html_url": "https://github.com/mirusu400/DaeMoon/releases/tag/v0.1.2"
+  },
+  "assets": [
+    {
+      "name": "daemoon-3ds-v0.1.2.cia",
+      "format": "cia",
+      "size": 1119680,
+      "download_url": "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia"
+    }
+  ]
+}

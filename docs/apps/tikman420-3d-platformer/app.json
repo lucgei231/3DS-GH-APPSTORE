@@ -1,0 +1,27 @@
+{
+  "slug": "tikman420-3d-platformer",
+  "name": "3d-platformer",
+  "owner": "Tikman420",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/90555053?v=4",
+  "description": "a 2D platformer in a 3D world",
+  "html_url": "https://github.com/Tikman420/3d-platformer",
+  "stars": 2,
+  "topics": [
+    "3ds-homebrew",
+    "games"
+  ],
+  "release": {
+    "tag_name": "1.0",
+    "name": "1.0",
+    "published_at": "2026-06-08T15:29:35Z",
+    "html_url": "https://github.com/Tikman420/3d-platformer/releases/tag/1.0"
+  },
+  "assets": [
+    {
+      "name": "3d-platformer.3dsx",
+      "format": "3dsx",
+      "size": 511744,
+      "download_url": "https://github.com/Tikman420/3d-platformer/releases/download/1.0/3d-platformer.3dsx"
+    }
+  ]
+}

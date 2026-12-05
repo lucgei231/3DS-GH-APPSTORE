@@ -1,0 +1,36 @@
+{
+  "slug": "basis4ajake-sonnis",
+  "name": "sonnis",
+  "owner": "Basis4ajake",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/181267183?v=4",
+  "description": "Sonos remote for Nintendo 2DS/3DS (homebrew)",
+  "html_url": "https://github.com/Basis4ajake/sonnis",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds",
+    "sonos"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "Sonnis v1.0.0",
+    "published_at": "2026-11-20T21:06:31Z",
+    "html_url": "https://github.com/Basis4ajake/sonnis/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "sonnis.3dsx",
+      "format": "3dsx",
+      "size": 402292,
+      "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.0/sonnis.3dsx"
+    },
+    {
+      "name": "sonnis.cia",
+      "format": "cia",
+      "size": 362944,
+      "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.0/sonnis.cia"
+    }
+  ]
+}

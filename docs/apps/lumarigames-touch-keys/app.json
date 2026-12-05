@@ -1,0 +1,35 @@
+{
+  "slug": "lumarigames-touch-keys",
+  "name": "Touch-Keys",
+  "owner": "LuMariGames",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/176740851?v=4",
+  "description": "押して擦る！お手軽音ゲー",
+  "html_url": "https://github.com/LuMariGames/Touch-Keys",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "game",
+    "music-game"
+  ],
+  "release": {
+    "tag_name": "v2.1.1",
+    "name": "v2.1.1 Touch Keys",
+    "published_at": "2025-05-14T21:19:38Z",
+    "html_url": "https://github.com/LuMariGames/Touch-Keys/releases/tag/v2.1.1"
+  },
+  "assets": [
+    {
+      "name": "Touch-Keys.3dsx",
+      "format": "3dsx",
+      "size": 367896,
+      "download_url": "https://github.com/LuMariGames/Touch-Keys/releases/download/v2.1.1/Touch-Keys.3dsx"
+    },
+    {
+      "name": "Touch-Keys.cia",
+      "format": "cia",
+      "size": 537536,
+      "download_url": "https://github.com/LuMariGames/Touch-Keys/releases/download/v2.1.1/Touch-Keys.cia"
+    }
+  ]
+}

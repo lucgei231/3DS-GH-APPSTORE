@@ -1,0 +1,31 @@
+{
+  "slug": "marcogn-3dsappmanager",
+  "name": "3DSAppManager",
+  "owner": "Marcogn",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/54799180?v=4",
+  "description": "A Nintendo 3DS homebrew application for managing installed titles: install CIA files, back up save data, uninstall titles in batch, and view system information.",
+  "html_url": "https://github.com/Marcogn/3DSAppManager",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "cia",
+    "devkitpro",
+    "homebrew",
+    "libctru",
+    "save-backup"
+  ],
+  "release": {
+    "tag_name": "v2.4.0",
+    "name": "v2.4.0",
+    "published_at": "2026-08-19T14:21:40Z",
+    "html_url": "https://github.com/Marcogn/3DSAppManager/releases/tag/v2.4.0"
+  },
+  "assets": [
+    {
+      "name": "3ds-app-manager.3dsx",
+      "format": "3dsx",
+      "size": 274032,
+      "download_url": "https://github.com/Marcogn/3DSAppManager/releases/download/v2.4.0/3ds-app-manager.3dsx"
+    }
+  ]
+}

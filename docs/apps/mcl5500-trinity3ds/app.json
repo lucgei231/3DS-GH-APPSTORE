@@ -1,0 +1,42 @@
+{
+  "slug": "mcl5500-trinity3ds",
+  "name": "Trinity3DS",
+  "owner": "mcl5500",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/277437232?v=4",
+  "description": "Doom, Heretic & Hexen (dsda-doom) for Nintendo 3DS with Stereoscopic 3D, Dual-Screen HUD & WAD Manager.",
+  "html_url": "https://github.com/mcl5500/Trinity3DS",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "boom",
+    "doom",
+    "dsda-doom",
+    "dual-screen",
+    "heretic",
+    "hexen",
+    "nintendo-3ds",
+    "source-port",
+    "stereoscopic-3d"
+  ],
+  "release": {
+    "tag_name": "v1.5.3",
+    "name": "Trinity3DS v1.5.3 - UI Text Bounding & Clipping Fixes",
+    "published_at": "2026-10-31T01:33:22Z",
+    "html_url": "https://github.com/mcl5500/Trinity3DS/releases/tag/v1.5.3"
+  },
+  "assets": [
+    {
+      "name": "Trinity3DS.3dsx",
+      "format": "3dsx",
+      "size": 4286200,
+      "download_url": "https://github.com/mcl5500/Trinity3DS/releases/download/v1.5.3/Trinity3DS.3dsx"
+    },
+    {
+      "name": "Trinity3DS.cia",
+      "format": "cia",
+      "size": 2685376,
+      "download_url": "https://github.com/mcl5500/Trinity3DS/releases/download/v1.5.3/Trinity3DS.cia"
+    }
+  ]
+}

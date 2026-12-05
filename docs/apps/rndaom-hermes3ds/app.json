@@ -1,0 +1,39 @@
+{
+  "slug": "rndaom-hermes3ds",
+  "name": "Hermes3DS",
+  "owner": "rndaom",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65575762?v=4",
+  "description": "Nintendo 3DS client for the Hermes agent, plus its gateway plugin",
+  "html_url": "https://github.com/rndaom/Hermes3DS",
+  "stars": 4,
+  "topics": [
+    "3ds-homebrew",
+    "ai-agent",
+    "chat-client",
+    "hermes-agent",
+    "homebrew",
+    "libctru",
+    "nintendo-3ds",
+    "noise-protocol"
+  ],
+  "release": {
+    "tag_name": "v0.3.4",
+    "name": "Hermes 3DS 0.3.4",
+    "published_at": "2026-11-27T17:00:55Z",
+    "html_url": "https://github.com/rndaom/Hermes3DS/releases/tag/v0.3.4"
+  },
+  "assets": [
+    {
+      "name": "hermes3ds.3dsx",
+      "format": "3dsx",
+      "size": 5465016,
+      "download_url": "https://github.com/rndaom/Hermes3DS/releases/download/v0.3.4/hermes3ds.3dsx"
+    },
+    {
+      "name": "hermes3ds.cia",
+      "format": "cia",
+      "size": 5280704,
+      "download_url": "https://github.com/rndaom/Hermes3DS/releases/download/v0.3.4/hermes3ds.cia"
+    }
+  ]
+}

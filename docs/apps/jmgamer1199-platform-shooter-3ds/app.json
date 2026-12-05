@@ -1,0 +1,31 @@
+{
+  "slug": "jmgamer1199-platform-shooter-3ds",
+  "name": "platform-shooter-3ds",
+  "owner": "jmgamer1199",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/40575358?v=4",
+  "description": "Native Nintendo 3DS homebrew platformer with mod packs: textures, sounds, levels and rules. Old and New 3DS, 2DS and Azahar.",
+  "html_url": "https://github.com/jmgamer1199/platform-shooter-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "azahar",
+    "game",
+    "homebrew",
+    "platformer"
+  ],
+  "release": {
+    "tag_name": "v0.6.2-alpha",
+    "name": "platform-shooter for 3DS v0.6.2-alpha",
+    "published_at": "2026-11-25T21:54:19Z",
+    "html_url": "https://github.com/jmgamer1199/platform-shooter-3ds/releases/tag/v0.6.2-alpha"
+  },
+  "assets": [
+    {
+      "name": "platform-shooter.cia",
+      "format": "cia",
+      "size": 745920,
+      "download_url": "https://github.com/jmgamer1199/platform-shooter-3ds/releases/download/v0.6.2-alpha/platform-shooter.cia"
+    }
+  ]
+}

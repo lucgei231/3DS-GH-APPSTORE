@@ -1,0 +1,33 @@
+{
+  "slug": "roperario233-rgss1-3ds",
+  "name": "rgss1-3ds",
+  "owner": "roperario233",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/207406560?v=4",
+  "description": "An RGSS1 (RPG Maker XP) runtime for the New 3DS, written AI-assisted against a complete To the Moon port. Engine only: bring your own game.",
+  "html_url": "https://github.com/roperario233/rgss1-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "citro2d",
+    "homebrew",
+    "mruby",
+    "nintendo-3ds",
+    "port",
+    "rgss",
+    "rpg-maker-xp"
+  ],
+  "release": {
+    "tag_name": "v0.20",
+    "name": "RGSS1 3DS v0.20 - the engine only (bring your own game)",
+    "published_at": "2026-10-23T20:12:15Z",
+    "html_url": "https://github.com/roperario233/rgss1-3ds/releases/tag/v0.20"
+  },
+  "assets": [
+    {
+      "name": "ttm3ds-engine.cia",
+      "format": "cia",
+      "size": 2106304,
+      "download_url": "https://github.com/roperario233/rgss1-3ds/releases/download/v0.20/ttm3ds-engine.cia"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "stellaglitch-3dswiggle",
+  "name": "3DSWiggle",
+  "owner": "stellaglitch",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351258311?v=4",
+  "description": "Wigglegram camera for Nintendo 3DS: both outer cameras, saves looping GIFs",
+  "html_url": "https://github.com/stellaglitch/3DSWiggle",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "gif",
+    "homebrew",
+    "libctru",
+    "wigglegram"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3DSWiggle v1.0.0",
+    "published_at": "2026-11-06T07:19:08Z",
+    "html_url": "https://github.com/stellaglitch/3DSWiggle/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DSWiggle.3dsx",
+      "format": "3dsx",
+      "size": 181380,
+      "download_url": "https://github.com/stellaglitch/3DSWiggle/releases/download/v1.0.0/3DSWiggle.3dsx"
+    },
+    {
+      "name": "3DSWiggle.cia",
+      "format": "cia",
+      "size": 215488,
+      "download_url": "https://github.com/stellaglitch/3DSWiggle/releases/download/v1.0.0/3DSWiggle.cia"
+    }
+  ]
+}

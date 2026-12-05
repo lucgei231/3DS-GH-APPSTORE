@@ -1,0 +1,66 @@
+{
+  "slug": "qkmaxware-3ds-experiments",
+  "name": "3ds-experiments",
+  "owner": "qkmaxware",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/7925991?v=4",
+  "description": "Various experiments into 3ds Homebrew application development and C++ practice.",
+  "html_url": "https://github.com/qkmaxware/3ds-experiments",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "brainfuck-interpreter",
+    "lisp-interpreter",
+    "text-editor"
+  ],
+  "release": {
+    "tag_name": "1.0.1",
+    "name": "1.0.1",
+    "published_at": "2026-04-28T01:49:25Z",
+    "html_url": "https://github.com/qkmaxware/3ds-experiments/releases/tag/1.0.1"
+  },
+  "assets": [
+    {
+      "name": "dvd-bounce.3dsx",
+      "format": "3dsx",
+      "size": 166576,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/dvd-bounce.3dsx"
+    },
+    {
+      "name": "explorer.3dsx",
+      "format": "3dsx",
+      "size": 177652,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/explorer.3dsx"
+    },
+    {
+      "name": "hello-world.3dsx",
+      "format": "3dsx",
+      "size": 150328,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/hello-world.3dsx"
+    },
+    {
+      "name": "micro-3ds.3dsx",
+      "format": "3dsx",
+      "size": 210288,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/micro-3ds.3dsx"
+    },
+    {
+      "name": "runtime-bf.3dsx",
+      "format": "3dsx",
+      "size": 189712,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/runtime-bf.3dsx"
+    },
+    {
+      "name": "runtime-lisp.3dsx",
+      "format": "3dsx",
+      "size": 219520,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/runtime-lisp.3dsx"
+    },
+    {
+      "name": "shapes.3dsx",
+      "format": "3dsx",
+      "size": 152020,
+      "download_url": "https://github.com/qkmaxware/3ds-experiments/releases/download/1.0.1/shapes.3dsx"
+    }
+  ]
+}

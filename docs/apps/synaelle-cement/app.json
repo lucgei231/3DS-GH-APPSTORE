@@ -1,0 +1,36 @@
+{
+  "slug": "synaelle-cement",
+  "name": "cement",
+  "owner": "Synaelle",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/29670037?v=4",
+  "description": "FTP server, file browser and CIA installer for your 3DS",
+  "html_url": "https://github.com/Synaelle/cement",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "ftp-server",
+    "ftpd",
+    "rust"
+  ],
+  "release": {
+    "tag_name": "v1.7.1",
+    "name": "1.7.1",
+    "published_at": "2026-11-21T13:27:38Z",
+    "html_url": "https://github.com/Synaelle/cement/releases/tag/v1.7.1"
+  },
+  "assets": [
+    {
+      "name": "Cement.3dsx",
+      "format": "3dsx",
+      "size": 1707596,
+      "download_url": "https://github.com/Synaelle/cement/releases/download/v1.7.1/Cement.3dsx"
+    },
+    {
+      "name": "Cement.cia",
+      "format": "cia",
+      "size": 1301440,
+      "download_url": "https://github.com/Synaelle/cement/releases/download/v1.7.1/Cement.cia"
+    }
+  ]
+}

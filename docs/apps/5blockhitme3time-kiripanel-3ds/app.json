@@ -1,0 +1,38 @@
+{
+  "slug": "5blockhitme3time-kiripanel-3ds",
+  "name": "kiripanel-3ds",
+  "owner": "5blockhitme3time",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/123446245?v=4",
+  "description": "Play KiriKiri (吉里吉里) visual novels on a New 3DS: the game streams to the top screen through Moonlight, the bottom screen shows the dialogue natively and drives the game through its own functions.",
+  "html_url": "https://github.com/5blockhitme3time/kiripanel-3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "galgame",
+    "homebrew",
+    "kag",
+    "kirikiri",
+    "moonlight",
+    "visual-novel"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "v1.0.0",
+    "published_at": "2026-10-08T04:24:23Z",
+    "html_url": "https://github.com/5blockhitme3time/kiripanel-3ds/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "moonlight.3dsx",
+      "format": "3dsx",
+      "size": 12231428,
+      "download_url": "https://github.com/5blockhitme3time/kiripanel-3ds/releases/download/v1.0.0/moonlight.3dsx"
+    },
+    {
+      "name": "moonlight.cia",
+      "format": "cia",
+      "size": 7460800,
+      "download_url": "https://github.com/5blockhitme3time/kiripanel-3ds/releases/download/v1.0.0/moonlight.cia"
+    }
+  ]
+}

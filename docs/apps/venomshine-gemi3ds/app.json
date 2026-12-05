@@ -1,0 +1,37 @@
+{
+  "slug": "venomshine-gemi3ds",
+  "name": "Gemi3DS",
+  "owner": "venomshine",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/329646033?v=4",
+  "description": "Gemini AI en tu Nintendo 3DS: respuestas en vivo, historial, cámara, notas de voz y vinculación por QR desde el teléfono. Homebrew no oficial en español, inglés y japonés.",
+  "html_url": "https://github.com/venomshine/Gemi3DS",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "ai",
+    "citro2d",
+    "devkitpro",
+    "gemini",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "Gemi3DS 1.1.0",
+    "published_at": "2026-10-18T07:27:52Z",
+    "html_url": "https://github.com/venomshine/Gemi3DS/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "Gemi3DS.3dsx",
+      "format": "3dsx",
+      "size": 1520172,
+      "download_url": "https://github.com/venomshine/Gemi3DS/releases/download/v1.1.0/Gemi3DS.3dsx"
+    },
+    {
+      "name": "Gemi3DS.cia",
+      "format": "cia",
+      "size": 1414080,
+      "download_url": "https://github.com/venomshine/Gemi3DS/releases/download/v1.1.0/Gemi3DS.cia"
+    }
+  ]
+}

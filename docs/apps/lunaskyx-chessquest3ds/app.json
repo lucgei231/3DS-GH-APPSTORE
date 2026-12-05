@@ -1,0 +1,36 @@
+{
+  "slug": "lunaskyx-chessquest3ds",
+  "name": "ChessQuest3ds",
+  "owner": "LunaSkyx",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/130382596?v=4",
+  "description": "Chess game for the 3ds that supports lichess (API), FICS, offline play, game analysis, bots and more.",
+  "html_url": "https://github.com/LunaSkyx/ChessQuest3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "chess",
+    "chess-puzzle",
+    "lichess"
+  ],
+  "release": {
+    "tag_name": "v0.9.1",
+    "name": "Chess Quest 3DS v0.9.1 (beta) - puzzles without an account",
+    "published_at": "2026-11-23T13:32:44Z",
+    "html_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/tag/v0.9.1"
+  },
+  "assets": [
+    {
+      "name": "ChessQuest3DS.3dsx",
+      "format": "3dsx",
+      "size": 2294764,
+      "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.3dsx"
+    },
+    {
+      "name": "ChessQuest3DS.cia",
+      "format": "cia",
+      "size": 1958848,
+      "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.cia"
+    }
+  ]
+}

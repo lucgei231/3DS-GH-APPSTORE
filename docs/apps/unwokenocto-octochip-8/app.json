@@ -1,0 +1,29 @@
+{
+  "slug": "unwokenocto-octochip-8",
+  "name": "octochip-8",
+  "owner": "UnwokenOcto",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/43157940?v=4",
+  "description": "A Chip-8 emulator for Windows and 3DS",
+  "html_url": "https://github.com/UnwokenOcto/octochip-8",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "chip-8",
+    "emulator",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "3ds-v1.0.0",
+    "name": "octochip-8-3ds v1.0.0",
+    "published_at": "2022-01-02T04:56:53Z",
+    "html_url": "https://github.com/UnwokenOcto/octochip-8/releases/tag/3ds-v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "octochip-8-3ds.3dsx",
+      "format": "3dsx",
+      "size": 305312,
+      "download_url": "https://github.com/UnwokenOcto/octochip-8/releases/download/3ds-v1.0.0/octochip-8-3ds.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "hmderdoc-3dbbs",
+  "name": "3dBBS",
+  "owner": "hmderdoc",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/242463512?v=4",
+  "description": "A BBS terminal for the Nintendo 3DS: stereoscopic 3D scenes, sixel graphics and streamed audio driven by the BBS, while staying a faithful SyncTERM/CTerm-compatible ANSI-BBS terminal.",
+  "html_url": "https://github.com/hmderdoc/3dBBS",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "ansi-art",
+    "bbs",
+    "citro3d",
+    "cp437",
+    "devkitpro",
+    "homebrew",
+    "nintendo-3ds",
+    "rlogin",
+    "sixel",
+    "ssh",
+    "stereoscopic-3d",
+    "synchronet",
+    "syncterm",
+    "telnet",
+    "terminal",
+    "thedraw"
+  ],
+  "release": {
+    "tag_name": "v0.6.2",
+    "name": "v0.6.2",
+    "published_at": "2026-09-23T01:05:39Z",
+    "html_url": "https://github.com/hmderdoc/3dBBS/releases/tag/v0.6.2"
+  },
+  "assets": [
+    {
+      "name": "3dBBS.3dsx",
+      "format": "3dsx",
+      "size": 674304,
+      "download_url": "https://github.com/hmderdoc/3dBBS/releases/download/v0.6.2/3dBBS.3dsx"
+    },
+    {
+      "name": "3dBBS.cia",
+      "format": "cia",
+      "size": 510912,
+      "download_url": "https://github.com/hmderdoc/3dBBS/releases/download/v0.6.2/3dBBS.cia"
+    }
+  ]
+}

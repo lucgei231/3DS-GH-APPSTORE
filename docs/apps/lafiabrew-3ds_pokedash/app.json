@@ -1,0 +1,37 @@
+{
+  "slug": "lafiabrew-3ds_pokedash",
+  "name": "3ds_pokedash",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "PokeDash — PKHaX Gen 3-7 & ROM-Hack Surgical Pokemon Save Editor + Type/Shiny/EV Companion for 3DS",
+  "html_url": "https://github.com/lafiabrew/3ds_pokedash",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "pkhex",
+    "pokemon",
+    "romhack",
+    "save-editor"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_pokedash v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:35Z",
+    "html_url": "https://github.com/lafiabrew/3ds_pokedash/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_pokedash.3dsx",
+      "format": "3dsx",
+      "size": 171664,
+      "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.3dsx"
+    },
+    {
+      "name": "3ds_pokedash.cia",
+      "format": "cia",
+      "size": 197056,
+      "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.cia"
+    }
+  ]
+}

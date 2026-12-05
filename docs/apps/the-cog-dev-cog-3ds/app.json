@@ -1,0 +1,37 @@
+{
+  "slug": "the-cog-dev-cog-3ds",
+  "name": "cog-3ds",
+  "owner": "the-cog-dev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/275267681?v=4",
+  "description": "Native Nintendo 3DS client for The Cog — monitor, message, and control your AI agents from a 3DS. QR setup, circle pad panning, pinboard tabs, and workshop snap.",
+  "html_url": "https://github.com/the-cog-dev/cog-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "ai",
+    "c",
+    "devkitpro",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "The Cog 3DS v1.1.0 — Inbox & Trollbox",
+    "published_at": "2026-05-02T14:09:00Z",
+    "html_url": "https://github.com/the-cog-dev/cog-3ds/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "cog-3ds.3dsx",
+      "format": "3dsx",
+      "size": 320360,
+      "download_url": "https://github.com/the-cog-dev/cog-3ds/releases/download/v1.1.0/cog-3ds.3dsx"
+    },
+    {
+      "name": "cog-3ds.cia",
+      "format": "cia",
+      "size": 504256,
+      "download_url": "https://github.com/the-cog-dev/cog-3ds/releases/download/v1.1.0/cog-3ds.cia"
+    }
+  ]
+}

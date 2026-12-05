@@ -1,0 +1,28 @@
+{
+  "slug": "nuclearcodecat-3ds_show_touch_position",
+  "name": "3ds_show_touch_position",
+  "owner": "nuclearcodecat",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/96541955?v=4",
+  "description": "homebrew for the 3ds that displays the touchscreen's position",
+  "html_url": "https://github.com/nuclearcodecat/3ds_show_touch_position",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "release",
+    "name": "release 1",
+    "published_at": "2024-05-14T16:35:40Z",
+    "html_url": "https://github.com/nuclearcodecat/3ds_show_touch_position/releases/tag/release"
+  },
+  "assets": [
+    {
+      "name": "3ds_libctru_show_touch_position.3dsx",
+      "format": "3dsx",
+      "size": 120724,
+      "download_url": "https://github.com/nuclearcodecat/3ds_show_touch_position/releases/download/release/3ds_libctru_show_touch_position.3dsx"
+    }
+  ]
+}

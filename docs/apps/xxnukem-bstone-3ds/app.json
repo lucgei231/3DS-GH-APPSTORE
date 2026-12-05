@@ -1,0 +1,31 @@
+{
+  "slug": "xxnukem-bstone-3ds",
+  "name": "bstone-3ds",
+  "owner": "xXNukem",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/18407201?v=4",
+  "description": "Native Blake Stone source port for New Nintendo 3DS",
+  "html_url": "https://github.com/xXNukem/bstone-3ds",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "blake-stone",
+    "bstone",
+    "homebrew",
+    "nintendo-3ds",
+    "source-port"
+  ],
+  "release": {
+    "tag_name": "v1.0.2",
+    "name": "Blake Stone 3DS v1.0.2",
+    "published_at": "2026-12-02T20:50:21Z",
+    "html_url": "https://github.com/xXNukem/bstone-3ds/releases/tag/v1.0.2"
+  },
+  "assets": [
+    {
+      "name": "bstone.3dsx",
+      "format": "3dsx",
+      "size": 1893472,
+      "download_url": "https://github.com/xXNukem/bstone-3ds/releases/download/v1.0.2/bstone.3dsx"
+    }
+  ]
+}

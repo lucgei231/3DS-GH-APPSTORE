@@ -1,0 +1,30 @@
+{
+  "slug": "prevolvecodes-eggstrike3ds",
+  "name": "EggStrike3DS",
+  "owner": "PrevolveCodes",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/219480125?v=4",
+  "description": "Egg-shooter FPS for the Nintendo 3DS: block-built maps, bots, melee, perks and local wireless multiplayer.",
+  "html_url": "https://github.com/PrevolveCodes/EggStrike3DS",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "fps",
+    "game",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "EggStrike 3DS v1.0.0",
+    "published_at": "2026-11-25T05:22:37Z",
+    "html_url": "https://github.com/PrevolveCodes/EggStrike3DS/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "EggStrike3DS.3dsx",
+      "format": "3dsx",
+      "size": 464876,
+      "download_url": "https://github.com/PrevolveCodes/EggStrike3DS/releases/download/v1.0.0/EggStrike3DS.3dsx"
+    }
+  ]
+}

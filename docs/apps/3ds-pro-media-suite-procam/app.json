@@ -1,0 +1,34 @@
+{
+  "slug": "3ds-pro-media-suite-procam",
+  "name": "procam",
+  "owner": "3DS-Pro-Media-Suite",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/343103685?v=4",
+  "description": "Manual camera for the Nintendo 3DS: raw DNG, merge, HDR, 3D.",
+  "html_url": "https://github.com/3DS-Pro-Media-Suite/procam",
+  "stars": 1,
+  "topics": [
+    "3ds-homebrew",
+    "devkitpro",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.1",
+    "name": "Pro Cam 1.0.1",
+    "published_at": "2026-10-25T18:41:38Z",
+    "html_url": "https://github.com/3DS-Pro-Media-Suite/procam/releases/tag/v1.0.1"
+  },
+  "assets": [
+    {
+      "name": "procam.3dsx",
+      "format": "3dsx",
+      "size": 2740208,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/procam/releases/download/v1.0.1/procam.3dsx"
+    },
+    {
+      "name": "procam.cia",
+      "format": "cia",
+      "size": 1326528,
+      "download_url": "https://github.com/3DS-Pro-Media-Suite/procam/releases/download/v1.0.1/procam.cia"
+    }
+  ]
+}

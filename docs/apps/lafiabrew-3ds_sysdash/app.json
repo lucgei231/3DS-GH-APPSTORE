@@ -1,0 +1,37 @@
+{
+  "slug": "lafiabrew-3ds_sysdash",
+  "name": "3ds_sysdash",
+  "owner": "lafiabrew",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+  "description": "SysDash — 3DS CFW Hardware Inspector, 1-Button Luma3DS LayeredFS Mod Toggler & Crash Log Snapshotter",
+  "html_url": "https://github.com/lafiabrew/3ds_sysdash",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "cfw",
+    "diagnostics",
+    "homebrew",
+    "layeredfs",
+    "luma3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3ds_sysdash v1.0.0 (3DS .cia + .3dsx)",
+    "published_at": "2026-11-02T20:16:39Z",
+    "html_url": "https://github.com/lafiabrew/3ds_sysdash/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3ds_sysdash.3dsx",
+      "format": "3dsx",
+      "size": 184664,
+      "download_url": "https://github.com/lafiabrew/3ds_sysdash/releases/download/v1.0.0/3ds_sysdash.3dsx"
+    },
+    {
+      "name": "3ds_sysdash.cia",
+      "format": "cia",
+      "size": 201664,
+      "download_url": "https://github.com/lafiabrew/3ds_sysdash/releases/download/v1.0.0/3ds_sysdash.cia"
+    }
+  ]
+}
