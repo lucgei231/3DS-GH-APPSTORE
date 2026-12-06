@@ -1,0 +1,49 @@
+{
+  "slug": "ronokopl-themezerbrowser-3ds",
+  "name": "ThemezerBrowser-3DS",
+  "owner": "ronokopl",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+  "description": "Browse and download 3DS themes, splashes and badges from themezer.net right on your 3DS. Installs straight into Anemone3DS.",
+  "html_url": "https://github.com/ronokopl/ThemezerBrowser-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "3ds-themes",
+    "anemone3ds",
+    "homebrew",
+    "nintendo-3ds",
+    "themezer"
+  ],
+  "release": {
+    "tag_name": "v1.2.4",
+    "name": "v1.2.4",
+    "published_at": "2026-12-06T00:18:36Z",
+    "html_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/tag/v1.2.4"
+  },
+  "assets": [
+    {
+      "name": "ThemezerBrowser.3dsx",
+      "format": "3dsx",
+      "size": 1891428,
+      "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerBrowser.3dsx"
+    },
+    {
+      "name": "ThemezerBrowser.cia",
+      "format": "cia",
+      "size": 1807296,
+      "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerBrowser.cia"
+    },
+    {
+      "name": "ThemezerPlaza.3dsx",
+      "format": "3dsx",
+      "size": 1894240,
+      "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerPlaza.3dsx"
+    },
+    {
+      "name": "ThemezerPlaza.cia",
+      "format": "cia",
+      "size": 1807296,
+      "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerPlaza.cia"
+    }
+  ]
+}

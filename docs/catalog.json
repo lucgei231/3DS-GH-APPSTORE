@@ -1,8 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:06:37Z",
-  "source": "GitHub repository topics, lucgei231 repositories, and latest releases",
+  "generated_at": "2026-12-06T05:43:02Z",
+  "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
+    {
+      "slug": "quizfabric-quizfabric-3ds",
+      "name": "QuizFabric-3DS",
+      "owner": "QuizFabric",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/345785510?v=4",
+      "description": "A Kahoot-like quiz app for the 3DS",
+      "html_url": "https://github.com/QuizFabric/QuizFabric-3DS",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "homebrew-3ds",
+        "nintendo-3ds",
+        "nintendo-3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "b50",
+        "name": "build 50",
+        "published_at": "2026-10-23T08:57:30Z",
+        "html_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/tag/b50"
+      },
+      "assets": [
+        {
+          "name": "QuizFabric3DSProd.3dsx",
+          "format": "3dsx",
+          "size": 1366116,
+          "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.3dsx"
+        },
+        {
+          "name": "QuizFabric3DSProd.cia",
+          "format": "cia",
+          "size": 834496,
+          "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.cia"
+        }
+      ]
+    },
     {
       "slug": "bernardogiordano-checkpoint",
       "name": "Checkpoint",
@@ -181,7 +218,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6271991?v=4",
       "description": "PSPident clone for 3DS",
       "html_url": "https://github.com/joel16/3DSident",
-      "stars": 385,
+      "stars": 386,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -251,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 294,
+      "stars": 296,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -416,7 +453,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 230,
+      "stars": 231,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -599,7 +636,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 144,
+      "stars": 146,
       "topics": [
         "3ds",
         "devkitpro",
@@ -813,7 +850,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 134,
+      "stars": 135,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1147,13 +1184,13 @@
       ]
     },
     {
-      "slug": "mkworldbigfan-mycoolmusicplayer",
-      "name": "MyCoolMusicPlayer",
+      "slug": "mkworldbigfan-fruit-tunes",
+      "name": "Fruit-Tunes",
       "owner": "mkworldbigfan",
       "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
       "description": "repo for a cool music player that i made!",
-      "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer",
-      "stars": 60,
+      "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
+      "stars": 64,
       "topics": [
         "2ds",
         "3ds",
@@ -1163,17 +1200,23 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "Release4wecanpleasestop",
-        "name": "1.2 !!",
-        "published_at": "2026-11-30T07:31:21Z",
-        "html_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/tag/Release4wecanpleasestop"
+        "tag_name": "Release5thisfinallyends",
+        "name": "Fruit-Tunes",
+        "published_at": "2026-12-05T18:04:31Z",
+        "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/tag/Release5thisfinallyends"
       },
       "assets": [
         {
-          "name": "mycool3dsmp.cia",
+          "name": "frtn.3dsx",
+          "format": "3dsx",
+          "size": 8878096,
+          "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.3dsx"
+        },
+        {
+          "name": "frtn.cia",
           "format": "cia",
-          "size": 6886336,
-          "download_url": "https://github.com/mkworldbigfan/MyCoolMusicPlayer/releases/download/Release4wecanpleasestop/mycool3dsmp.cia"
+          "size": 9094080,
+          "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.cia"
         }
       ]
     },
@@ -1220,7 +1263,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50587289?v=4",
       "description": "Connect, share, play together: Nintendo 3DS local wireless games over the internet through an Azahar room (Luma3DS plugin + app).",
       "html_url": "https://github.com/gionko/3DS-Link",
-      "stars": 55,
+      "stars": 56,
       "topics": [
         "3ds",
         "azahar",
@@ -1831,7 +1874,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 26,
+      "stars": 27,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1943,13 +1986,13 @@
         {
           "name": "clownsec_player.3dsx",
           "format": "3dsx",
-          "size": 7422600,
+          "size": 7424760,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
         },
         {
           "name": "clownsec_player.cia",
           "format": "cia",
-          "size": 6955968,
+          "size": 6964160,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
         }
       ]
@@ -2123,7 +2166,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/20307499?v=4",
       "description": "3Decks turns your Nintendo 3DS into a customizable Stream Deck-like controller for Windows and macOS. Create your own buttons, launch apps, switch windows, control Spotify and audio, change devices, receive PC notifications, view album artwork, and more, all directly from your 3DS.",
       "html_url": "https://github.com/RomualdYT/3Decks",
-      "stars": 18,
+      "stars": 19,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -2211,6 +2254,34 @@
           "format": "cia",
           "size": 4346816,
           "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.cia"
+        }
+      ]
+    },
+    {
+      "slug": "liamtrader43-tmn3ds",
+      "name": "TMN3DS",
+      "owner": "LiamTrader43",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
+      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
+      "html_url": "https://github.com/LiamTrader43/TMN3DS",
+      "stars": 17,
+      "topics": [
+        "3ds-homebrew",
+        "port",
+        "tmnt"
+      ],
+      "release": {
+        "tag_name": "v1.0.2",
+        "name": "TMN3DS 1.0.2",
+        "published_at": "2026-12-03T21:54:45Z",
+        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
+      },
+      "assets": [
+        {
+          "name": "TMN3DS.cia",
+          "format": "cia",
+          "size": 1348032,
+          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
         }
       ]
     },
@@ -2352,6 +2423,41 @@
       ]
     },
     {
+      "slug": "weigh13-spelunkr-3ds",
+      "name": "spelunkr-3ds",
+      "owner": "Weigh13",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
+      "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
+      "html_url": "https://github.com/Weigh13/spelunkr-3ds",
+      "stars": 14,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "internet-archive",
+        "spelunkr"
+      ],
+      "release": {
+        "tag_name": "v1.1.0",
+        "name": "SPELUNKR for 3DS v1.1.0",
+        "published_at": "2026-12-01T17:48:58Z",
+        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.1.0"
+      },
+      "assets": [
+        {
+          "name": "spelunkr3ds.3dsx",
+          "format": "3dsx",
+          "size": 2775868,
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.3dsx"
+        },
+        {
+          "name": "spelunkr3ds.cia",
+          "format": "cia",
+          "size": 2208704,
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "zzcx88-neo3ds",
       "name": "neo3ds",
       "owner": "zzcx88",
@@ -2417,34 +2523,6 @@
           "format": "cia",
           "size": 3101632,
           "download_url": "https://github.com/Deepdive543443/Detkit-NCNN-3ds/releases/download/1.0.3/Detkit3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "liamtrader43-tmn3ds",
-      "name": "TMN3DS",
-      "owner": "LiamTrader43",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
-      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
-      "html_url": "https://github.com/LiamTrader43/TMN3DS",
-      "stars": 13,
-      "topics": [
-        "3ds-homebrew",
-        "port",
-        "tmnt"
-      ],
-      "release": {
-        "tag_name": "v1.0.2",
-        "name": "TMN3DS 1.0.2",
-        "published_at": "2026-12-03T21:54:45Z",
-        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
-      },
-      "assets": [
-        {
-          "name": "TMN3DS.cia",
-          "format": "cia",
-          "size": 1348032,
-          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
         }
       ]
     },
@@ -2542,41 +2620,6 @@
           "format": "cia",
           "size": 4076480,
           "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "weigh13-spelunkr-3ds",
-      "name": "spelunkr-3ds",
-      "owner": "Weigh13",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
-      "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
-      "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-      "stars": 13,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "internet-archive",
-        "spelunkr"
-      ],
-      "release": {
-        "tag_name": "v1.1.0",
-        "name": "SPELUNKR for 3DS v1.1.0",
-        "published_at": "2026-12-01T17:48:58Z",
-        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.1.0"
-      },
-      "assets": [
-        {
-          "name": "spelunkr3ds.3dsx",
-          "format": "3dsx",
-          "size": 2775868,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.3dsx"
-        },
-        {
-          "name": "spelunkr3ds.cia",
-          "format": "cia",
-          "size": 2208704,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.1.0/spelunkr3ds.cia"
         }
       ]
     },
@@ -4718,6 +4761,42 @@
       ]
     },
     {
+      "slug": "lunaskyx-chessquest3ds",
+      "name": "ChessQuest3ds",
+      "owner": "LunaSkyx",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/130382596?v=4",
+      "description": "Chess game for the 3ds that supports lichess (API), FICS, offline play, game analysis, bots and more.",
+      "html_url": "https://github.com/LunaSkyx/ChessQuest3ds",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "chess",
+        "chess-puzzle",
+        "lichess"
+      ],
+      "release": {
+        "tag_name": "v0.9.1",
+        "name": "Chess Quest 3DS v0.9.1 (beta) - puzzles without an account",
+        "published_at": "2026-11-23T13:32:44Z",
+        "html_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/tag/v0.9.1"
+      },
+      "assets": [
+        {
+          "name": "ChessQuest3DS.3dsx",
+          "format": "3dsx",
+          "size": 2294764,
+          "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.3dsx"
+        },
+        {
+          "name": "ChessQuest3DS.cia",
+          "format": "cia",
+          "size": 1958848,
+          "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.cia"
+        }
+      ]
+    },
+    {
       "slug": "mbaliver-ladxhd-3ds",
       "name": "ladxhd-3ds",
       "owner": "MBaliver",
@@ -4862,43 +4941,6 @@
           "format": "cia",
           "size": 2921408,
           "download_url": "https://github.com/platanopp/pkCare-3ds/releases/download/v1.0.0/pkcare.cia"
-        }
-      ]
-    },
-    {
-      "slug": "quizfabric-quizfabric-3ds",
-      "name": "QuizFabric-3DS",
-      "owner": "QuizFabric",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/345785510?v=4",
-      "description": "A Kahoot-like quiz app for the 3DS",
-      "html_url": "https://github.com/QuizFabric/QuizFabric-3DS",
-      "stars": 2,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "homebrew-3ds",
-        "nintendo-3ds",
-        "nintendo-3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "b50",
-        "name": "build 50",
-        "published_at": "2026-10-23T08:57:30Z",
-        "html_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/tag/b50"
-      },
-      "assets": [
-        {
-          "name": "QuizFabric3DSProd.3dsx",
-          "format": "3dsx",
-          "size": 1366116,
-          "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.3dsx"
-        },
-        {
-          "name": "QuizFabric3DSProd.cia",
-          "format": "cia",
-          "size": 834496,
-          "download_url": "https://github.com/QuizFabric/QuizFabric-3DS/releases/download/b50/QuizFabric3DSProd.cia"
         }
       ]
     },
@@ -5358,42 +5400,6 @@
       ]
     },
     {
-      "slug": "lunaskyx-chessquest3ds",
-      "name": "ChessQuest3ds",
-      "owner": "LunaSkyx",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/130382596?v=4",
-      "description": "Chess game for the 3ds that supports lichess (API), FICS, offline play, game analysis, bots and more.",
-      "html_url": "https://github.com/LunaSkyx/ChessQuest3ds",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "chess",
-        "chess-puzzle",
-        "lichess"
-      ],
-      "release": {
-        "tag_name": "v0.9.1",
-        "name": "Chess Quest 3DS v0.9.1 (beta) - puzzles without an account",
-        "published_at": "2026-11-23T13:32:44Z",
-        "html_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/tag/v0.9.1"
-      },
-      "assets": [
-        {
-          "name": "ChessQuest3DS.3dsx",
-          "format": "3dsx",
-          "size": 2294764,
-          "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.3dsx"
-        },
-        {
-          "name": "ChessQuest3DS.cia",
-          "format": "cia",
-          "size": 1958848,
-          "download_url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.cia"
-        }
-      ]
-    },
-    {
       "slug": "madeofbees-3drop",
       "name": "3Drop",
       "owner": "MadeOfBees",
@@ -5834,6 +5840,37 @@
           "format": "cia",
           "size": 384448,
           "download_url": "https://github.com/alonnnzo/cronio/releases/download/v0.3.4/agent-companion.cia"
+        }
+      ]
+    },
+    {
+      "slug": "aniwyhy-3ds-touchcentre",
+      "name": "3DS-TouchCentre",
+      "owner": "Aniwyhy",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/124630845?v=4",
+      "description": "Use a 3DS/2DS as a Wi-Fi trackpad, macro deck and game controller for Windows and Mac",
+      "html_url": "https://github.com/Aniwyhy/3DS-TouchCentre",
+      "stars": 0,
+      "topics": [
+        "3ds-homebrew",
+        "homebrew",
+        "macro-pad",
+        "nintendo-3ds",
+        "trackpad",
+        "virtual-gamepad"
+      ],
+      "release": {
+        "tag_name": "v0.1.0",
+        "name": "3DS TouchCentre 0.1.0",
+        "published_at": "2026-12-05T16:42:13Z",
+        "html_url": "https://github.com/Aniwyhy/3DS-TouchCentre/releases/tag/v0.1.0"
+      },
+      "assets": [
+        {
+          "name": "3ds-touchcentre.3dsx",
+          "format": "3dsx",
+          "size": 232120,
+          "download_url": "https://github.com/Aniwyhy/3DS-TouchCentre/releases/download/v0.1.0/3ds-touchcentre.3dsx"
         }
       ]
     },
@@ -6639,6 +6676,49 @@
       ]
     },
     {
+      "slug": "mgeuddlyii-3ds-ai-agent-tool",
+      "name": "3ds-ai-agent-tool",
+      "owner": "mgeuddlyii",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/188461223?v=4",
+      "description": "AI agent for 3DS: install packages, chat, and voice control in plain language. Beta v0.99.8",
+      "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool",
+      "stars": 0,
+      "topics": [
+        "3ds",
+        "ai",
+        "c",
+        "chinese",
+        "deepseek",
+        "devkitpro",
+        "embedded",
+        "homebrew",
+        "libctru",
+        "llm",
+        "nintendo-3ds",
+        "offline"
+      ],
+      "release": {
+        "tag_name": "v0.99.9",
+        "name": "v0.99.9 beta",
+        "published_at": "2026-12-05T15:41:05Z",
+        "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/tag/v0.99.9"
+      },
+      "assets": [
+        {
+          "name": "AIConsole-0.99.9.3dsx",
+          "format": "3dsx",
+          "size": 5445180,
+          "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.9/AIConsole-0.99.9.3dsx"
+        },
+        {
+          "name": "AIConsole-0.99.9.cia",
+          "format": "cia",
+          "size": 4467200,
+          "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.9/AIConsole-0.99.9.cia"
+        }
+      ]
+    },
+    {
       "slug": "mickeedee495-devil-3ds-save-editor",
       "name": "devil-3ds-save-editor",
       "owner": "MickeeDee495",
@@ -7086,6 +7166,55 @@
       ]
     },
     {
+      "slug": "ronokopl-themezerbrowser-3ds",
+      "name": "ThemezerBrowser-3DS",
+      "owner": "ronokopl",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+      "description": "Browse and download 3DS themes, splashes and badges from themezer.net right on your 3DS. Installs straight into Anemone3DS.",
+      "html_url": "https://github.com/ronokopl/ThemezerBrowser-3DS",
+      "stars": 0,
+      "topics": [
+        "3ds-homebrew",
+        "3ds-themes",
+        "anemone3ds",
+        "homebrew",
+        "nintendo-3ds",
+        "themezer"
+      ],
+      "release": {
+        "tag_name": "v1.2.4",
+        "name": "v1.2.4",
+        "published_at": "2026-12-06T00:18:36Z",
+        "html_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/tag/v1.2.4"
+      },
+      "assets": [
+        {
+          "name": "ThemezerBrowser.3dsx",
+          "format": "3dsx",
+          "size": 1891428,
+          "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerBrowser.3dsx"
+        },
+        {
+          "name": "ThemezerBrowser.cia",
+          "format": "cia",
+          "size": 1807296,
+          "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerBrowser.cia"
+        },
+        {
+          "name": "ThemezerPlaza.3dsx",
+          "format": "3dsx",
+          "size": 1894240,
+          "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerPlaza.3dsx"
+        },
+        {
+          "name": "ThemezerPlaza.cia",
+          "format": "cia",
+          "size": 1807296,
+          "download_url": "https://github.com/ronokopl/ThemezerBrowser-3DS/releases/download/v1.2.4/ThemezerPlaza.cia"
+        }
+      ]
+    },
+    {
       "slug": "roperario233-rgss1-3ds",
       "name": "rgss1-3ds",
       "owner": "roperario233",
@@ -7184,6 +7313,37 @@
           "format": "cia",
           "size": 1286080,
           "download_url": "https://github.com/SJTButler/kaizo-ironmon-3ds/releases/download/v0.5.0/KaizoIronmon3DS.cia"
+        }
+      ]
+    },
+    {
+      "slug": "sp00nznet-gibson-pocket-3ds",
+      "name": "gibson-pocket-3ds",
+      "owner": "sp00nznet",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/4937302?v=4",
+      "description": "A real SSH terminal for the New 3DS in GIBSON's skin: libssh2 + libvterm, touch keyboard, live SPECS/NET panels",
+      "html_url": "https://github.com/sp00nznet/gibson-pocket-3ds",
+      "stars": 0,
+      "topics": [
+        "3ds",
+        "citro2d",
+        "homebrew",
+        "libssh2",
+        "ssh",
+        "terminal"
+      ],
+      "release": {
+        "tag_name": "v0.1.2",
+        "name": "GIBSON POCKET v0.1.2",
+        "published_at": "2026-12-05T09:52:40Z",
+        "html_url": "https://github.com/sp00nznet/gibson-pocket-3ds/releases/tag/v0.1.2"
+      },
+      "assets": [
+        {
+          "name": "gibson-pocket.3dsx",
+          "format": "3dsx",
+          "size": 981516,
+          "download_url": "https://github.com/sp00nznet/gibson-pocket-3ds/releases/download/v0.1.2/gibson-pocket.3dsx"
         }
       ]
     },
@@ -7288,153 +7448,6 @@
           "format": "cia",
           "size": 1301440,
           "download_url": "https://github.com/Synaelle/cement/releases/download/v1.7.1/Cement.cia"
-        }
-      ]
-    },
-    {
-      "slug": "tesixki-thalia",
-      "name": "thalia",
-      "owner": "Tesixki",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/140566182?v=4",
-      "description": "NovelAI image generation for Nintendo 3DS (unofficial homebrew)",
-      "html_url": "https://github.com/Tesixki/thalia",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "nintendo-3ds",
-        "novelai"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "Thalia v1.0.0",
-        "published_at": "2026-11-18T21:24:55Z",
-        "html_url": "https://github.com/Tesixki/thalia/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "thalia.3dsx",
-          "format": "3dsx",
-          "size": 4722128,
-          "download_url": "https://github.com/Tesixki/thalia/releases/download/v1.0.0/thalia.3dsx"
-        },
-        {
-          "name": "thalia.cia",
-          "format": "cia",
-          "size": 4453312,
-          "download_url": "https://github.com/Tesixki/thalia/releases/download/v1.0.0/thalia.cia"
-        }
-      ]
-    },
-    {
-      "slug": "the-cog-dev-cog-3ds",
-      "name": "cog-3ds",
-      "owner": "the-cog-dev",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/275267681?v=4",
-      "description": "Native Nintendo 3DS client for The Cog — monitor, message, and control your AI agents from a 3DS. QR setup, circle pad panning, pinboard tabs, and workshop snap.",
-      "html_url": "https://github.com/the-cog-dev/cog-3ds",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "ai",
-        "c",
-        "devkitpro",
-        "homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v1.1.0",
-        "name": "The Cog 3DS v1.1.0 — Inbox & Trollbox",
-        "published_at": "2026-05-02T14:09:00Z",
-        "html_url": "https://github.com/the-cog-dev/cog-3ds/releases/tag/v1.1.0"
-      },
-      "assets": [
-        {
-          "name": "cog-3ds.3dsx",
-          "format": "3dsx",
-          "size": 320360,
-          "download_url": "https://github.com/the-cog-dev/cog-3ds/releases/download/v1.1.0/cog-3ds.3dsx"
-        },
-        {
-          "name": "cog-3ds.cia",
-          "format": "cia",
-          "size": 504256,
-          "download_url": "https://github.com/the-cog-dev/cog-3ds/releases/download/v1.1.0/cog-3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "zachary-rude-snake-for-3ds",
-      "name": "Snake-for-3DS",
-      "owner": "Zachary-Rude",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/84681078?v=4",
-      "description": "A basic Snake clone for 3DS",
-      "html_url": "https://github.com/Zachary-Rude/Snake-for-3DS",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "nintendo-3ds",
-        "nintendo-3ds-homebrew",
-        "snake",
-        "snake-clone",
-        "snake-game",
-        "snake-game-2d",
-        "snake-game-in-c"
-      ],
-      "release": {
-        "tag_name": "v1.3",
-        "name": "v1.3",
-        "published_at": "2023-10-11T23:32:53Z",
-        "html_url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/tag/v1.3"
-      },
-      "assets": [
-        {
-          "name": "snake.3dsx",
-          "format": "3dsx",
-          "size": 148172,
-          "download_url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.3dsx"
-        },
-        {
-          "name": "snake.cia",
-          "format": "cia",
-          "size": 698816,
-          "download_url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.cia"
-        }
-      ]
-    },
-    {
-      "slug": "zanchizz-tempad-3ds",
-      "name": "tempad-3ds",
-      "owner": "Zanchizz",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/143443865?v=4",
-      "description": "Simulador interactivo del TemPad de la TVA (Loki) para Nintendo 3DS Homebrew, desarrollado en C con citro2d y libctru.",
-      "html_url": "https://github.com/Zanchizz/tempad-3ds",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "citro2d",
-        "devkitpro",
-        "devkitpro-3ds",
-        "homebrew",
-        "libctru",
-        "loki",
-        "nintendo-3ds",
-        "tempad"
-      ],
-      "release": {
-        "tag_name": "0.1",
-        "name": "TemPad 3DS v0.1.0 - Initial Prototype",
-        "published_at": "2026-10-20T16:10:42Z",
-        "html_url": "https://github.com/Zanchizz/tempad-3ds/releases/tag/0.1"
-      },
-      "assets": [
-        {
-          "name": "tempad-3ds_0.1.3dsx",
-          "format": "3dsx",
-          "size": 163896,
-          "download_url": "https://github.com/Zanchizz/tempad-3ds/releases/download/0.1/tempad-3ds_0.1.3dsx"
         }
       ]
     }

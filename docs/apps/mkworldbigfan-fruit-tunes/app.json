@@ -1,0 +1,37 @@
+{
+  "slug": "mkworldbigfan-fruit-tunes",
+  "name": "Fruit-Tunes",
+  "owner": "mkworldbigfan",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
+  "description": "repo for a cool music player that i made!",
+  "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
+  "stars": 64,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "fbi",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "Release5thisfinallyends",
+    "name": "Fruit-Tunes",
+    "published_at": "2026-12-05T18:04:31Z",
+    "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/tag/Release5thisfinallyends"
+  },
+  "assets": [
+    {
+      "name": "frtn.3dsx",
+      "format": "3dsx",
+      "size": 8878096,
+      "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.3dsx"
+    },
+    {
+      "name": "frtn.cia",
+      "format": "cia",
+      "size": 9094080,
+      "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.cia"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "aniwyhy-3ds-touchcentre",
+  "name": "3DS-TouchCentre",
+  "owner": "Aniwyhy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/124630845?v=4",
+  "description": "Use a 3DS/2DS as a Wi-Fi trackpad, macro deck and game controller for Windows and Mac",
+  "html_url": "https://github.com/Aniwyhy/3DS-TouchCentre",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "homebrew",
+    "macro-pad",
+    "nintendo-3ds",
+    "trackpad",
+    "virtual-gamepad"
+  ],
+  "release": {
+    "tag_name": "v0.1.0",
+    "name": "3DS TouchCentre 0.1.0",
+    "published_at": "2026-12-05T16:42:13Z",
+    "html_url": "https://github.com/Aniwyhy/3DS-TouchCentre/releases/tag/v0.1.0"
+  },
+  "assets": [
+    {
+      "name": "3ds-touchcentre.3dsx",
+      "format": "3dsx",
+      "size": 232120,
+      "download_url": "https://github.com/Aniwyhy/3DS-TouchCentre/releases/download/v0.1.0/3ds-touchcentre.3dsx"
+    }
+  ]
+}
