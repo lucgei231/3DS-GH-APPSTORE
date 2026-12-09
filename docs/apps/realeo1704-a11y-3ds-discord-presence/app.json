@@ -1,0 +1,30 @@
+{
+  "slug": "realeo1704-a11y-3ds-discord-presence",
+  "name": "3ds-discord-presence",
+  "owner": "realeo1704-a11y",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/339286265?v=4",
+  "description": "Mostra su Discord il gioco in corso sulla Nintendo 3DS (plugin Luma3DS + helper Windows).",
+  "html_url": "https://github.com/realeo1704-a11y/3ds-discord-presence",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "discord-rich-presence",
+    "homebrew",
+    "luma3ds",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.0",
+    "name": "3DS Discord Presence v1.0.0",
+    "published_at": "2026-12-08T11:35:48Z",
+    "html_url": "https://github.com/realeo1704-a11y/3ds-discord-presence/releases/tag/v1.0.0"
+  },
+  "assets": [
+    {
+      "name": "3DSDiscordPresence.cia",
+      "format": "cia",
+      "size": 382912,
+      "download_url": "https://github.com/realeo1704-a11y/3ds-discord-presence/releases/download/v1.0.0/3DSDiscordPresence.cia"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "lucasanni-candles3ds",
+  "name": "candles3ds",
+  "owner": "lucasAnni",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/136112523?v=4",
+  "description": "Virtual church candles for Nintendo 3DS. Light one and it shows up live on candles3ds.github.io",
+  "html_url": "https://github.com/lucasAnni/candles3ds",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "candles",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "Candles 3DS v1.0",
+    "published_at": "2026-12-06T16:21:22Z",
+    "html_url": "https://github.com/lucasAnni/candles3ds/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "candles3ds.3dsx",
+      "format": "3dsx",
+      "size": 3260992,
+      "download_url": "https://github.com/lucasAnni/candles3ds/releases/download/v1.0/candles3ds.3dsx"
+    }
+  ]
+}

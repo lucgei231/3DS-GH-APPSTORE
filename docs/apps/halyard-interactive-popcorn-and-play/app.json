@@ -1,0 +1,32 @@
+{
+  "slug": "halyard-interactive-popcorn-and-play",
+  "name": "popcorn-and-play",
+  "owner": "Halyard-Interactive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/366360001?v=4",
+  "description": "YouTube for the New Nintendo 3DS, with a small program on your Windows PC",
+  "html_url": "https://github.com/Halyard-Interactive/popcorn-and-play",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "homebrew",
+    "nintendo-3ds",
+    "youtube",
+    "yt-dlp"
+  ],
+  "release": {
+    "tag_name": "v1.1.1",
+    "name": "Popcorn & Play 1.1.1",
+    "published_at": "2026-12-08T12:11:22Z",
+    "html_url": "https://github.com/Halyard-Interactive/popcorn-and-play/releases/tag/v1.1.1"
+  },
+  "assets": [
+    {
+      "name": "PopcornPlay.cia",
+      "format": "cia",
+      "size": 5280704,
+      "download_url": "https://github.com/Halyard-Interactive/popcorn-and-play/releases/download/v1.1.1/PopcornPlay.cia"
+    }
+  ]
+}

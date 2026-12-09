@@ -1,0 +1,51 @@
+{
+  "slug": "sergiodeiscarvalera-3ds-remote-controller",
+  "name": "3ds-remote-controller",
+  "owner": "SergioDeIscarValera",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/95750786?v=4",
+  "description": "Deploy, observe and test Nintendo 3DS homebrew on a real console over Wi-Fi, from a terminal or an AI agent: install, screenshots, input, frame stepping, CPU/GPU budgets and crashes with source lines. CLI + MCP server.",
+  "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "ai-agents",
+    "c",
+    "claude-code",
+    "cli",
+    "devkitarm",
+    "devkitpro",
+    "embedded",
+    "game-testing",
+    "homebrew",
+    "libctru",
+    "luma3ds",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nintendo-3ds",
+    "performance-testing",
+    "python",
+    "remote-debugging"
+  ],
+  "release": {
+    "tag_name": "v0.2.0",
+    "name": "rc3ds 0.2.0",
+    "published_at": "2026-12-08T17:33:17Z",
+    "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.2.0"
+  },
+  "assets": [
+    {
+      "name": "rc3ds-agent.cia",
+      "format": "cia",
+      "size": 267200,
+      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-agent.cia"
+    },
+    {
+      "name": "rc3ds-probe-demo.cia",
+      "format": "cia",
+      "size": 250816,
+      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-probe-demo.cia"
+    }
+  ]
+}

@@ -29,23 +29,23 @@
     "whatsmeow"
   ],
   "release": {
-    "tag_name": "v0.1.6",
-    "name": "v0.1.6",
-    "published_at": "2026-12-04T11:29:26Z",
-    "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.6"
+    "tag_name": "v0.1.7",
+    "name": "v0.1.7",
+    "published_at": "2026-12-07T13:16:48Z",
+    "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.1.7"
   },
   "assets": [
     {
       "name": "whats3ds.3dsx",
       "format": "3dsx",
-      "size": 42985216,
-      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.3dsx"
+      "size": 43049480,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.7/whats3ds.3dsx"
     },
     {
       "name": "whats3ds.cia",
       "format": "cia",
-      "size": 43099072,
-      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.6/whats3ds.cia"
+      "size": 43168704,
+      "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.1.7/whats3ds.cia"
     }
   ]
 }

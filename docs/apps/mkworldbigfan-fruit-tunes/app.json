@@ -5,14 +5,25 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
   "description": "repo for a cool music player that i made!",
   "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
-  "stars": 64,
+  "stars": 67,
   "topics": [
     "2ds",
     "3ds",
     "3ds-homebrew",
+    "aac",
+    "audio",
+    "audio-player",
     "cia",
     "fbi",
-    "homebrew"
+    "flac",
+    "homebrew",
+    "m4a",
+    "mp3",
+    "music",
+    "music-player",
+    "ogg",
+    "opus",
+    "wav"
   ],
   "release": {
     "tag_name": "Release5thisfinallyends",

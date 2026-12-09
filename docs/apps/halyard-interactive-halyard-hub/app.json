@@ -1,0 +1,32 @@
+{
+  "slug": "halyard-interactive-halyard-hub",
+  "name": "halyard-hub",
+  "owner": "Halyard-Interactive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/366360001?v=4",
+  "description": "Installs and updates Halyard Interactive's games and apps on the Nintendo 3DS and 2DS",
+  "html_url": "https://github.com/Halyard-Interactive/halyard-hub",
+  "stars": 0,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "app-store",
+    "cia",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.3.1",
+    "name": "Halyard Hub 0.3.1",
+    "published_at": "2026-12-09T07:38:28Z",
+    "html_url": "https://github.com/Halyard-Interactive/halyard-hub/releases/tag/v0.3.1"
+  },
+  "assets": [
+    {
+      "name": "HalyardHub.cia",
+      "format": "cia",
+      "size": 6874048,
+      "download_url": "https://github.com/Halyard-Interactive/halyard-hub/releases/download/v0.3.1/HalyardHub.cia"
+    }
+  ]
+}

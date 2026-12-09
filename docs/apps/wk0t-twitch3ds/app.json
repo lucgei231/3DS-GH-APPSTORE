@@ -3,13 +3,16 @@
   "name": "Twitch3ds",
   "owner": "wk0t",
   "owner_avatar": "https://avatars.githubusercontent.com/u/115666458?v=4",
-  "description": "Twitch homebrew client for New 3DS / New 2DS: H.264 video via MVD, AAC audio, chat, account login and update checks.",
+  "description": "Live Twitch homebrew client for New 3DS / New 2DS — hardware H.264 decoding (MVD), AAC audio, dual-screen IRC chat & device OAuth login.",
   "html_url": "https://github.com/wk0t/Twitch3ds",
   "stars": 2,
   "topics": [
     "3ds",
     "c",
+    "devkitpro",
+    "h264",
     "homebrew",
+    "new-3ds",
     "nintendo",
     "streaming",
     "twitch"
