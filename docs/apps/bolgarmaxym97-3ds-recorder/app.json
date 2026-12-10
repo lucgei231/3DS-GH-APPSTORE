@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
   "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
   "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-  "stars": 152,
+  "stars": 155,
   "topics": [
     "3ds",
     "devkitpro",

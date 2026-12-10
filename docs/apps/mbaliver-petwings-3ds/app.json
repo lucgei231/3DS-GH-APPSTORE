@@ -15,23 +15,23 @@
     "shmup"
   ],
   "release": {
-    "tag_name": "v1.1",
-    "name": "PetWings 3DS 1.1",
-    "published_at": "2026-12-05T03:56:09Z",
-    "html_url": "https://github.com/MBaliver/Petwings-3DS/releases/tag/v1.1"
+    "tag_name": "v1.1.1",
+    "name": "PetWings 3DS 1.1.1",
+    "published_at": "2026-12-09T22:24:05Z",
+    "html_url": "https://github.com/MBaliver/Petwings-3DS/releases/tag/v1.1.1"
   },
   "assets": [
     {
       "name": "PetWings-3DS.3dsx",
       "format": "3dsx",
-      "size": 12259524,
-      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1/PetWings-3DS.3dsx"
+      "size": 12445596,
+      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.3dsx"
     },
     {
       "name": "PetWings-3DS.cia",
       "format": "cia",
-      "size": 12489664,
-      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1/PetWings-3DS.cia"
+      "size": 12653504,
+      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.cia"
     }
   ]
 }

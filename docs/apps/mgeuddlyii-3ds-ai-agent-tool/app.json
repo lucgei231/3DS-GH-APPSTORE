@@ -21,23 +21,23 @@
     "offline"
   ],
   "release": {
-    "tag_name": "v0.99.10",
-    "name": "v0.99.10 — beta",
-    "published_at": "2026-12-08T10:50:25Z",
-    "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/tag/v0.99.10"
+    "tag_name": "v0.99.11",
+    "name": "v0.99.11 — beta",
+    "published_at": "2026-12-10T10:42:59Z",
+    "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/tag/v0.99.11"
   },
   "assets": [
     {
-      "name": "AIConsole-0.99.10.3dsx",
+      "name": "AIConsole-0.99.11.3dsx",
       "format": "3dsx",
-      "size": 5451136,
-      "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.10/AIConsole-0.99.10.3dsx"
+      "size": 5458896,
+      "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.11/AIConsole-0.99.11.3dsx"
     },
     {
-      "name": "AIConsole-0.99.10.cia",
+      "name": "AIConsole-0.99.11.cia",
       "format": "cia",
-      "size": 4470784,
-      "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.10/AIConsole-0.99.10.cia"
+      "size": 5606400,
+      "download_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases/download/v0.99.11/AIConsole-0.99.11.cia"
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "slug": "k0rg-06-ca-ytm-3ds",
+  "name": "ytm-3ds",
+  "owner": "K0RG-06-CA",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/339838403?v=4",
+  "description": "YouTube Music client for Nintendo 3DS / 2DS with Win Vista (Frutiger Aero) & Metro themes, offline SD playback, and a native Rust companion app.",
+  "html_url": "https://github.com/K0RG-06-CA/ytm-3ds",
+  "stars": 0,
+  "topics": [
+    "2ds",
+    "3ds",
+    "cpp",
+    "frutiger-aero",
+    "homebrew",
+    "music-player",
+    "nintendo-3ds",
+    "rust",
+    "youtube-music"
+  ],
+  "release": {
+    "tag_name": "v1.2.0",
+    "name": "YTM-3DS v1.2.0",
+    "published_at": "2026-12-10T01:39:45Z",
+    "html_url": "https://github.com/K0RG-06-CA/ytm-3ds/releases/tag/v1.2.0"
+  },
+  "assets": [
+    {
+      "name": "ytm-3ds.3dsx",
+      "format": "3dsx",
+      "size": 3106512,
+      "download_url": "https://github.com/K0RG-06-CA/ytm-3ds/releases/download/v1.2.0/ytm-3ds.3dsx"
+    },
+    {
+      "name": "ytm-3ds.cia",
+      "format": "cia",
+      "size": 2352064,
+      "download_url": "https://github.com/K0RG-06-CA/ytm-3ds/releases/download/v1.2.0/ytm-3ds.cia"
+    }
+  ]
+}
