@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/28297467?v=4",
   "description": "NeoGeo (Neo Geo) emulator for Nintendo 3DS: converts MAME romsets to installable CIAs, full speed on Old 3DS",
   "html_url": "https://github.com/zzcx88/neo3ds",
-  "stars": 14,
+  "stars": 16,
   "topics": [
     "3ds",
     "3ds-homebrew",

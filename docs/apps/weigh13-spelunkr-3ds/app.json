@@ -5,11 +5,14 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
   "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
   "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-  "stars": 21,
+  "stars": 22,
   "topics": [
     "3ds",
+    "3ds-homebrew",
     "homebrew",
     "internet-archive",
+    "new-3ds",
+    "nintendo-3ds",
     "spelunkr"
   ],
   "release": {

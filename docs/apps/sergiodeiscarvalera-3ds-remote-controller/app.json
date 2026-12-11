@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/95750786?v=4",
   "description": "Deploy, observe and test Nintendo 3DS homebrew on a real console over Wi-Fi, from a terminal or an AI agent: install, screenshots, input, frame stepping, CPU/GPU budgets and crashes with source lines. CLI + MCP server.",
   "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller",
-  "stars": 1,
+  "stars": 2,
   "topics": [
     "3ds",
     "3ds-homebrew",

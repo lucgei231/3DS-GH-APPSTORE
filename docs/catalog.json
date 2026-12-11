@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:54:00Z",
+  "generated_at": "2026-12-11T13:35:39Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -453,7 +453,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 234,
+      "stars": 238,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -550,6 +550,46 @@
       ]
     },
     {
+      "slug": "bolgarmaxym97-3ds-recorder",
+      "name": "3ds-recorder",
+      "owner": "BolgarMaxym97",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
+      "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
+      "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
+      "stars": 157,
+      "topics": [
+        "3ds",
+        "devkitpro",
+        "homebrew",
+        "libctru",
+        "luma3ds",
+        "mp4",
+        "nintendo-3ds",
+        "screen-recorder",
+        "sysmodule"
+      ],
+      "release": {
+        "tag_name": "v2.1.0",
+        "name": "3DS Recorder 2.1.0",
+        "published_at": "2026-12-11T10:29:23Z",
+        "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.1.0"
+      },
+      "assets": [
+        {
+          "name": "3ds-recorder.3dsx",
+          "format": "3dsx",
+          "size": 8847392,
+          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.3dsx"
+        },
+        {
+          "name": "3ds-recorder.cia",
+          "format": "cia",
+          "size": 8852416,
+          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.cia"
+        }
+      ]
+    },
+    {
       "slug": "hax0kartik-rehid",
       "name": "rehid",
       "owner": "hax0kartik",
@@ -626,46 +666,6 @@
           "format": "cia",
           "size": 11281344,
           "download_url": "https://github.com/Strrationalism/CPyMO/releases/download/v1.1.9/CPyMO.for.Nintendo.3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "bolgarmaxym97-3ds-recorder",
-      "name": "3ds-recorder",
-      "owner": "BolgarMaxym97",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
-      "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
-      "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 155,
-      "topics": [
-        "3ds",
-        "devkitpro",
-        "homebrew",
-        "libctru",
-        "luma3ds",
-        "mp4",
-        "nintendo-3ds",
-        "screen-recorder",
-        "sysmodule"
-      ],
-      "release": {
-        "tag_name": "v2.0.3",
-        "name": "3DS Recorder 2.0.3",
-        "published_at": "2026-12-08T16:19:13Z",
-        "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.3"
-      },
-      "assets": [
-        {
-          "name": "3ds-recorder.3dsx",
-          "format": "3dsx",
-          "size": 8857204,
-          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.3dsx"
-        },
-        {
-          "name": "3ds-recorder.cia",
-          "format": "cia",
-          "size": 8852416,
-          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.cia"
         }
       ]
     },
@@ -770,6 +770,43 @@
       ]
     },
     {
+      "slug": "piracyiskey-3ds-alarm-clock",
+      "name": "3DS-Alarm-Clock",
+      "owner": "piracyiskey",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
+      "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
+      "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
+      "stars": 138,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "alarm-clock",
+        "stopwatch-timer",
+        "timer-clock",
+        "worldclock"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "PocketClock - v1.0.0",
+        "published_at": "2026-10-02T12:36:02Z",
+        "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "PocketClock.3dsx",
+          "format": "3dsx",
+          "size": 5586000,
+          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.3dsx"
+        },
+        {
+          "name": "PocketClock.cia",
+          "format": "cia",
+          "size": 4842432,
+          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.cia"
+        }
+      ]
+    },
+    {
       "slug": "hiddenramblings-thenaya",
       "name": "Thenaya",
       "owner": "HiddenRamblings",
@@ -823,60 +860,23 @@
         "webrtc"
       ],
       "release": {
-        "tag_name": "v1.2.0",
-        "name": "Kasumi 1.2.0",
-        "published_at": "2026-11-12T20:50:49Z",
-        "html_url": "https://github.com/p0mpurin/Kasumi/releases/tag/v1.2.0"
+        "tag_name": "v1.3.0",
+        "name": "Kasumi 1.3.0",
+        "published_at": "2026-12-11T09:31:46Z",
+        "html_url": "https://github.com/p0mpurin/Kasumi/releases/tag/v1.3.0"
       },
       "assets": [
         {
           "name": "Kasumi.3dsx",
           "format": "3dsx",
-          "size": 6608300,
-          "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.3dsx"
+          "size": 6645656,
+          "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.3.0/Kasumi.3dsx"
         },
         {
           "name": "Kasumi.cia",
           "format": "cia",
-          "size": 6372800,
-          "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.cia"
-        }
-      ]
-    },
-    {
-      "slug": "piracyiskey-3ds-alarm-clock",
-      "name": "3DS-Alarm-Clock",
-      "owner": "piracyiskey",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
-      "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
-      "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 136,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "alarm-clock",
-        "stopwatch-timer",
-        "timer-clock",
-        "worldclock"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "PocketClock - v1.0.0",
-        "published_at": "2026-10-02T12:36:02Z",
-        "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "PocketClock.3dsx",
-          "format": "3dsx",
-          "size": 5586000,
-          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.3dsx"
-        },
-        {
-          "name": "PocketClock.cia",
-          "format": "cia",
-          "size": 4842432,
-          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.cia"
+          "size": 6396352,
+          "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.3.0/Kasumi.cia"
         }
       ]
     },
@@ -1203,7 +1203,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/24058782?v=4",
       "description": "Control Spotify from your 3DS",
       "html_url": "https://github.com/avncharlie/spotify3ds",
-      "stars": 66,
+      "stars": 67,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1238,7 +1238,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50587289?v=4",
       "description": "Connect, share, play together: Nintendo 3DS local wireless games over the internet through an Azahar room (Luma3DS plugin + app).",
       "html_url": "https://github.com/gionko/3DS-Link",
-      "stars": 59,
+      "stars": 60,
       "topics": [
         "3ds",
         "azahar",
@@ -2081,7 +2081,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
       "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
       "html_url": "https://github.com/LiamTrader43/TMN3DS",
-      "stars": 21,
+      "stars": 22,
       "topics": [
         "3ds-homebrew",
         "port",
@@ -2109,11 +2109,14 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
       "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
       "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-      "stars": 21,
+      "stars": 22,
       "topics": [
         "3ds",
+        "3ds-homebrew",
         "homebrew",
         "internet-archive",
+        "new-3ds",
+        "nintendo-3ds",
         "spelunkr"
       ],
       "release": {
@@ -2498,6 +2501,41 @@
       ]
     },
     {
+      "slug": "zzcx88-neo3ds",
+      "name": "neo3ds",
+      "owner": "zzcx88",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28297467?v=4",
+      "description": "NeoGeo (Neo Geo) emulator for Nintendo 3DS: converts MAME romsets to installable CIAs, full speed on Old 3DS",
+      "html_url": "https://github.com/zzcx88/neo3ds",
+      "stars": 16,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "cia",
+        "emulator",
+        "homebrew",
+        "mame",
+        "neo-geo",
+        "neogeo",
+        "nintendo-3ds",
+        "snk"
+      ],
+      "release": {
+        "tag_name": "v1.5.0",
+        "name": "neo3ds 1.5.0",
+        "published_at": "2026-11-06T14:06:35Z",
+        "html_url": "https://github.com/zzcx88/neo3ds/releases/tag/v1.5.0"
+      },
+      "assets": [
+        {
+          "name": "neo3ds-launcher.cia",
+          "format": "cia",
+          "size": 455616,
+          "download_url": "https://github.com/zzcx88/neo3ds/releases/download/v1.5.0/neo3ds-launcher.cia"
+        }
+      ]
+    },
+    {
       "slug": "leonzordhue-n64-3ds-ports",
       "name": "N64-3DS-Ports",
       "owner": "leonzordhue",
@@ -2566,37 +2604,41 @@
       ]
     },
     {
-      "slug": "zzcx88-neo3ds",
-      "name": "neo3ds",
-      "owner": "zzcx88",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/28297467?v=4",
-      "description": "NeoGeo (Neo Geo) emulator for Nintendo 3DS: converts MAME romsets to installable CIAs, full speed on Old 3DS",
-      "html_url": "https://github.com/zzcx88/neo3ds",
+      "slug": "skrimby1-controlmole-3ds",
+      "name": "controlmole-3ds",
+      "owner": "skrimby1",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114155106?v=4",
+      "description": "ControlMole for Nintendo 3DS: a homebrew app and Luma plugin that limit your play time",
+      "html_url": "https://github.com/skrimby1/controlmole-3ds",
       "stars": 14,
       "topics": [
         "3ds",
         "3ds-homebrew",
-        "cia",
-        "emulator",
+        "3gx",
+        "ctrpluginframework",
         "homebrew",
-        "mame",
-        "neo-geo",
-        "neogeo",
+        "luma3ds",
         "nintendo-3ds",
-        "snk"
+        "screen-time"
       ],
       "release": {
-        "tag_name": "v1.5.0",
-        "name": "neo3ds 1.5.0",
-        "published_at": "2026-11-06T14:06:35Z",
-        "html_url": "https://github.com/zzcx88/neo3ds/releases/tag/v1.5.0"
+        "tag_name": "v1.3.0",
+        "name": "ControlMole for 3DS 1.3.0",
+        "published_at": "2026-11-29T13:00:15Z",
+        "html_url": "https://github.com/skrimby1/controlmole-3ds/releases/tag/v1.3.0"
       },
       "assets": [
         {
-          "name": "neo3ds-launcher.cia",
+          "name": "ControlMole.3dsx",
+          "format": "3dsx",
+          "size": 17111128,
+          "download_url": "https://github.com/skrimby1/controlmole-3ds/releases/download/v1.3.0/ControlMole.3dsx"
+        },
+        {
+          "name": "ControlMole.cia",
           "format": "cia",
-          "size": 455616,
-          "download_url": "https://github.com/zzcx88/neo3ds/releases/download/v1.5.0/neo3ds-launcher.cia"
+          "size": 17241024,
+          "download_url": "https://github.com/skrimby1/controlmole-3ds/releases/download/v1.3.0/ControlMole.cia"
         }
       ]
     },
@@ -2635,52 +2677,13 @@
       ]
     },
     {
-      "slug": "skrimby1-controlmole-3ds",
-      "name": "controlmole-3ds",
-      "owner": "skrimby1",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114155106?v=4",
-      "description": "ControlMole for Nintendo 3DS: a homebrew app and Luma plugin that limit your play time",
-      "html_url": "https://github.com/skrimby1/controlmole-3ds",
-      "stars": 13,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "3gx",
-        "ctrpluginframework",
-        "homebrew",
-        "luma3ds",
-        "nintendo-3ds",
-        "screen-time"
-      ],
-      "release": {
-        "tag_name": "v1.3.0",
-        "name": "ControlMole for 3DS 1.3.0",
-        "published_at": "2026-11-29T13:00:15Z",
-        "html_url": "https://github.com/skrimby1/controlmole-3ds/releases/tag/v1.3.0"
-      },
-      "assets": [
-        {
-          "name": "ControlMole.3dsx",
-          "format": "3dsx",
-          "size": 17111128,
-          "download_url": "https://github.com/skrimby1/controlmole-3ds/releases/download/v1.3.0/ControlMole.3dsx"
-        },
-        {
-          "name": "ControlMole.cia",
-          "format": "cia",
-          "size": 17241024,
-          "download_url": "https://github.com/skrimby1/controlmole-3ds/releases/download/v1.3.0/ControlMole.cia"
-        }
-      ]
-    },
-    {
       "slug": "deepdive543443-detkit3ds",
       "name": "Detkit3DS",
       "owner": "Deepdive543443",
       "owner_avatar": "https://avatars.githubusercontent.com/u/83911295?v=4",
       "description": "Object Detection APP on Nintendo 3DS",
       "html_url": "https://github.com/Deepdive543443/Detkit3DS",
-      "stars": 12,
+      "stars": 13,
       "topics": [
         "3ds-homebrew",
         "deep-learning",
@@ -2716,7 +2719,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/246964079?v=4",
       "description": "Unofficial LocalSend client for Nintendo 3DS",
       "html_url": "https://github.com/thevalmarch/localsend3ds",
-      "stars": 11,
+      "stars": 12,
       "topics": [
         "3ds",
         "devkitpro",
@@ -3066,6 +3069,43 @@
       ]
     },
     {
+      "slug": "ronokopl-ultimate-doom-launcher-3ds",
+      "name": "ultimate-doom-launcher-3ds",
+      "owner": "ronokopl",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+      "description": "Doom mod launcher for the Nintendo 3DS: pick a game, tick your mods, set the load order and play (ZDoom 2.8.1).",
+      "html_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds",
+      "stars": 8,
+      "topics": [
+        "3ds-homebrew",
+        "cia",
+        "doom",
+        "mod-launcher",
+        "nintendo-3ds",
+        "zdoom"
+      ],
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "Ultimate Doom Launcher v1.0.1",
+        "published_at": "2026-10-10T00:26:34Z",
+        "html_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/tag/v1.0.1"
+      },
+      "assets": [
+        {
+          "name": "doomlauncher3ds.3dsx",
+          "format": "3dsx",
+          "size": 5260420,
+          "download_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/download/v1.0.1/doomlauncher3ds.3dsx"
+        },
+        {
+          "name": "doomlauncher3ds.cia",
+          "format": "cia",
+          "size": 3957696,
+          "download_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/download/v1.0.1/doomlauncher3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "baxoik-3dvn",
       "name": "3DVN",
       "owner": "baxoik",
@@ -3181,43 +3221,6 @@
           "format": "cia",
           "size": 1733568,
           "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.cia"
-        }
-      ]
-    },
-    {
-      "slug": "ronokopl-ultimate-doom-launcher-3ds",
-      "name": "ultimate-doom-launcher-3ds",
-      "owner": "ronokopl",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
-      "description": "Doom mod launcher for the Nintendo 3DS: pick a game, tick your mods, set the load order and play (ZDoom 2.8.1).",
-      "html_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds",
-      "stars": 7,
-      "topics": [
-        "3ds-homebrew",
-        "cia",
-        "doom",
-        "mod-launcher",
-        "nintendo-3ds",
-        "zdoom"
-      ],
-      "release": {
-        "tag_name": "v1.0.1",
-        "name": "Ultimate Doom Launcher v1.0.1",
-        "published_at": "2026-10-10T00:26:34Z",
-        "html_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/tag/v1.0.1"
-      },
-      "assets": [
-        {
-          "name": "doomlauncher3ds.3dsx",
-          "format": "3dsx",
-          "size": 5260420,
-          "download_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/download/v1.0.1/doomlauncher3ds.3dsx"
-        },
-        {
-          "name": "doomlauncher3ds.cia",
-          "format": "cia",
-          "size": 3957696,
-          "download_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/download/v1.0.1/doomlauncher3ds.cia"
         }
       ]
     },
@@ -3825,6 +3828,39 @@
           "format": "3dsx",
           "size": 26914684,
           "download_url": "https://github.com/helworks/helengine-demo-disc/releases/download/v1.0.0/3DS_HelengineDemoDisc_v100.3dsx"
+        }
+      ]
+    },
+    {
+      "slug": "jorgechavezxyz-roadtrip",
+      "name": "RoadTrip",
+      "owner": "jorgechavezxyz",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
+      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
+      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "c",
+        "games",
+        "homebrew",
+        "nintendo-3ds",
+        "psp",
+        "psp-homebrew"
+      ],
+      "release": {
+        "tag_name": "v0.9.1",
+        "name": "Roadtrip v0.9.1: install on 3DS by QR code",
+        "published_at": "2026-12-10T06:57:48Z",
+        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.9.1"
+      },
+      "assets": [
+        {
+          "name": "Roadtrip.cia",
+          "format": "cia",
+          "size": 3356096,
+          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.9.1/Roadtrip.cia"
         }
       ]
     },
@@ -4949,6 +4985,48 @@
       ]
     },
     {
+      "slug": "pinkythegawd-cozydock",
+      "name": "CozyDock",
+      "owner": "pinkythegawd",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76861567?v=4",
+      "description": "🌙 Cozy desk clock, Pomodoro timer & Lo-Fi player for the Nintendo 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld.",
+      "html_url": "https://github.com/pinkythegawd/CozyDock",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "c-plus-plus",
+        "citro2d",
+        "desk-clock",
+        "devkitarm",
+        "homebrew",
+        "internet-radio",
+        "lofi",
+        "music-player",
+        "nintendo-3ds",
+        "pomodoro"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "🌙 CozyDock v1.0.0 — first public release",
+        "published_at": "2026-12-09T19:11:47Z",
+        "html_url": "https://github.com/pinkythegawd/CozyDock/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "CozyDock.3dsx",
+          "format": "3dsx",
+          "size": 1338136,
+          "download_url": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx"
+        },
+        {
+          "name": "CozyDock.cia",
+          "format": "cia",
+          "size": 1027376,
+          "download_url": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.cia"
+        }
+      ]
+    },
+    {
       "slug": "platanopp-pkcare-3ds",
       "name": "pkCare-3ds",
       "owner": "platanopp",
@@ -4985,6 +5063,57 @@
           "format": "cia",
           "size": 2921408,
           "download_url": "https://github.com/platanopp/pkCare-3ds/releases/download/v1.0.0/pkcare.cia"
+        }
+      ]
+    },
+    {
+      "slug": "sergiodeiscarvalera-3ds-remote-controller",
+      "name": "3ds-remote-controller",
+      "owner": "SergioDeIscarValera",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/95750786?v=4",
+      "description": "Deploy, observe and test Nintendo 3DS homebrew on a real console over Wi-Fi, from a terminal or an AI agent: install, screenshots, input, frame stepping, CPU/GPU budgets and crashes with source lines. CLI + MCP server.",
+      "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "ai-agents",
+        "c",
+        "claude-code",
+        "cli",
+        "devkitarm",
+        "devkitpro",
+        "embedded",
+        "game-testing",
+        "homebrew",
+        "libctru",
+        "luma3ds",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "nintendo-3ds",
+        "performance-testing",
+        "python",
+        "remote-debugging"
+      ],
+      "release": {
+        "tag_name": "v0.2.0",
+        "name": "rc3ds 0.2.0",
+        "published_at": "2026-12-08T17:33:17Z",
+        "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.2.0"
+      },
+      "assets": [
+        {
+          "name": "rc3ds-agent.cia",
+          "format": "cia",
+          "size": 267200,
+          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-agent.cia"
+        },
+        {
+          "name": "rc3ds-probe-demo.cia",
+          "format": "cia",
+          "size": 250816,
+          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-probe-demo.cia"
         }
       ]
     },
@@ -5412,39 +5541,6 @@
       ]
     },
     {
-      "slug": "jorgechavezxyz-roadtrip",
-      "name": "RoadTrip",
-      "owner": "jorgechavezxyz",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
-      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
-      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "c",
-        "games",
-        "homebrew",
-        "nintendo-3ds",
-        "psp",
-        "psp-homebrew"
-      ],
-      "release": {
-        "tag_name": "v0.9.1",
-        "name": "Roadtrip v0.9.1: install on 3DS by QR code",
-        "published_at": "2026-12-10T06:57:48Z",
-        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.9.1"
-      },
-      "assets": [
-        {
-          "name": "Roadtrip.cia",
-          "format": "cia",
-          "size": 3356096,
-          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.9.1/Roadtrip.cia"
-        }
-      ]
-    },
-    {
       "slug": "kellermartins-3ds-screenshot-viewer",
       "name": "3ds-screenshot-viewer",
       "owner": "KellerMartins",
@@ -5667,6 +5763,35 @@
       ]
     },
     {
+      "slug": "oliverdoesshid-browser3ds",
+      "name": "browser3ds",
+      "owner": "oliverdoesshid",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/102020008?v=4",
+      "description": "Text web browser for the Nintendo 3DS (homebrew)",
+      "html_url": "https://github.com/oliverdoesshid/browser3ds",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "browser",
+        "devkitpro",
+        "homebrew"
+      ],
+      "release": {
+        "tag_name": "v0.2.0",
+        "name": "v0.2.0",
+        "published_at": "2026-12-10T01:12:27Z",
+        "html_url": "https://github.com/oliverdoesshid/browser3ds/releases/tag/v0.2.0"
+      },
+      "assets": [
+        {
+          "name": "browser3ds.cia",
+          "format": "cia",
+          "size": 690112,
+          "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.2.0/browser3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "p0tzz-3ds-wrapped",
       "name": "3ds-wrapped",
       "owner": "P0tzz",
@@ -5704,99 +5829,6 @@
           "format": "cia",
           "size": 244672,
           "download_url": "https://github.com/P0tzz/3ds-wrapped/releases/download/v0.6.0/3ds-wrapped.cia"
-        }
-      ]
-    },
-    {
-      "slug": "pinkythegawd-cozydock",
-      "name": "CozyDock",
-      "owner": "pinkythegawd",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/76861567?v=4",
-      "description": "🌙 Cozy desk clock, Pomodoro timer & Lo-Fi player for the Nintendo 3DS — sakura nights, amber moons and streaming lo-fi radio on your handheld.",
-      "html_url": "https://github.com/pinkythegawd/CozyDock",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "c-plus-plus",
-        "citro2d",
-        "desk-clock",
-        "devkitarm",
-        "homebrew",
-        "internet-radio",
-        "lofi",
-        "music-player",
-        "nintendo-3ds",
-        "pomodoro"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "🌙 CozyDock v1.0.0 — first public release",
-        "published_at": "2026-12-09T19:11:47Z",
-        "html_url": "https://github.com/pinkythegawd/CozyDock/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "CozyDock.3dsx",
-          "format": "3dsx",
-          "size": 1338136,
-          "download_url": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.3dsx"
-        },
-        {
-          "name": "CozyDock.cia",
-          "format": "cia",
-          "size": 1027376,
-          "download_url": "https://github.com/pinkythegawd/CozyDock/releases/download/v1.0.0/CozyDock.cia"
-        }
-      ]
-    },
-    {
-      "slug": "sergiodeiscarvalera-3ds-remote-controller",
-      "name": "3ds-remote-controller",
-      "owner": "SergioDeIscarValera",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/95750786?v=4",
-      "description": "Deploy, observe and test Nintendo 3DS homebrew on a real console over Wi-Fi, from a terminal or an AI agent: install, screenshots, input, frame stepping, CPU/GPU budgets and crashes with source lines. CLI + MCP server.",
-      "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "ai-agents",
-        "c",
-        "claude-code",
-        "cli",
-        "devkitarm",
-        "devkitpro",
-        "embedded",
-        "game-testing",
-        "homebrew",
-        "libctru",
-        "luma3ds",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "nintendo-3ds",
-        "performance-testing",
-        "python",
-        "remote-debugging"
-      ],
-      "release": {
-        "tag_name": "v0.2.0",
-        "name": "rc3ds 0.2.0",
-        "published_at": "2026-12-08T17:33:17Z",
-        "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.2.0"
-      },
-      "assets": [
-        {
-          "name": "rc3ds-agent.cia",
-          "format": "cia",
-          "size": 267200,
-          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-agent.cia"
-        },
-        {
-          "name": "rc3ds-probe-demo.cia",
-          "format": "cia",
-          "size": 250816,
-          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-probe-demo.cia"
         }
       ]
     },
@@ -7427,35 +7459,6 @@
           "format": "3dsx",
           "size": 120724,
           "download_url": "https://github.com/nuclearcodecat/3ds_show_touch_position/releases/download/release/3ds_libctru_show_touch_position.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "oliverdoesshid-browser3ds",
-      "name": "browser3ds",
-      "owner": "oliverdoesshid",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/102020008?v=4",
-      "description": "Text web browser for the Nintendo 3DS (homebrew)",
-      "html_url": "https://github.com/oliverdoesshid/browser3ds",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "browser",
-        "devkitpro",
-        "homebrew"
-      ],
-      "release": {
-        "tag_name": "v0.2.0",
-        "name": "v0.2.0",
-        "published_at": "2026-12-10T01:12:27Z",
-        "html_url": "https://github.com/oliverdoesshid/browser3ds/releases/tag/v0.2.0"
-      },
-      "assets": [
-        {
-          "name": "browser3ds.cia",
-          "format": "cia",
-          "size": 690112,
-          "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.2.0/browser3ds.cia"
         }
       ]
     }

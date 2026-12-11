@@ -24,23 +24,23 @@
     "webrtc"
   ],
   "release": {
-    "tag_name": "v1.2.0",
-    "name": "Kasumi 1.2.0",
-    "published_at": "2026-11-12T20:50:49Z",
-    "html_url": "https://github.com/p0mpurin/Kasumi/releases/tag/v1.2.0"
+    "tag_name": "v1.3.0",
+    "name": "Kasumi 1.3.0",
+    "published_at": "2026-12-11T09:31:46Z",
+    "html_url": "https://github.com/p0mpurin/Kasumi/releases/tag/v1.3.0"
   },
   "assets": [
     {
       "name": "Kasumi.3dsx",
       "format": "3dsx",
-      "size": 6608300,
-      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.3dsx"
+      "size": 6645656,
+      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.3.0/Kasumi.3dsx"
     },
     {
       "name": "Kasumi.cia",
       "format": "cia",
-      "size": 6372800,
-      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.2.0/Kasumi.cia"
+      "size": 6396352,
+      "download_url": "https://github.com/p0mpurin/Kasumi/releases/download/v1.3.0/Kasumi.cia"
     }
   ]
 }
