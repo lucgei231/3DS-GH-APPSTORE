@@ -1,0 +1,32 @@
+{
+  "slug": "halyard-interactive-sizzle-and-fizz",
+  "name": "sizzle-and-fizz",
+  "owner": "Halyard-Interactive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/366360001?v=4",
+  "description": "A cooking game for the Nintendo 3DS and 2DS",
+  "html_url": "https://github.com/Halyard-Interactive/sizzle-and-fizz",
+  "stars": 2,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "cia",
+    "cooking-game",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.10.1",
+    "name": "Sizzle & Fizz 0.10.1",
+    "published_at": "2026-12-09T07:38:58Z",
+    "html_url": "https://github.com/Halyard-Interactive/sizzle-and-fizz/releases/tag/v0.10.1"
+  },
+  "assets": [
+    {
+      "name": "sizzlefizz.cia",
+      "format": "cia",
+      "size": 41739200,
+      "download_url": "https://github.com/Halyard-Interactive/sizzle-and-fizz/releases/download/v0.10.1/sizzlefizz.cia"
+    }
+  ]
+}

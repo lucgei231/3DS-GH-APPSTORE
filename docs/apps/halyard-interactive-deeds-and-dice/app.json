@@ -1,0 +1,32 @@
+{
+  "slug": "halyard-interactive-deeds-and-dice",
+  "name": "deeds-and-dice",
+  "owner": "Halyard-Interactive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/366360001?v=4",
+  "description": "A property board game for the Nintendo 3DS and 2DS",
+  "html_url": "https://github.com/Halyard-Interactive/deeds-and-dice",
+  "stars": 1,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "board-game",
+    "cia",
+    "homebrew",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v0.5.1",
+    "name": "Deeds & Dice 0.5.1",
+    "published_at": "2026-12-09T07:38:47Z",
+    "html_url": "https://github.com/Halyard-Interactive/deeds-and-dice/releases/tag/v0.5.1"
+  },
+  "assets": [
+    {
+      "name": "DeedsAndDice.cia",
+      "format": "cia",
+      "size": 51651520,
+      "download_url": "https://github.com/Halyard-Interactive/deeds-and-dice/releases/download/v0.5.1/DeedsAndDice.cia"
+    }
+  ]
+}

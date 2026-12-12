@@ -1,0 +1,37 @@
+{
+  "slug": "mbaliver-petwings-3ds",
+  "name": "Petwings-3DS",
+  "owner": "MBaliver",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
+  "description": "PetWings (Saito Games, 1999) for Nintendo 3DS: the game on the top screen, status and menus on the touch screen",
+  "html_url": "https://github.com/MBaliver/Petwings-3DS",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds",
+    "petwings",
+    "shmup"
+  ],
+  "release": {
+    "tag_name": "v1.1.1",
+    "name": "PetWings 3DS 1.1.1",
+    "published_at": "2026-12-09T22:24:05Z",
+    "html_url": "https://github.com/MBaliver/Petwings-3DS/releases/tag/v1.1.1"
+  },
+  "assets": [
+    {
+      "name": "PetWings-3DS.3dsx",
+      "format": "3dsx",
+      "size": 12445596,
+      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.3dsx"
+    },
+    {
+      "name": "PetWings-3DS.cia",
+      "format": "cia",
+      "size": 12653504,
+      "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.cia"
+    }
+  ]
+}

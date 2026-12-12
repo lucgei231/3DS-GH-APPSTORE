@@ -1,0 +1,35 @@
+{
+  "slug": "oliverdoesshid-browser3ds",
+  "name": "browser3ds",
+  "owner": "oliverdoesshid",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/102020008?v=4",
+  "description": "Text web browser for the Nintendo 3DS (homebrew)",
+  "html_url": "https://github.com/oliverdoesshid/browser3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "browser",
+    "devkitpro",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v0.3.0",
+    "name": "Browser 3DS v0.3.0",
+    "published_at": "2026-12-11T18:50:34Z",
+    "html_url": "https://github.com/oliverdoesshid/browser3ds/releases/tag/v0.3.0"
+  },
+  "assets": [
+    {
+      "name": "browser3ds.3dsx",
+      "format": "3dsx",
+      "size": 1403172,
+      "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.3.0/browser3ds.3dsx"
+    },
+    {
+      "name": "browser3ds.cia",
+      "format": "cia",
+      "size": 1109440,
+      "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.3.0/browser3ds.cia"
+    }
+  ]
+}

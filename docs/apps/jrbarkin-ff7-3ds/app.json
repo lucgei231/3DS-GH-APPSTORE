@@ -1,0 +1,42 @@
+{
+  "slug": "jrbarkin-ff7-3ds",
+  "name": "ff7-3ds",
+  "owner": "jrbarkin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
+  "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
+  "html_url": "https://github.com/jrbarkin/ff7-3ds",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "citro3d",
+    "decompilation",
+    "devkitpro",
+    "ff7",
+    "final-fantasy-vii",
+    "gpl-3",
+    "homebrew",
+    "libctru",
+    "nintendo-3ds",
+    "port"
+  ],
+  "release": {
+    "tag_name": "v0.1.0-alpha.3",
+    "name": "v0.1.0-alpha.3 First hardware fixes",
+    "published_at": "2026-12-07T08:58:22Z",
+    "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.3"
+  },
+  "assets": [
+    {
+      "name": "ff7-3ds.3dsx",
+      "format": "3dsx",
+      "size": 5615784,
+      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.3dsx"
+    },
+    {
+      "name": "ff7-3ds.cia",
+      "format": "cia",
+      "size": 3686848,
+      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.cia"
+    }
+  ]
+}

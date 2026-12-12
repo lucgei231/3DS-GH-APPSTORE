@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/176740851?v=4",
   "description": "TJAPlayer for 3DS Desu",
   "html_url": "https://github.com/LuMariGames/TJAP_3DS",
-  "stars": 17,
+  "stars": 18,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -14,23 +14,23 @@
     "tjaplayer"
   ],
   "release": {
-    "tag_name": "v2.4.4B",
-    "name": "TJAPlayer for 3DS v2.4.4(B)",
-    "published_at": "2026-11-27T04:01:59Z",
-    "html_url": "https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.4B"
+    "tag_name": "v2.4.5",
+    "name": "TJAPlayer for 3DS v2.4.5",
+    "published_at": "2026-11-30T03:19:49Z",
+    "html_url": "https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5"
   },
   "assets": [
     {
       "name": "TJAP_3DS.3dsx",
       "format": "3dsx",
-      "size": 10263960,
-      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.3dsx"
+      "size": 10276360,
+      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.3dsx"
     },
     {
       "name": "TJAP_3DS.cia",
       "format": "cia",
-      "size": 10433472,
-      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.cia"
+      "size": 10441664,
+      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.cia"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/1922548?v=4",
   "description": "PTM event log exporter (NAND savefile -> SD card text file)",
   "html_url": "https://github.com/TuxSH/3ds_play_event_exporter",
-  "stars": 14,
+  "stars": 15,
   "topics": [
     "3ds",
     "3ds-homebrew",

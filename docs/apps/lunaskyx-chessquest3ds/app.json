@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/130382596?v=4",
   "description": "Chess game for the 3ds that supports lichess (API), FICS, offline play, game analysis, bots and more.",
   "html_url": "https://github.com/LunaSkyx/ChessQuest3ds",
-  "stars": 1,
+  "stars": 2,
   "topics": [
     "3ds",
     "3ds-homebrew",
