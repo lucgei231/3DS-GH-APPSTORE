@@ -234,7 +234,7 @@ class CatalogTests(unittest.TestCase):
                 )
         self.assertEqual(api.pages, expected_pages)
 
-    def test_checks_every_candidate_but_limits_catalog_to_100_qualifying_apps(self):
+    def test_checks_every_candidate_but_limits_catalog_to_configured_qualifying_apps(self):
         candidates = [
             {
                 "full_name": f"maker/app-{index}",
@@ -288,7 +288,7 @@ class CatalogTests(unittest.TestCase):
                 and app["slug"].casefold()
                 not in build_catalog.PINNED_REPOSITORY_SLUGS
             ),
-            list(range(903, 1001)),
+            list(range(1001 - build_catalog.MAX_REPOSITORIES + 2, 1001)),
         )
 
     def test_candidate_repositories_are_included_only_with_supported_release_assets(self):

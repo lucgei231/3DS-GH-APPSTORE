@@ -238,6 +238,8 @@ bool catalogLoading = false;
 bool networkReady = false;
 bool new3dsWorkersReady = false;
 bool searchRequested = false;
+bool frameDirty = true;
+u64 lastFrameTime = 0;
 struct DownloadRequest {
 	std::string url;
 	std::string path;
@@ -449,15 +451,15 @@ u32 avatarColor(size_t index) {
 	return colors[index % (sizeof(colors) / sizeof(colors[0]))];
 }
 
-void drawText(const std::string &value, float x, float y, float scale, u32,
+void drawText(const std::string &value, float x, float y, float scale, u32 color,
               float wrapWidth = 0.0f) {
 	C2D_Text text;
 	if (!C2D_TextParse(&text, textBuffer, value.c_str())) return;
 	const u32 flags = wrapWidth > 0.0f
 		? C2D_WithColor | C2D_WordWrap : C2D_WithColor;
-	C2D_DrawText(&text, flags, x, y, 0.9f, scale, scale, kText,
+	C2D_DrawText(&text, flags, x, y, 0.9f, scale, scale, color,
 	             wrapWidth > 0.0f ? wrapWidth : 0.0f);
-	C2D_DrawText(&text, flags, x + 0.45f, y, 0.9f, scale, scale, kText,
+	C2D_DrawText(&text, flags, x + 0.45f, y, 0.9f, scale, scale, color,
 	             wrapWidth > 0.0f ? wrapWidth : 0.0f);
 }
 
@@ -716,7 +718,10 @@ void draw() {
 }
 
 void render() {
+	if (!frameDirty) return;
 	draw();
+	frameDirty = false;
+	lastFrameTime = osGetTime();
 }
 
 void setStatus(const std::string &message) {
@@ -726,7 +731,7 @@ void setStatus(const std::string &message) {
 	if (message.find("successfully") != std::string::npos ||
 	    message.find("installed in") != std::string::npos)
 		downloadProgress = 1.0f;
-	render();
+	frameDirty = true;
 }
 
 struct HttpTransfer {
@@ -801,22 +806,6 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 		? std::min(0.99f, static_cast<float>(transfer->received) /
 		                 static_cast<float>(totalDownload))
 		: 0.1f + static_cast<float>((transfer->received / (1024 * 32)) % 8) * 0.1f;
-	const u64 now = osGetTime();
-	if (!transfer->hasUpdated || now - transfer->lastUpdate >= 300) {
-		transfer->lastUpdate = now;
-		transfer->hasUpdated = true;
-		char progress[100];
-		if (totalDownload > 0)
-			snprintf(progress, sizeof(progress), "%s %lu%% (%lu KB)", transfer->label.c_str(),
-			         static_cast<unsigned long>(transfer->received * 100 /
-			                                    static_cast<u64>(totalDownload)),
-			         static_cast<unsigned long>(transfer->received / 1024));
-		else
-			snprintf(progress, sizeof(progress), "%s %lu KB", transfer->label.c_str(),
-			         static_cast<unsigned long>(transfer->received / 1024));
-		statusMessage = progress;
-		draw();
-	}
 	return 0;
 }
 
@@ -1309,7 +1298,7 @@ void applySearch() {
 		setStatus(message);
 		loadVisibleAvatars();
 	}
-	draw();
+	frameDirty = true;
 }
 
 void searchCatalog() {
@@ -1407,7 +1396,7 @@ void parseCatalog(const std::string &body) {
 		catalogCacheCandidate = body;
 		startAvatarCache();
 	}
-	draw();
+	frameDirty = true;
 }
 
 void finishCatalogIfReady() {
@@ -1455,7 +1444,7 @@ bool installCia(const std::string &path) {
 		snprintf(message, sizeof(message), "Installing CIA: %lu KB written",
 		         static_cast<unsigned long>(offset / 1024));
 		statusMessage = message;
-		draw();
+		frameDirty = true;
 	}
 	fclose(file);
 	if (!success) {
@@ -1597,7 +1586,7 @@ void installSelected(bool all) {
 void changeTab(int direction) {
 	const int tab = (static_cast<int>(activeTab) + direction + 4) % 4;
 	activeTab = static_cast<Tab>(tab);
-	draw();
+	frameDirty = true;
 }
 
 } // namespace
@@ -1673,7 +1662,7 @@ int main() {
 	}
 	mkdir("sdmc:/3ds/GH-App-Store", 0777);
 	loadSettings();
-	draw();
+	frameDirty = true;
 	if (networkReady) loadCatalog();
 
 	while (aptMainLoop()) {
@@ -1768,7 +1757,7 @@ int main() {
 			}
 			if (down & KEY_A) installSelected(false);
 			if (down & KEY_Y) installSelected(true);
-			if (down & KEY_B) { activeTab = Browse; draw(); }
+			if (down & KEY_B) { activeTab = Browse; frameDirty = true; }
 		} else if (activeTab == Settings) {
 			if (down & KEY_LEFT) {
 				darkTheme = false;
@@ -1787,12 +1776,18 @@ int main() {
 				else setStatus("Theme changed, but could not save settings.");
 			} else if (down & KEY_B) {
 				activeTab = Browse;
-				draw();
+				frameDirty = true;
 			}
 		} else if (down & KEY_B) {
 			activeTab = Browse;
-			draw();
+			frameDirty = true;
 		}
+	const AvatarCacheProgress cache = readAvatarCacheProgress();
+	const bool transferActive = catalogLoading || appDownloadInProgress ||
+	                            cache.running || avatarPageLoadPending ||
+	                            avatarCacheFinalizePending;
+	const u64 now = osGetTime();
+	if (frameDirty || (transferActive && now - lastFrameTime >= 100))
 		render();
 	}
 

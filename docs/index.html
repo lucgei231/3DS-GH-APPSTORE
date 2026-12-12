@@ -168,6 +168,7 @@
     const count = document.querySelector("#count");
     const search = document.querySelector("#search");
     let catalogApps = [];
+    let searchTimer = 0;
 
     function safeLink(value) {
       try {
@@ -262,7 +263,10 @@
         : "The catalog is empty.";
     }
 
-    search.addEventListener("input", render);
+    search.addEventListener("input", () => {
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(render, 120);
+    });
 
     fetch("catalog.json", { cache: "no-store" })
       .then(response => {

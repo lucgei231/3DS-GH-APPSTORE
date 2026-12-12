@@ -9,7 +9,7 @@ the app's catalog API; it is not the user interface.
 
 - Queries the catalog generated only from repositories tagged `3ds` or
   `3ds-homebrew`.
-- Lists up to 100 qualifying apps. Topic-matching repositories owned by
+- Lists up to 210 qualifying apps. Topic-matching repositories owned by
   `lucgei231` are prioritized regardless of stars, and
   `QuizFabric/QuizFabric-3DS` is always checked and prioritized.
 - Downloads selected release assets to the SD card.
@@ -92,7 +92,7 @@ place a plain-text URL in
 
 The workflow searches every repository matching either of the two topics, splitting large
 searches by creation date to work around GitHub's 1,000-result-per-query limit.
-It checks each unique candidate's latest release, then publishes up to 100
+It checks each unique candidate's latest release, then publishes up to 210
 qualifying apps with a CIA or 3DSX asset. The pinned
 `QuizFabric/QuizFabric-3DS` app is prioritized first; qualifying public
 repositories owned by `lucgei231` are prioritized next regardless of stars
