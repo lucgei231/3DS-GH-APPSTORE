@@ -935,8 +935,8 @@ void releaseAvatarTextures() {
 size_t mortonIndex8(size_t x, size_t y) {
 	size_t index = 0;
 	for (size_t bit = 0; bit < 3; ++bit) {
-		index |= ((x >> bit) & 1) << (bit * 2);
-		index |= ((y >> bit) & 1) << (bit * 2 + 1);
+		index |= ((y >> bit) & 1) << (bit * 2);
+		index |= ((x >> bit) & 1) << (bit * 2 + 1);
 	}
 	return index;
 }
@@ -1024,9 +1024,21 @@ std::string avatarTextureCachePathFor(const std::string &pngPath) {
 
 bool validAvatarTextureCache(const std::string &path) {
 	struct stat info;
-	return stat(path.c_str(), &info) == 0 && info.st_size >= 0 &&
-	       static_cast<unsigned long>(info.st_size) ==
-	           static_cast<unsigned long>(kAvatarSize * kAvatarSize * 4);
+	if (stat(path.c_str(), &info) != 0 || info.st_size < 0 ||
+	    static_cast<unsigned long>(info.st_size) !=
+	        static_cast<unsigned long>(kAvatarSize * kAvatarSize * 4))
+		return false;
+	FILE *version = fopen((path + ".version").c_str(), "rb");
+	if (!version) return false;
+	char value[2] = {};
+	const size_t count = fread(value, 1, sizeof(value) - 1, version);
+	fclose(version);
+	return count == 1 && value[0] == '2';
+}
+
+bool avatarSourceFileExists(const std::string &path) {
+	struct stat info;
+	return stat(path.c_str(), &info) == 0 && info.st_size > 0;
 }
 
 bool readAvatarTextureCache(const std::string &path, std::vector<u8> &tiled) {
@@ -1044,8 +1056,24 @@ bool writeAvatarTextureCache(const std::string &path, const std::vector<u8> &til
 	if (!file) return false;
 	const bool written = fwrite(tiled.data(), 1, tiled.size(), file) == tiled.size();
 	const bool closed = fclose(file) == 0;
-	if (!written || !closed) remove(path.c_str());
-	return written && closed;
+	if (!written || !closed) {
+		remove(path.c_str());
+		remove((path + ".version").c_str());
+		return false;
+	}
+	FILE *version = fopen((path + ".version").c_str(), "wb");
+	if (!version) {
+		remove(path.c_str());
+		return false;
+	}
+	const bool versionWritten = fwrite("2", 1, 1, version) == 1;
+	const bool versionClosed = fclose(version) == 0;
+	if (!versionWritten || !versionClosed) {
+		remove(path.c_str());
+		remove((path + ".version").c_str());
+		return false;
+	}
+	return true;
 }
 
 void loadVisibleAvatars();
@@ -1072,7 +1100,10 @@ bool cacheAvatar(App &app) {
 		writeAvatarTextureCache(texturePath, tiled);
 		return true;
 	}
-	remove(pngPath.c_str());
+	if (avatarSourceFileExists(pngPath) ||
+	    (legacyPath != pngPath && avatarSourceFileExists(legacyPath))) {
+		return false;
+	}
 
 	std::string url = app.avatar;
 	url += url.find('?') == std::string::npos ? "?s=64" : "&s=64";
@@ -1782,6 +1813,7 @@ int main() {
 			activeTab = Browse;
 			frameDirty = true;
 		}
+	if (down != 0) frameDirty = true;
 	const AvatarCacheProgress cache = readAvatarCacheProgress();
 	const bool transferActive = catalogLoading || appDownloadInProgress ||
 	                            cache.running || avatarPageLoadPending ||
@@ -1789,6 +1821,7 @@ int main() {
 	const u64 now = osGetTime();
 	if (frameDirty || (transferActive && now - lastFrameTime >= 100))
 		render();
+	else if (down == 0) svcSleepThread(1666666);
 	}
 
 	if (downloadWorkerThread) {
