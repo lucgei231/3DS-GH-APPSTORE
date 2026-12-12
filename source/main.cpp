@@ -9,7 +9,6 @@
 #include <cstdlib>
 #include <cstring>
 #include <malloc.h>
-#include <set>
 #include <string>
 #include <utility>
 #include <vector>
@@ -269,23 +268,6 @@ std::vector<Asset> appDownloadAssets;
 size_t appDownloadNextAsset = 0;
 std::string appDownloadTarget;
 
-struct AvatarCacheProgress {
-	bool running;
-	bool downloading;
-	size_t checked;
-	size_t total;
-	size_t failed;
-	float transfer;
-
-	AvatarCacheProgress()
-		: running(false), downloading(false), checked(0), total(0), failed(0),
-		  transfer(0.0f) {}
-};
-AvatarCacheProgress avatarCacheProgress;
-LightLock avatarCacheLock;
-Thread avatarCacheThread = NULL;
-bool avatarCacheFinalizePending = false;
-std::vector<size_t> avatarCacheApps;
 std::string catalogCacheCandidate;
 struct PendingAvatarTexture {
 	size_t appIndex;
@@ -306,22 +288,7 @@ size_t avatarPageRequestedStart = static_cast<size_t>(-1);
 size_t avatarPageLoadGeneration = 0;
 size_t appListGeneration = 0;
 
-AvatarCacheProgress readAvatarCacheProgress() {
-	LightLock_Lock(&avatarCacheLock);
-	const AvatarCacheProgress progress = avatarCacheProgress;
-	LightLock_Unlock(&avatarCacheLock);
-	return progress;
-}
-
-void updateAvatarCacheProgress(bool downloading, float transfer,
-                               size_t checked, size_t failed) {
-	LightLock_Lock(&avatarCacheLock);
-	avatarCacheProgress.downloading = downloading;
-	avatarCacheProgress.transfer = transfer;
-	avatarCacheProgress.checked = checked;
-	avatarCacheProgress.failed = failed;
-	LightLock_Unlock(&avatarCacheLock);
-}
+LightLock avatarPageLock;
 
 bool darkTheme = false;
 u32 kBackground = C2D_Color32(241, 245, 249, 255);
@@ -503,21 +470,6 @@ void drawTopScreen() {
 			drawText(("SEARCH: " + searchQuery).substr(0, 30), 205, 15, 0.28f, kAccent);
 		else
 			drawText("Y  SEARCH", 320, 15, 0.28f, kMuted);
-		const AvatarCacheProgress cache = readAvatarCacheProgress();
-		if (cache.running) {
-			float progress = cache.total
-				? static_cast<float>(cache.checked) /
-				  static_cast<float>(cache.total)
-				: 1.0f;
-			if (cache.checked < cache.total)
-				progress += cache.transfer / static_cast<float>(cache.total);
-			drawLoadingPanel(cache.downloading ? "DOWNLOADING APP ICONS"
-			                                   : "CHECKING SAVED ICONS",
-			                 std::to_string(cache.checked) + " / " +
-			                 std::to_string(cache.total) + " apps",
-			                 progress);
-			return;
-		}
 		if (visibleApps.empty()) {
 			if (catalogLoading) {
 				LightLock_Lock(&downloadLock);
@@ -604,24 +556,6 @@ void drawBottomTabs() {
 
 void drawBrowseScreen() {
 	drawBottomTabs();
-	const AvatarCacheProgress cache = readAvatarCacheProgress();
-	if (cache.running) {
-		drawPanel(12, 57, 296, 165, kPanel);
-		drawText(cache.downloading ? "DOWNLOADING APP ICONS" : "CHECKING SAVED ICONS",
-		         24, 83, 0.34f, kAccent);
-		drawText(std::to_string(cache.checked) + " / " +
-		         std::to_string(cache.total) + " apps", 22, 120, 0.30f, kMuted);
-		drawPanel(22, 151, 276, 14, kTrack);
-		float progress = cache.total
-			? static_cast<float>(cache.checked) /
-			  static_cast<float>(cache.total)
-			: 1.0f;
-		if (cache.checked < cache.total)
-			progress += cache.transfer / static_cast<float>(cache.total);
-		if (progress > 0.0f)
-			drawPanelFront(22, 151, 276.0f * std::min(progress, 1.0f), 14, kAccent);
-		return;
-	}
 	if (visibleApps.empty()) {
 		drawPanel(12, 57, 296, 165, kPanel);
 		drawText(catalogLoading ? "FETCHING GITHUB CATALOG" : "NO MATCHING APPS",
@@ -786,14 +720,6 @@ int updateHttpProgress(void *userData, curl_off_t totalDownload, curl_off_t down
 				0.99f, static_cast<float>(transfer->received) /
 				       static_cast<float>(totalDownload));
 		LightLock_Unlock(&downloadLock);
-		if (transfer->request->backgroundCache) {
-		const float transferProgress = totalDownload > 0
-			? std::min(0.99f, static_cast<float>(transfer->received) /
-			                 static_cast<float>(totalDownload))
-			: 0.0f;
-		AvatarCacheProgress cache = readAvatarCacheProgress();
-		updateAvatarCacheProgress(true, transferProgress, cache.checked, cache.failed);
-		}
 	}
 	if (cancel) {
 		transfer->cancelled = true;
@@ -932,13 +858,36 @@ void releaseAvatarTextures() {
 	avatarPageStart = static_cast<size_t>(-1);
 }
 
-size_t mortonIndex8(size_t x, size_t y) {
-	size_t index = 0;
-	for (size_t bit = 0; bit < 3; ++bit) {
-		index |= ((y >> bit) & 1) << (bit * 2);
-		index |= ((x >> bit) & 1) << (bit * 2 + 1);
+void buildAvatarSwizzleMap(size_t *sourceToSwizzled) {
+	static const size_t foursomes[][4] = {
+		{ 2, 8, 16, 4 }, { 3, 9, 17, 5 }, { 6, 10, 24, 20 },
+		{ 7, 11, 25, 21 }, { 14, 26, 28, 22 }, { 15, 27, 29, 23 },
+		{ 34, 40, 48, 36 }, { 35, 41, 49, 37 }, { 38, 42, 56, 52 },
+		{ 39, 43, 57, 53 }, { 46, 58, 60, 54 }, { 47, 59, 61, 55 }
+	};
+	size_t swizzledToSource[64];
+	for (size_t i = 0; i < 64; ++i) swizzledToSource[i] = i;
+	for (size_t i = 0; i < sizeof(foursomes) / sizeof(foursomes[0]); ++i) {
+		const size_t a = foursomes[i][0];
+		const size_t b = foursomes[i][1];
+		const size_t c = foursomes[i][2];
+		const size_t d = foursomes[i][3];
+		const size_t first = swizzledToSource[a];
+		swizzledToSource[a] = swizzledToSource[b];
+		swizzledToSource[b] = swizzledToSource[c];
+		swizzledToSource[c] = swizzledToSource[d];
+		swizzledToSource[d] = first;
 	}
-	return index;
+	static const size_t pairs[][2] = {
+		{ 12, 18 }, { 13, 19 }, { 44, 50 }, { 45, 51 }
+	};
+	for (size_t i = 0; i < sizeof(pairs) / sizeof(pairs[0]); ++i) {
+		const size_t a = pairs[i][0];
+		const size_t b = pairs[i][1];
+		std::swap(swizzledToSource[a], swizzledToSource[b]);
+	}
+	for (size_t destination = 0; destination < 64; ++destination)
+		sourceToSwizzled[swizzledToSource[destination]] = destination;
 }
 
 bool decodeAvatarPng(const std::string &path, std::vector<u8> &tiled) {
@@ -962,15 +911,17 @@ bool decodeAvatarPng(const std::string &path, std::vector<u8> &tiled) {
 	const u32 sourceWidth = image.width;
 	const u32 sourceHeight = image.height;
 	png_image_free(&image);
-
 	tiled.resize(kAvatarSize * kAvatarSize * 4);
+	size_t sourceToSwizzled[64];
+	buildAvatarSwizzleMap(sourceToSwizzled);
 	for (u32 y = 0; y < kAvatarSize; ++y) {
 		const u32 sourceY = y * sourceHeight / kAvatarSize;
 		for (u32 x = 0; x < kAvatarSize; ++x) {
 			const u32 sourceX = x * sourceWidth / kAvatarSize;
 			const size_t source = (static_cast<size_t>(sourceY) * sourceWidth + sourceX) * 4;
 			const size_t tile = (static_cast<size_t>(y / 8) * (kAvatarSize / 8) + x / 8) * 64;
-			const size_t target = (tile + mortonIndex8(x & 7, y & 7)) * 4;
+			const size_t pixel = (y & 7) * 8 + (x & 7);
+			const size_t target = (tile + sourceToSwizzled[pixel]) * 4;
 			tiled[target] = decoded[source + 3];
 			tiled[target + 1] = decoded[source + 2];
 			tiled[target + 2] = decoded[source + 1];
@@ -1033,7 +984,7 @@ bool validAvatarTextureCache(const std::string &path) {
 	char value[2] = {};
 	const size_t count = fread(value, 1, sizeof(value) - 1, version);
 	fclose(version);
-	return count == 1 && value[0] == '2';
+	return count == 1 && value[0] == '3';
 }
 
 bool avatarSourceFileExists(const std::string &path) {
@@ -1066,7 +1017,7 @@ bool writeAvatarTextureCache(const std::string &path, const std::vector<u8> &til
 		remove(path.c_str());
 		return false;
 	}
-	const bool versionWritten = fwrite("2", 1, 1, version) == 1;
+	const bool versionWritten = fwrite("3", 1, 1, version) == 1;
 	const bool versionClosed = fclose(version) == 0;
 	if (!versionWritten || !versionClosed) {
 		remove(path.c_str());
@@ -1078,7 +1029,7 @@ bool writeAvatarTextureCache(const std::string &path, const std::vector<u8> &til
 
 void loadVisibleAvatars();
 
-bool cacheAvatar(App &app) {
+bool cacheAvatar(const App &app) {
 	if (app.avatar.empty()) return false;
 	const std::string texturePath = avatarTextureCachePath(app);
 	if (validAvatarTextureCache(texturePath)) return true;
@@ -1107,11 +1058,7 @@ bool cacheAvatar(App &app) {
 
 	std::string url = app.avatar;
 	url += url.find('?') == std::string::npos ? "?s=64" : "&s=64";
-	AvatarCacheProgress cache = readAvatarCacheProgress();
-	updateAvatarCacheProgress(true, 0.0f, cache.checked, cache.failed);
 	const bool downloaded = downloadFile(url, pngPath, true);
-	cache = readAvatarCacheProgress();
-	updateAvatarCacheProgress(false, 0.0f, cache.checked, cache.failed);
 	if (!downloaded) return false;
 	if (!decodeAvatarPng(pngPath, tiled)) {
 		remove(pngPath.c_str());
@@ -1144,98 +1091,18 @@ bool loadAvatarPixels(const PendingAvatarTexture &pending, std::vector<u8> &tile
 void loadAvatarPage(void *) {
 	for (size_t i = 0; i < pendingAvatarTextures.size(); ++i) {
 		PendingAvatarTexture &pending = pendingAvatarTextures[i];
+		cacheAvatar(apps[pending.appIndex]);
 		pending.loaded = loadAvatarPixels(pending, pending.pixels);
 	}
-	LightLock_Lock(&avatarCacheLock);
+	LightLock_Lock(&avatarPageLock);
 	avatarPageLoadCompleted = true;
-	LightLock_Unlock(&avatarCacheLock);
-}
-
-void cacheCatalogAvatars(void *) {
-	const size_t total = avatarCacheApps.size();
-	size_t failed = 0;
-	LightLock_Lock(&avatarCacheLock);
-	avatarCacheProgress.running = true;
-	avatarCacheProgress.downloading = false;
-	avatarCacheProgress.checked = 0;
-	avatarCacheProgress.total = total;
-	avatarCacheProgress.failed = 0;
-	avatarCacheProgress.transfer = 0.0f;
-	LightLock_Unlock(&avatarCacheLock);
-	for (size_t i = 0; i < total; ++i) {
-		LightLock_Lock(&downloadLock);
-		const bool stopping = workersStopping;
-		LightLock_Unlock(&downloadLock);
-		if (stopping) break;
-		if (!cacheAvatar(apps[avatarCacheApps[i]])) ++failed;
-		updateAvatarCacheProgress(false, 0.0f, i + 1, failed);
-	}
-	LightLock_Lock(&avatarCacheLock);
-	avatarCacheProgress.running = false;
-	avatarCacheProgress.downloading = false;
-	avatarCacheProgress.transfer = 0.0f;
-	LightLock_Unlock(&avatarCacheLock);
-}
-
-void startAvatarCache() {
-	avatarCacheApps.clear();
-	std::set<std::string> cachedPaths;
-	for (size_t i = 0; i < apps.size(); ++i) {
-		if (apps[i].avatar.empty()) continue;
-		const std::string path = avatarCachePath(apps[i]);
-		if (cachedPaths.insert(path).second) avatarCacheApps.push_back(i);
-	}
-	LightLock_Lock(&avatarCacheLock);
-	avatarCacheProgress.running = true;
-	avatarCacheProgress.downloading = false;
-	avatarCacheProgress.checked = 0;
-	avatarCacheProgress.total = avatarCacheApps.size();
-	avatarCacheProgress.failed = 0;
-	avatarCacheProgress.transfer = 0.0f;
-	LightLock_Unlock(&avatarCacheLock);
-	avatarCacheThread = threadCreate(cacheCatalogAvatars, NULL, 0x20000, 0x32, 2, false);
-	if (!avatarCacheThread) {
-		LightLock_Lock(&avatarCacheLock);
-		avatarCacheProgress.running = false;
-		LightLock_Unlock(&avatarCacheLock);
-		setStatus("Could not start the icon cache worker; showing placeholders.");
-		loadVisibleAvatars();
-		return;
-	}
-	avatarCacheFinalizePending = true;
-}
-
-void finishAvatarCacheIfReady() {
-	if (!avatarCacheFinalizePending) return;
-	const AvatarCacheProgress cache = readAvatarCacheProgress();
-	if (cache.running) return;
-	threadJoin(avatarCacheThread, U64_MAX);
-	threadFree(avatarCacheThread);
-	avatarCacheThread = NULL;
-	avatarCacheFinalizePending = false;
-	const bool cacheSaved = saveCatalogCache();
-	if (cache.failed && cacheSaved) {
-		char message[160];
-		snprintf(message, sizeof(message),
-		         "Catalog loaded; %lu profile icons unavailable until the catalog changes.",
-		         static_cast<unsigned long>(cache.failed));
-		setStatus(message);
-	} else if (cache.failed) {
-		char message[160];
-		snprintf(message, sizeof(message),
-		         "Catalog loaded; %lu profile icons failed and the catalog cache could not be saved.",
-		         static_cast<unsigned long>(cache.failed));
-		setStatus(message);
-	} else if (!cacheSaved) {
-		setStatus("Icons cached, but the catalog cache could not be saved.");
-	}
-	loadVisibleAvatars();
+	LightLock_Unlock(&avatarPageLock);
 }
 
 void loadVisibleAvatars() {
 	const size_t pageStart = (selectedApp / 10) * 10;
 	if (avatarPageStart == pageStart) return;
-	if (avatarPageLoadPending || avatarCacheFinalizePending) return;
+	if (avatarPageLoadPending) return;
 	releaseAvatarTextures();
 	if (visibleApps.empty()) {
 		avatarPageStart = pageStart;
@@ -1255,9 +1122,9 @@ void loadVisibleAvatars() {
 	}
 	avatarPageRequestedStart = pageStart;
 	avatarPageLoadGeneration = appListGeneration;
-	LightLock_Lock(&avatarCacheLock);
+	LightLock_Lock(&avatarPageLock);
 	avatarPageLoadCompleted = false;
-	LightLock_Unlock(&avatarCacheLock);
+	LightLock_Unlock(&avatarPageLock);
 	avatarPageLoadPending = true;
 	avatarPageThread = threadCreate(loadAvatarPage, NULL, 0x20000, 0x32, 2, false);
 	if (!avatarPageThread) {
@@ -1269,9 +1136,9 @@ void loadVisibleAvatars() {
 
 void finishAvatarPageLoadIfReady() {
 	if (!avatarPageLoadPending || !avatarPageThread) return;
-	LightLock_Lock(&avatarCacheLock);
+	LightLock_Lock(&avatarPageLock);
 	const bool completed = avatarPageLoadCompleted;
-	LightLock_Unlock(&avatarCacheLock);
+	LightLock_Unlock(&avatarPageLock);
 	if (!completed) return;
 	threadJoin(avatarPageThread, U64_MAX);
 	threadFree(avatarPageThread);
@@ -1422,11 +1289,12 @@ void parseCatalog(const std::string &body) {
 	activeTab = Browse;
 	if (catalogUnchanged) {
 		setStatus("Catalog unchanged; skipping the icon download screen.");
-		loadVisibleAvatars();
 	} else {
 		catalogCacheCandidate = body;
-		startAvatarCache();
+		if (!saveCatalogCache())
+			setStatus("Catalog loaded, but could not save the catalog cache.");
 	}
+	loadVisibleAvatars();
 	frameDirty = true;
 }
 
@@ -1623,7 +1491,7 @@ void changeTab(int direction) {
 } // namespace
 
 int main() {
-	LightLock_Init(&avatarCacheLock);
+	LightLock_Init(&avatarPageLock);
 	LightLock_Init(&downloadLock);
 	gfxInitDefault();
 	if (!C3D_Init(C3D_DEFAULT_CMDBUF_SIZE) || !C2D_Init(C2D_DEFAULT_MAX_OBJECTS)) {
@@ -1709,12 +1577,8 @@ int main() {
 		}
 		finishAppDownloadIfReady();
 		finishCatalogIfReady();
-		if (avatarCacheFinalizePending) {
-			finishAvatarCacheIfReady();
-		}
 		finishAvatarPageLoadIfReady();
-		if (searchRequested && !catalogLoading && !avatarCacheFinalizePending &&
-		    !avatarPageLoadPending && !appDownloadInProgress) {
+		if (searchRequested && !catalogLoading && !appDownloadInProgress) {
 			searchRequested = false;
 			searchCatalog();
 		}
@@ -1754,7 +1618,7 @@ int main() {
 			}
 		}
 		if ((down & KEY_X) && !appDownloadInProgress &&
-		    !avatarCacheFinalizePending) loadCatalog();
+		    !avatarPageLoadPending) loadCatalog();
 		if (activeTab == Browse) {
 			const size_t oldPage = selectedApp / 10;
 			if (down & KEY_RIGHT) {
@@ -1814,10 +1678,8 @@ int main() {
 			frameDirty = true;
 		}
 	if (down != 0) frameDirty = true;
-	const AvatarCacheProgress cache = readAvatarCacheProgress();
 	const bool transferActive = catalogLoading || appDownloadInProgress ||
-	                            cache.running || avatarPageLoadPending ||
-	                            avatarCacheFinalizePending;
+	                            avatarPageLoadPending;
 	const u64 now = osGetTime();
 	if (frameDirty || (transferActive && now - lastFrameTime >= 100))
 		render();
@@ -1833,12 +1695,6 @@ int main() {
 		for (size_t i = 0; i < downloadQueue.size(); ++i)
 			downloadQueue[i]->cancelRequested = true;
 		LightLock_Unlock(&downloadLock);
-	}
-	if (avatarCacheThread) {
-		threadJoin(avatarCacheThread, U64_MAX);
-		threadFree(avatarCacheThread);
-		avatarCacheThread = NULL;
-		avatarCacheFinalizePending = false;
 	}
 	if (avatarPageThread) {
 		threadJoin(avatarPageThread, U64_MAX);

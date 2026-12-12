@@ -96,8 +96,8 @@ $(OUTPUT).elf: $(OFILES)
 .PHONY: cia
 cia: $(OUTPUT).cia
 
-$(TARGET).bnr: ../assets/banner.png ../assets/silence.wav
-	$(BANNERTOOL) makebanner -i "$<" -a ../assets/silence.wav -o "$@"
+$(TARGET).bnr: ../assets/banner.cgfx ../assets/silence.wav
+	$(BANNERTOOL) makebanner -ci ../assets/banner.cgfx -a ../assets/silence.wav -o "$@"
 
 $(OUTPUT).cia: $(OUTPUT).elf $(OUTPUT).smdh $(TARGET).bnr ../app/build-cia.rsf
 	$(MAKEROM) -f cia -target t -exefslogo -o "$@" -elf "$(OUTPUT).elf" \

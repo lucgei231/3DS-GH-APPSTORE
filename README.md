@@ -38,13 +38,11 @@ is saved to `/3ds/GH-App-Store/settings.cfg` and restored on the next launch.
 Press B during an app download to cancel it and return to Browse.
 Profile images are cached by creator under `/3ds/GH-App-Store/avatars/`;
 existing app-keyed images are reused and migrated, and only missing or invalid
-cached images are downloaded. The app saves the last catalog whose icon check
-finished to `/3ds/GH-App-Store/catalog-cache.json`, even if some icon downloads
-failed. On launch or refresh, it compares the app list with that saved catalog;
-if unchanged, it does not retry failed icon downloads. When the app list
-changes, cache checks and missing-image downloads run in the background with a
-centered progress panel. Images for other pages load in the background as you
-browse.
+cached images are downloaded. The catalog is displayed immediately, and only
+the selected page's images are checked or fetched in the background as you
+browse. The catalog cache is saved independently of image downloads, so slow or
+unavailable avatars do not delay the app list. Cached texture data is versioned
+so incompatible layouts are rebuilt from saved PNGs without redownloading them.
 
 ## Build the 3DS app
 
@@ -66,6 +64,13 @@ make cia
 
 This requires the devkitPro `makerom` and `bannertool` utilities. The CIA uses
 the app's generated SMDH and can be installed from the 3DS.
+
+The CIA uses a native CGFX 3D HOME Menu banner (`assets/banner.cgfx`), built
+directly into the CIA's banner data. Its editable multi-material source model is
+`models/gh-app-store-handheld.3mf`. Regenerate the 3MF with
+`python scripts/generate_3d_model.py`, then convert it to CGFX with
+`python scripts/generate_cgfx_banner.py --pycgfx <path-to-pycgfx-main.py>`.
+The converter is available at <https://github.com/skyfloogle/pycgfx>.
 
 ## Catalog API and GitHub Pages
 
