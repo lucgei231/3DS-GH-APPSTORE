@@ -29,23 +29,23 @@
     "remote-debugging"
   ],
   "release": {
-    "tag_name": "v0.2.0",
-    "name": "rc3ds 0.2.0",
-    "published_at": "2026-12-08T17:33:17Z",
-    "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.2.0"
+    "tag_name": "v0.3.0",
+    "name": "rc3ds 0.3.0",
+    "published_at": "2026-12-11T20:57:24Z",
+    "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.3.0"
   },
   "assets": [
     {
       "name": "rc3ds-agent.cia",
       "format": "cia",
-      "size": 267200,
-      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-agent.cia"
+      "size": 410560,
+      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.3.0/rc3ds-agent.cia"
     },
     {
       "name": "rc3ds-probe-demo.cia",
       "format": "cia",
-      "size": 250816,
-      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-probe-demo.cia"
+      "size": 259008,
+      "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.3.0/rc3ds-probe-demo.cia"
     }
   ]
 }

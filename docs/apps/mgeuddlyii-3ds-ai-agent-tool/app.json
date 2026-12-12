@@ -3,13 +3,14 @@
   "name": "3ds-ai-agent-tool",
   "owner": "mgeuddlyii",
   "owner_avatar": "https://avatars.githubusercontent.com/u/188461223?v=4",
-  "description": "AI agent for New 3DS: chat, voice input, and on-device actions behind an approval gate. Plain C. Beta v0.99.10",
+  "description": "AI agent for New 3DS: chat, voice input, and on-device actions behind an approval gate. Plain C. Beta v0.99.11",
   "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool",
   "stars": 0,
   "topics": [
     "3ds",
     "ai",
     "c",
+    "chatgpt",
     "chinese",
     "deepseek",
     "devkitpro",
@@ -18,7 +19,8 @@
     "libctru",
     "llm",
     "nintendo-3ds",
-    "offline"
+    "offline",
+    "openai"
   ],
   "release": {
     "tag_name": "v0.99.11",

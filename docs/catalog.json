@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:35:39Z",
+  "generated_at": "2026-12-12T13:37:24Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -122,7 +122,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/7305572?v=4",
       "description": "A theme and boot splash manager for the Nintendo 3DS console",
       "html_url": "https://github.com/astronautlevel2/Anemone3DS",
-      "stars": 1187,
+      "stars": 1189,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -405,6 +405,40 @@
       ]
     },
     {
+      "slug": "idkhan-balatro3ds",
+      "name": "Balatro3DS",
+      "owner": "idkhan",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
+      "description": "A fanmade Balatro clone for the 3DS",
+      "html_url": "https://github.com/idkhan/Balatro3DS",
+      "stars": 239,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "balatro"
+      ],
+      "release": {
+        "tag_name": "v2.0.8-base",
+        "name": "Version 2.0.8",
+        "published_at": "2026-12-06T00:15:10Z",
+        "html_url": "https://github.com/idkhan/Balatro3DS/releases/tag/v2.0.8-base"
+      },
+      "assets": [
+        {
+          "name": "Balatro.cia",
+          "format": "cia",
+          "size": 31765440,
+          "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro.cia"
+        },
+        {
+          "name": "Balatro3DS.3dsx",
+          "format": "3dsx",
+          "size": 17980726,
+          "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro3DS.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "dnasdw-sharedfonttool",
       "name": "SharedFontTool",
       "owner": "dnasdw",
@@ -443,40 +477,6 @@
           "format": "cia",
           "size": 20689856,
           "download_url": "https://github.com/dnasdw/SharedFontTool/releases/download/v3.1/SFontT80.cia"
-        }
-      ]
-    },
-    {
-      "slug": "idkhan-balatro3ds",
-      "name": "Balatro3DS",
-      "owner": "idkhan",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
-      "description": "A fanmade Balatro clone for the 3DS",
-      "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 238,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "balatro"
-      ],
-      "release": {
-        "tag_name": "v2.0.8-base",
-        "name": "Version 2.0.8",
-        "published_at": "2026-12-06T00:15:10Z",
-        "html_url": "https://github.com/idkhan/Balatro3DS/releases/tag/v2.0.8-base"
-      },
-      "assets": [
-        {
-          "name": "Balatro.cia",
-          "format": "cia",
-          "size": 31765440,
-          "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro.cia"
-        },
-        {
-          "name": "Balatro3DS.3dsx",
-          "format": "3dsx",
-          "size": 17980726,
-          "download_url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro3DS.3dsx"
         }
       ]
     },
@@ -556,7 +556,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 157,
+      "stars": 159,
       "topics": [
         "3ds",
         "devkitpro",
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 113,
+      "stars": 114,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1121,41 +1121,13 @@
       ]
     },
     {
-      "slug": "jdriselvato-3ds-homebrew-development",
-      "name": "3DS-Homebrew-development",
-      "owner": "jdriselvato",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/950825?v=4",
-      "description": "My research for developing on the Nintendo 3DS",
-      "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development",
-      "stars": 69,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "nintendo"
-      ],
-      "release": {
-        "tag_name": "v0.0.1",
-        "name": "Lab day project build",
-        "published_at": "2022-11-16T18:20:00Z",
-        "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/tag/v0.0.1"
-      },
-      "assets": [
-        {
-          "name": "lab_day_project.cia",
-          "format": "cia",
-          "size": 168384,
-          "download_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/download/v0.0.1/lab_day_project.cia"
-        }
-      ]
-    },
-    {
       "slug": "mkworldbigfan-fruit-tunes",
       "name": "Fruit-Tunes",
       "owner": "mkworldbigfan",
       "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
       "description": "repo for a cool music player that i made!",
       "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
-      "stars": 69,
+      "stars": 70,
       "topics": [
         "2ds",
         "3ds",
@@ -1193,6 +1165,34 @@
           "format": "cia",
           "size": 9094080,
           "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.cia"
+        }
+      ]
+    },
+    {
+      "slug": "jdriselvato-3ds-homebrew-development",
+      "name": "3DS-Homebrew-development",
+      "owner": "jdriselvato",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/950825?v=4",
+      "description": "My research for developing on the Nintendo 3DS",
+      "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development",
+      "stars": 69,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "nintendo"
+      ],
+      "release": {
+        "tag_name": "v0.0.1",
+        "name": "Lab day project build",
+        "published_at": "2022-11-16T18:20:00Z",
+        "html_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/tag/v0.0.1"
+      },
+      "assets": [
+        {
+          "name": "lab_day_project.cia",
+          "format": "cia",
+          "size": 168384,
+          "download_url": "https://github.com/jdriselvato/3DS-Homebrew-development/releases/download/v0.0.1/lab_day_project.cia"
         }
       ]
     },
@@ -1238,7 +1238,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50587289?v=4",
       "description": "Connect, share, play together: Nintendo 3DS local wireless games over the internet through an Azahar room (Luma3DS plugin + app).",
       "html_url": "https://github.com/gionko/3DS-Link",
-      "stars": 60,
+      "stars": 61,
       "topics": [
         "3ds",
         "azahar",
@@ -1429,6 +1429,38 @@
       ]
     },
     {
+      "slug": "corysanin-fastplaycoin",
+      "name": "FastPlayCoin",
+      "owner": "CorySanin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2897351?v=4",
+      "description": "[3DS] Fast PlayCoin",
+      "html_url": "https://github.com/CorySanin/FastPlayCoin",
+      "stars": 45,
+      "topics": [
+        "3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "v1.0",
+        "name": "Fast PlayCoin Initial Release",
+        "published_at": "2017-11-11T09:44:57Z",
+        "html_url": "https://github.com/CorySanin/FastPlayCoin/releases/tag/v1.0"
+      },
+      "assets": [
+        {
+          "name": "FastPlayCoin.3dsx",
+          "format": "3dsx",
+          "size": 206988,
+          "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.3dsx"
+        },
+        {
+          "name": "FastPlayCoin.cia",
+          "format": "cia",
+          "size": 215488,
+          "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.cia"
+        }
+      ]
+    },
+    {
       "slug": "core-2-extreme-line_for_3ds",
       "name": "Line_for_3DS",
       "owner": "Core-2-Extreme",
@@ -1461,38 +1493,6 @@
           "format": "cia",
           "size": 10851264,
           "download_url": "https://github.com/Core-2-Extreme/Line_for_3DS/releases/download/v2.0.0.1/Line_for_3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "corysanin-fastplaycoin",
-      "name": "FastPlayCoin",
-      "owner": "CorySanin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/2897351?v=4",
-      "description": "[3DS] Fast PlayCoin",
-      "html_url": "https://github.com/CorySanin/FastPlayCoin",
-      "stars": 44,
-      "topics": [
-        "3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "v1.0",
-        "name": "Fast PlayCoin Initial Release",
-        "published_at": "2017-11-11T09:44:57Z",
-        "html_url": "https://github.com/CorySanin/FastPlayCoin/releases/tag/v1.0"
-      },
-      "assets": [
-        {
-          "name": "FastPlayCoin.3dsx",
-          "format": "3dsx",
-          "size": 206988,
-          "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.3dsx"
-        },
-        {
-          "name": "FastPlayCoin.cia",
-          "format": "cia",
-          "size": 215488,
-          "download_url": "https://github.com/CorySanin/FastPlayCoin/releases/download/v1.0/FastPlayCoin.cia"
         }
       ]
     },
@@ -1689,7 +1689,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/98570233?v=4",
       "description": "PSX3D is now BreadBox: https://github.com/BreadChaser/BreadBox (PlayStation emulator for Nintendo 3DS, no longer updated)",
       "html_url": "https://github.com/BreadChaser/PSX3D",
-      "stars": 34,
+      "stars": 35,
       "topics": [
         "3ds",
         "emulator",
@@ -2120,23 +2120,23 @@
         "spelunkr"
       ],
       "release": {
-        "tag_name": "v1.2.0",
-        "name": "SPELUNKR for 3DS v1.2",
-        "published_at": "2026-12-08T17:47:46Z",
-        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.0"
+        "tag_name": "v1.2.1",
+        "name": "SPELUNKR for 3DS v1.2.1",
+        "published_at": "2026-12-11T21:14:03Z",
+        "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.1"
       },
       "assets": [
         {
           "name": "spelunkr3ds.3dsx",
           "format": "3dsx",
-          "size": 2861264,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.0/spelunkr3ds.3dsx"
+          "size": 2864012,
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.1/spelunkr3ds.3dsx"
         },
         {
           "name": "spelunkr3ds.cia",
           "format": "cia",
           "size": 2241472,
-          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.0/spelunkr3ds.cia"
+          "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.1/spelunkr3ds.cia"
         }
       ]
     },
@@ -2273,6 +2273,39 @@
       ]
     },
     {
+      "slug": "deathbygin-pixeldungeon-3ds",
+      "name": "pixeldungeon-3ds",
+      "owner": "deathbygin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+      "description": "Vibe-coded Pixel Dungeon port for Nintendo 3DS",
+      "html_url": "https://github.com/deathbygin/pixeldungeon-3ds",
+      "stars": 18,
+      "topics": [
+        "3ds",
+        "3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "release",
+        "name": "Pixel Dungeon 3DS 1.0-STABLE",
+        "published_at": "2026-11-06T01:34:21Z",
+        "html_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/tag/release"
+      },
+      "assets": [
+        {
+          "name": "PixelDungeon.3dsx",
+          "format": "3dsx",
+          "size": 5240496,
+          "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.3dsx"
+        },
+        {
+          "name": "PixelDungeon.cia",
+          "format": "cia",
+          "size": 4346816,
+          "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.cia"
+        }
+      ]
+    },
+    {
       "slug": "lumarigames-tjap_3ds",
       "name": "TJAP_3DS",
       "owner": "LuMariGames",
@@ -2334,39 +2367,6 @@
           "format": "cia",
           "size": 227264,
           "download_url": "https://github.com/Cruel/websock3ds/releases/download/1.0/websock3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "deathbygin-pixeldungeon-3ds",
-      "name": "pixeldungeon-3ds",
-      "owner": "deathbygin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
-      "description": "Vibe-coded Pixel Dungeon port for Nintendo 3DS",
-      "html_url": "https://github.com/deathbygin/pixeldungeon-3ds",
-      "stars": 17,
-      "topics": [
-        "3ds",
-        "3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "release",
-        "name": "Pixel Dungeon 3DS 1.0-STABLE",
-        "published_at": "2026-11-06T01:34:21Z",
-        "html_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/tag/release"
-      },
-      "assets": [
-        {
-          "name": "PixelDungeon.3dsx",
-          "format": "3dsx",
-          "size": 5240496,
-          "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.3dsx"
-        },
-        {
-          "name": "PixelDungeon.cia",
-          "format": "cia",
-          "size": 4346816,
-          "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.cia"
         }
       ]
     },
@@ -2462,45 +2462,6 @@
       ]
     },
     {
-      "slug": "themezernx-themezer-3ds",
-      "name": "Themezer-3DS",
-      "owner": "ThemezerNX",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
-      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
-      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
-      "stars": 16,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "badges",
-        "luma3ds",
-        "nintendo",
-        "nintendo-3ds",
-        "splashscreen",
-        "themes"
-      ],
-      "release": {
-        "tag_name": "v1.4.0",
-        "name": "v1.4.0",
-        "published_at": "2026-12-02T17:22:12Z",
-        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
-      },
-      "assets": [
-        {
-          "name": "themezer-3ds.3dsx",
-          "format": "3dsx",
-          "size": 4614400,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
-        },
-        {
-          "name": "themezer-3ds.cia",
-          "format": "cia",
-          "size": 4076480,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
-        }
-      ]
-    },
-    {
       "slug": "zzcx88-neo3ds",
       "name": "neo3ds",
       "owner": "zzcx88",
@@ -2569,6 +2530,45 @@
           "format": "cia",
           "size": 5119424,
           "download_url": "https://github.com/leonzordhue/N64-3DS-Ports/releases/download/mischief-makers-v0.6/MischiefMakers3DS.cia"
+        }
+      ]
+    },
+    {
+      "slug": "themezernx-themezer-3ds",
+      "name": "Themezer-3DS",
+      "owner": "ThemezerNX",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
+      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
+      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
+      "stars": 15,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "badges",
+        "luma3ds",
+        "nintendo",
+        "nintendo-3ds",
+        "splashscreen",
+        "themes"
+      ],
+      "release": {
+        "tag_name": "v1.4.0",
+        "name": "v1.4.0",
+        "published_at": "2026-12-02T17:22:12Z",
+        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
+      },
+      "assets": [
+        {
+          "name": "themezer-3ds.3dsx",
+          "format": "3dsx",
+          "size": 4614400,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
+        },
+        {
+          "name": "themezer-3ds.cia",
+          "format": "cia",
+          "size": 4076480,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
         }
       ]
     },
@@ -3440,6 +3440,45 @@
       ]
     },
     {
+      "slug": "jorgechavezxyz-roadtrip",
+      "name": "RoadTrip",
+      "owner": "jorgechavezxyz",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
+      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
+      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
+      "stars": 6,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "c",
+        "games",
+        "homebrew",
+        "nintendo-3ds",
+        "psp",
+        "psp-homebrew"
+      ],
+      "release": {
+        "tag_name": "v0.11.1",
+        "name": "Roadtrip v0.11.1",
+        "published_at": "2026-12-12T12:19:13Z",
+        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.11.1"
+      },
+      "assets": [
+        {
+          "name": "Roadtrip.3dsx",
+          "format": "3dsx",
+          "size": 5670916,
+          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.3dsx"
+        },
+        {
+          "name": "Roadtrip.cia",
+          "format": "cia",
+          "size": 4209600,
+          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.cia"
+        }
+      ]
+    },
+    {
       "slug": "sadxpc-pocky",
       "name": "Pocky",
       "owner": "sadxpc",
@@ -3832,39 +3871,6 @@
       ]
     },
     {
-      "slug": "jorgechavezxyz-roadtrip",
-      "name": "RoadTrip",
-      "owner": "jorgechavezxyz",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
-      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
-      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "c",
-        "games",
-        "homebrew",
-        "nintendo-3ds",
-        "psp",
-        "psp-homebrew"
-      ],
-      "release": {
-        "tag_name": "v0.9.1",
-        "name": "Roadtrip v0.9.1: install on 3DS by QR code",
-        "published_at": "2026-12-10T06:57:48Z",
-        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.9.1"
-      },
-      "assets": [
-        {
-          "name": "Roadtrip.cia",
-          "format": "cia",
-          "size": 3356096,
-          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.9.1/Roadtrip.cia"
-        }
-      ]
-    },
-    {
       "slug": "kejran-ctraft",
       "name": "ctraft",
       "owner": "kejran",
@@ -3953,6 +3959,44 @@
           "format": "cia",
           "size": 1119680,
           "download_url": "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia"
+        }
+      ]
+    },
+    {
+      "slug": "pedro8b-vn3ds",
+      "name": "VN3DS",
+      "owner": "Pedro8b",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/75921899?v=4",
+      "description": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
+      "html_url": "https://github.com/Pedro8b/VN3DS",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "devkitpro",
+        "higurashi",
+        "homebrew",
+        "nintendo-3ds",
+        "visual-novel",
+        "vnds"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "VN3DS v1.0.0",
+        "published_at": "2026-10-07T18:49:42Z",
+        "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "VN3DS.3dsx",
+          "format": "3dsx",
+          "size": 2090168,
+          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx"
+        },
+        {
+          "name": "VN3DS.cia",
+          "format": "cia",
+          "size": 2253760,
+          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia"
         }
       ]
     },
@@ -4329,44 +4373,6 @@
           "format": "cia",
           "size": 5042624,
           "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.0/ladxhd3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "pedro8b-vn3ds",
-      "name": "VN3DS",
-      "owner": "Pedro8b",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/75921899?v=4",
-      "description": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
-      "html_url": "https://github.com/Pedro8b/VN3DS",
-      "stars": 3,
-      "topics": [
-        "3ds",
-        "devkitpro",
-        "higurashi",
-        "homebrew",
-        "nintendo-3ds",
-        "visual-novel",
-        "vnds"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "VN3DS v1.0.0",
-        "published_at": "2026-10-07T18:49:42Z",
-        "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "VN3DS.3dsx",
-          "format": "3dsx",
-          "size": 2090168,
-          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx"
-        },
-        {
-          "name": "VN3DS.cia",
-          "format": "cia",
-          "size": 2253760,
-          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia"
         }
       ]
     },
@@ -5097,23 +5103,23 @@
         "remote-debugging"
       ],
       "release": {
-        "tag_name": "v0.2.0",
-        "name": "rc3ds 0.2.0",
-        "published_at": "2026-12-08T17:33:17Z",
-        "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.2.0"
+        "tag_name": "v0.3.0",
+        "name": "rc3ds 0.3.0",
+        "published_at": "2026-12-11T20:57:24Z",
+        "html_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/tag/v0.3.0"
       },
       "assets": [
         {
           "name": "rc3ds-agent.cia",
           "format": "cia",
-          "size": 267200,
-          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-agent.cia"
+          "size": 410560,
+          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.3.0/rc3ds-agent.cia"
         },
         {
           "name": "rc3ds-probe-demo.cia",
           "format": "cia",
-          "size": 250816,
-          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.2.0/rc3ds-probe-demo.cia"
+          "size": 259008,
+          "download_url": "https://github.com/SergioDeIscarValera/3ds-remote-controller/releases/download/v0.3.0/rc3ds-probe-demo.cia"
         }
       ]
     },
@@ -5612,6 +5618,41 @@
       ]
     },
     {
+      "slug": "larm504-sdlpop-3ds",
+      "name": "SDLPoP-3DS",
+      "owner": "larm504",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/196240934?v=4",
+      "description": "A native Nintendo 3DS homebrew port of SDLPoP (Prince of Persia)",
+      "html_url": "https://github.com/larm504/SDLPoP-3DS",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "c",
+        "devkitpro",
+        "game",
+        "homebrew",
+        "nintendo-3ds",
+        "port",
+        "prince-of-persia",
+        "sdl",
+        "sdlpop"
+      ],
+      "release": {
+        "tag_name": "v1.1",
+        "name": "v1.1 - Mouse cursor fix",
+        "published_at": "2026-08-19T20:50:22Z",
+        "html_url": "https://github.com/larm504/SDLPoP-3DS/releases/tag/v1.1"
+      },
+      "assets": [
+        {
+          "name": "prince.cia",
+          "format": "cia",
+          "size": 1340352,
+          "download_url": "https://github.com/larm504/SDLPoP-3DS/releases/download/v1.1/prince.cia"
+        }
+      ]
+    },
+    {
       "slug": "lumarigames-jump-food",
       "name": "JUMP-FOOD",
       "owner": "LuMariGames",
@@ -5777,17 +5818,23 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "v0.2.0",
-        "name": "v0.2.0",
-        "published_at": "2026-12-10T01:12:27Z",
-        "html_url": "https://github.com/oliverdoesshid/browser3ds/releases/tag/v0.2.0"
+        "tag_name": "v0.3.0",
+        "name": "Browser 3DS v0.3.0",
+        "published_at": "2026-12-11T18:50:34Z",
+        "html_url": "https://github.com/oliverdoesshid/browser3ds/releases/tag/v0.3.0"
       },
       "assets": [
         {
+          "name": "browser3ds.3dsx",
+          "format": "3dsx",
+          "size": 1403172,
+          "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.3.0/browser3ds.3dsx"
+        },
+        {
           "name": "browser3ds.cia",
           "format": "cia",
-          "size": 690112,
-          "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.2.0/browser3ds.cia"
+          "size": 1109440,
+          "download_url": "https://github.com/oliverdoesshid/browser3ds/releases/download/v0.3.0/browser3ds.cia"
         }
       ]
     },
@@ -6962,41 +7009,6 @@
       ]
     },
     {
-      "slug": "larm504-sdlpop-3ds",
-      "name": "SDLPoP-3DS",
-      "owner": "larm504",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/196240934?v=4",
-      "description": "A native Nintendo 3DS homebrew port of SDLPoP (Prince of Persia)",
-      "html_url": "https://github.com/larm504/SDLPoP-3DS",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "c",
-        "devkitpro",
-        "game",
-        "homebrew",
-        "nintendo-3ds",
-        "port",
-        "prince-of-persia",
-        "sdl",
-        "sdlpop"
-      ],
-      "release": {
-        "tag_name": "v1.1",
-        "name": "v1.1 - Mouse cursor fix",
-        "published_at": "2026-08-19T20:50:22Z",
-        "html_url": "https://github.com/larm504/SDLPoP-3DS/releases/tag/v1.1"
-      },
-      "assets": [
-        {
-          "name": "prince.cia",
-          "format": "cia",
-          "size": 1340352,
-          "download_url": "https://github.com/larm504/SDLPoP-3DS/releases/download/v1.1/prince.cia"
-        }
-      ]
-    },
-    {
       "slug": "lhansen-dev-rom-io",
       "name": "rom-io",
       "owner": "lhansen-dev",
@@ -7130,13 +7142,14 @@
       "name": "3ds-ai-agent-tool",
       "owner": "mgeuddlyii",
       "owner_avatar": "https://avatars.githubusercontent.com/u/188461223?v=4",
-      "description": "AI agent for New 3DS: chat, voice input, and on-device actions behind an approval gate. Plain C. Beta v0.99.10",
+      "description": "AI agent for New 3DS: chat, voice input, and on-device actions behind an approval gate. Plain C. Beta v0.99.11",
       "html_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool",
       "stars": 0,
       "topics": [
         "3ds",
         "ai",
         "c",
+        "chatgpt",
         "chinese",
         "deepseek",
         "devkitpro",
@@ -7145,7 +7158,8 @@
         "libctru",
         "llm",
         "nintendo-3ds",
-        "offline"
+        "offline",
+        "openai"
       ],
       "release": {
         "tag_name": "v0.99.11",

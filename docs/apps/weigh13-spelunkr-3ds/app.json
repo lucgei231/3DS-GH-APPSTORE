@@ -16,23 +16,23 @@
     "spelunkr"
   ],
   "release": {
-    "tag_name": "v1.2.0",
-    "name": "SPELUNKR for 3DS v1.2",
-    "published_at": "2026-12-08T17:47:46Z",
-    "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.0"
+    "tag_name": "v1.2.1",
+    "name": "SPELUNKR for 3DS v1.2.1",
+    "published_at": "2026-12-11T21:14:03Z",
+    "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.1"
   },
   "assets": [
     {
       "name": "spelunkr3ds.3dsx",
       "format": "3dsx",
-      "size": 2861264,
-      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.0/spelunkr3ds.3dsx"
+      "size": 2864012,
+      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.1/spelunkr3ds.3dsx"
     },
     {
       "name": "spelunkr3ds.cia",
       "format": "cia",
       "size": 2241472,
-      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.0/spelunkr3ds.cia"
+      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.1/spelunkr3ds.cia"
     }
   ]
 }
