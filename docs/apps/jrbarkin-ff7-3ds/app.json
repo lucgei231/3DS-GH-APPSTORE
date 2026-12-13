@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
   "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
   "html_url": "https://github.com/jrbarkin/ff7-3ds",
-  "stars": 0,
+  "stars": 1,
   "topics": [
     "3ds-homebrew",
     "citro3d",
@@ -20,23 +20,23 @@
     "port"
   ],
   "release": {
-    "tag_name": "v0.1.0-alpha.3",
-    "name": "v0.1.0-alpha.3 First hardware fixes",
-    "published_at": "2026-12-07T08:58:22Z",
-    "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.3"
+    "tag_name": "v0.1.0-alpha.4",
+    "name": "v0.1.0-alpha.4 Full speed and 3D battles",
+    "published_at": "2026-12-13T09:28:54Z",
+    "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.4"
   },
   "assets": [
     {
       "name": "ff7-3ds.3dsx",
       "format": "3dsx",
-      "size": 5615784,
-      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.3dsx"
+      "size": 5644816,
+      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.3dsx"
     },
     {
       "name": "ff7-3ds.cia",
       "format": "cia",
-      "size": 3686848,
-      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.cia"
+      "size": 3708352,
+      "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.cia"
     }
   ]
 }

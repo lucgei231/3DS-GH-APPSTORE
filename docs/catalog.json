@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T13:37:24Z",
+  "generated_at": "2026-12-13T11:34:02Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -47,7 +47,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3152,
+      "stars": 3153,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -86,7 +86,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1361,
+      "stars": 1362,
       "topics": [
         "3ds",
         "cpp",
@@ -122,7 +122,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/7305572?v=4",
       "description": "A theme and boot splash manager for the Nintendo 3DS console",
       "html_url": "https://github.com/astronautlevel2/Anemone3DS",
-      "stars": 1189,
+      "stars": 1190,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 301,
+      "stars": 305,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -556,7 +556,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 159,
+      "stars": 161,
       "topics": [
         "3ds",
         "devkitpro",
@@ -728,6 +728,43 @@
       ]
     },
     {
+      "slug": "piracyiskey-3ds-alarm-clock",
+      "name": "3DS-Alarm-Clock",
+      "owner": "piracyiskey",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
+      "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
+      "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
+      "stars": 139,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "alarm-clock",
+        "stopwatch-timer",
+        "timer-clock",
+        "worldclock"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "PocketClock - v1.0.0",
+        "published_at": "2026-10-02T12:36:02Z",
+        "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "PocketClock.3dsx",
+          "format": "3dsx",
+          "size": 5586000,
+          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.3dsx"
+        },
+        {
+          "name": "PocketClock.cia",
+          "format": "cia",
+          "size": 4842432,
+          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.cia"
+        }
+      ]
+    },
+    {
       "slug": "2003scape-rsc-c",
       "name": "rsc-c",
       "owner": "2003scape",
@@ -766,43 +803,6 @@
           "format": "cia",
           "size": 2520000,
           "download_url": "https://github.com/2003scape/rsc-c/releases/download/mudclient177-rev1/mudclient177.cia"
-        }
-      ]
-    },
-    {
-      "slug": "piracyiskey-3ds-alarm-clock",
-      "name": "3DS-Alarm-Clock",
-      "owner": "piracyiskey",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
-      "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
-      "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 138,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "alarm-clock",
-        "stopwatch-timer",
-        "timer-clock",
-        "worldclock"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "PocketClock - v1.0.0",
-        "published_at": "2026-10-02T12:36:02Z",
-        "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "PocketClock.3dsx",
-          "format": "3dsx",
-          "size": 5586000,
-          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.3dsx"
-        },
-        {
-          "name": "PocketClock.cia",
-          "format": "cia",
-          "size": 4842432,
-          "download_url": "https://github.com/piracyiskey/3DS-Alarm-Clock/releases/download/v1.0.0/PocketClock.cia"
         }
       ]
     },
@@ -1127,7 +1127,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
       "description": "repo for a cool music player that i made!",
       "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
-      "stars": 70,
+      "stars": 71,
       "topics": [
         "2ds",
         "3ds",
@@ -1250,23 +1250,23 @@
         "plugin"
       ],
       "release": {
-        "tag_name": "v1.1.4",
-        "name": "3DS Link 1.1.4",
-        "published_at": "2026-11-22T13:57:43Z",
-        "html_url": "https://github.com/gionko/3DS-Link/releases/tag/v1.1.4"
+        "tag_name": "v1.1.5",
+        "name": "3DS Link 1.1.5",
+        "published_at": "2026-12-13T08:11:05Z",
+        "html_url": "https://github.com/gionko/3DS-Link/releases/tag/v1.1.5"
       },
       "assets": [
         {
           "name": "3DSLink.3dsx",
           "format": "3dsx",
-          "size": 4205744,
-          "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.3dsx"
+          "size": 4430884,
+          "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.5/3DSLink.3dsx"
         },
         {
           "name": "3DSLink.cia",
           "format": "cia",
-          "size": 2915264,
-          "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.cia"
+          "size": 3124672,
+          "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.5/3DSLink.cia"
         }
       ]
     },
@@ -1497,42 +1497,13 @@
       ]
     },
     {
-      "slug": "hax0kartik-s3sh",
-      "name": "S3SH",
-      "owner": "hax0kartik",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
-      "description": "SSH client for 3ds",
-      "html_url": "https://github.com/hax0kartik/S3SH",
-      "stars": 43,
-      "topics": [
-        "3ds",
-        "libssh2",
-        "ssh",
-        "ssh-client"
-      ],
-      "release": {
-        "tag_name": "v1.0",
-        "name": "S3SH-v1.0",
-        "published_at": "2019-06-14T13:07:56Z",
-        "html_url": "https://github.com/hax0kartik/S3SH/releases/tag/v1.0"
-      },
-      "assets": [
-        {
-          "name": "ssh.3dsx",
-          "format": "3dsx",
-          "size": 602232,
-          "download_url": "https://github.com/hax0kartik/S3SH/releases/download/v1.0/ssh.3dsx"
-        }
-      ]
-    },
-    {
       "slug": "patausx-descry",
       "name": "descry",
       "owner": "patausx",
       "owner_avatar": "https://avatars.githubusercontent.com/u/95235529?v=4",
       "description": "a music tracker and live instrument for new nintendo 3ds. synthesize, sample, sequence and perform.",
       "html_url": "https://github.com/patausx/descry",
-      "stars": 43,
+      "stars": 44,
       "topics": [
         "3ds",
         "chiptune",
@@ -1563,6 +1534,35 @@
           "format": "cia",
           "size": 566208,
           "download_url": "https://github.com/patausx/descry/releases/download/v1.0.7/descry.cia"
+        }
+      ]
+    },
+    {
+      "slug": "hax0kartik-s3sh",
+      "name": "S3SH",
+      "owner": "hax0kartik",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
+      "description": "SSH client for 3ds",
+      "html_url": "https://github.com/hax0kartik/S3SH",
+      "stars": 43,
+      "topics": [
+        "3ds",
+        "libssh2",
+        "ssh",
+        "ssh-client"
+      ],
+      "release": {
+        "tag_name": "v1.0",
+        "name": "S3SH-v1.0",
+        "published_at": "2019-06-14T13:07:56Z",
+        "html_url": "https://github.com/hax0kartik/S3SH/releases/tag/v1.0"
+      },
+      "assets": [
+        {
+          "name": "ssh.3dsx",
+          "format": "3dsx",
+          "size": 602232,
+          "download_url": "https://github.com/hax0kartik/S3SH/releases/download/v1.0/ssh.3dsx"
         }
       ]
     },
@@ -2404,6 +2404,41 @@
       ]
     },
     {
+      "slug": "zzcx88-neo3ds",
+      "name": "neo3ds",
+      "owner": "zzcx88",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28297467?v=4",
+      "description": "NeoGeo (Neo Geo) emulator for Nintendo 3DS: converts MAME romsets to installable CIAs, full speed on Old 3DS",
+      "html_url": "https://github.com/zzcx88/neo3ds",
+      "stars": 17,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "cia",
+        "emulator",
+        "homebrew",
+        "mame",
+        "neo-geo",
+        "neogeo",
+        "nintendo-3ds",
+        "snk"
+      ],
+      "release": {
+        "tag_name": "v1.5.0",
+        "name": "neo3ds 1.5.0",
+        "published_at": "2026-11-06T14:06:35Z",
+        "html_url": "https://github.com/zzcx88/neo3ds/releases/tag/v1.5.0"
+      },
+      "assets": [
+        {
+          "name": "neo3ds-launcher.cia",
+          "format": "cia",
+          "size": 455616,
+          "download_url": "https://github.com/zzcx88/neo3ds/releases/download/v1.5.0/neo3ds-launcher.cia"
+        }
+      ]
+    },
+    {
       "slug": "thatsammyy-minecraft-story-mode-3ds-edition",
       "name": "Minecraft-Story-Mode-3DS-Edition",
       "owner": "thatsammyy",
@@ -2462,37 +2497,41 @@
       ]
     },
     {
-      "slug": "zzcx88-neo3ds",
-      "name": "neo3ds",
-      "owner": "zzcx88",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/28297467?v=4",
-      "description": "NeoGeo (Neo Geo) emulator for Nintendo 3DS: converts MAME romsets to installable CIAs, full speed on Old 3DS",
-      "html_url": "https://github.com/zzcx88/neo3ds",
+      "slug": "themezernx-themezer-3ds",
+      "name": "Themezer-3DS",
+      "owner": "ThemezerNX",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
+      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
+      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
       "stars": 16,
       "topics": [
         "3ds",
         "3ds-homebrew",
-        "cia",
-        "emulator",
-        "homebrew",
-        "mame",
-        "neo-geo",
-        "neogeo",
+        "badges",
+        "luma3ds",
+        "nintendo",
         "nintendo-3ds",
-        "snk"
+        "splashscreen",
+        "themes"
       ],
       "release": {
-        "tag_name": "v1.5.0",
-        "name": "neo3ds 1.5.0",
-        "published_at": "2026-11-06T14:06:35Z",
-        "html_url": "https://github.com/zzcx88/neo3ds/releases/tag/v1.5.0"
+        "tag_name": "v1.4.0",
+        "name": "v1.4.0",
+        "published_at": "2026-12-02T17:22:12Z",
+        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
       },
       "assets": [
         {
-          "name": "neo3ds-launcher.cia",
+          "name": "themezer-3ds.3dsx",
+          "format": "3dsx",
+          "size": 4614400,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
+        },
+        {
+          "name": "themezer-3ds.cia",
           "format": "cia",
-          "size": 455616,
-          "download_url": "https://github.com/zzcx88/neo3ds/releases/download/v1.5.0/neo3ds-launcher.cia"
+          "size": 4076480,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
         }
       ]
     },
@@ -2530,45 +2569,6 @@
           "format": "cia",
           "size": 5119424,
           "download_url": "https://github.com/leonzordhue/N64-3DS-Ports/releases/download/mischief-makers-v0.6/MischiefMakers3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "themezernx-themezer-3ds",
-      "name": "Themezer-3DS",
-      "owner": "ThemezerNX",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
-      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
-      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
-      "stars": 15,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "badges",
-        "luma3ds",
-        "nintendo",
-        "nintendo-3ds",
-        "splashscreen",
-        "themes"
-      ],
-      "release": {
-        "tag_name": "v1.4.0",
-        "name": "v1.4.0",
-        "published_at": "2026-12-02T17:22:12Z",
-        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
-      },
-      "assets": [
-        {
-          "name": "themezer-3ds.3dsx",
-          "format": "3dsx",
-          "size": 4614400,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
-        },
-        {
-          "name": "themezer-3ds.cia",
-          "format": "cia",
-          "size": 4076480,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
         }
       ]
     },
@@ -2847,6 +2847,45 @@
           "format": "cia",
           "size": 1332160,
           "download_url": "https://github.com/p0mpurin/Rune3DS/releases/download/v1.5.45/Rune3DS.cia"
+        }
+      ]
+    },
+    {
+      "slug": "jorgechavezxyz-roadtrip",
+      "name": "RoadTrip",
+      "owner": "jorgechavezxyz",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
+      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
+      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
+      "stars": 9,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "c",
+        "games",
+        "homebrew",
+        "nintendo-3ds",
+        "psp",
+        "psp-homebrew"
+      ],
+      "release": {
+        "tag_name": "v0.12.3",
+        "name": "Roadtrip v0.12.3",
+        "published_at": "2026-12-13T04:22:23Z",
+        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.12.3"
+      },
+      "assets": [
+        {
+          "name": "Roadtrip.3dsx",
+          "format": "3dsx",
+          "size": 5781780,
+          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.12.3/Roadtrip.3dsx"
+        },
+        {
+          "name": "Roadtrip.cia",
+          "format": "cia",
+          "size": 4289984,
+          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.12.3/Roadtrip.cia"
         }
       ]
     },
@@ -3436,45 +3475,6 @@
           "format": "cia",
           "size": 263616,
           "download_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers/releases/download/v0.0.1/FreakyBigFootServers.cia"
-        }
-      ]
-    },
-    {
-      "slug": "jorgechavezxyz-roadtrip",
-      "name": "RoadTrip",
-      "owner": "jorgechavezxyz",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
-      "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
-      "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
-      "stars": 6,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "c",
-        "games",
-        "homebrew",
-        "nintendo-3ds",
-        "psp",
-        "psp-homebrew"
-      ],
-      "release": {
-        "tag_name": "v0.11.1",
-        "name": "Roadtrip v0.11.1",
-        "published_at": "2026-12-12T12:19:13Z",
-        "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.11.1"
-      },
-      "assets": [
-        {
-          "name": "Roadtrip.3dsx",
-          "format": "3dsx",
-          "size": 5670916,
-          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.3dsx"
-        },
-        {
-          "name": "Roadtrip.cia",
-          "format": "cia",
-          "size": 4209600,
-          "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.cia"
         }
       ]
     },
@@ -4514,6 +4514,46 @@
       ]
     },
     {
+      "slug": "soka575-wawa-wawictrl",
+      "name": "WAWIctrl",
+      "owner": "soka575-wawa",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
+      "description": "Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.",
+      "html_url": "https://github.com/soka575-wawa/WAWIctrl",
+      "stars": 3,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "android",
+        "controller",
+        "homebrew",
+        "kotlin",
+        "nintendo-3ds",
+        "shizuku",
+        "udp"
+      ],
+      "release": {
+        "tag_name": "v1.1",
+        "name": "WAWIctrl v1.1",
+        "published_at": "2026-12-13T09:56:17Z",
+        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/v1.1"
+      },
+      "assets": [
+        {
+          "name": "WAWIctrl.3dsx",
+          "format": "3dsx",
+          "size": 223704,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.3dsx"
+        },
+        {
+          "name": "WAWIctrl.cia",
+          "format": "cia",
+          "size": 759744,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.cia"
+        }
+      ]
+    },
+    {
       "slug": "zachary-rude-cia-installer",
       "name": "CIA-Installer",
       "owner": "Zachary-Rude",
@@ -5073,6 +5113,41 @@
       ]
     },
     {
+      "slug": "ronokopl-themora-3ds",
+      "name": "Themora-3DS",
+      "owner": "ronokopl",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+      "description": "Themora - theme downloader for 3DS: themes, splashes and badges from Themezer and Theme Plaza, for Anemone3DS",
+      "html_url": "https://github.com/ronokopl/Themora-3DS",
+      "stars": 2,
+      "topics": [
+        "3ds-homebrew",
+        "anemone3ds",
+        "nintendo-3ds",
+        "themes"
+      ],
+      "release": {
+        "tag_name": "v2.5.1",
+        "name": "Themora 2.5.1",
+        "published_at": "2026-12-13T00:20:59Z",
+        "html_url": "https://github.com/ronokopl/Themora-3DS/releases/tag/v2.5.1"
+      },
+      "assets": [
+        {
+          "name": "Themora.3dsx",
+          "format": "3dsx",
+          "size": 2202756,
+          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.3dsx"
+        },
+        {
+          "name": "Themora.cia",
+          "format": "cia",
+          "size": 1967040,
+          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.cia"
+        }
+      ]
+    },
+    {
       "slug": "sergiodeiscarvalera-3ds-remote-controller",
       "name": "3ds-remote-controller",
       "owner": "SergioDeIscarValera",
@@ -5547,6 +5622,48 @@
       ]
     },
     {
+      "slug": "jrbarkin-ff7-3ds",
+      "name": "ff7-3ds",
+      "owner": "jrbarkin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
+      "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
+      "html_url": "https://github.com/jrbarkin/ff7-3ds",
+      "stars": 1,
+      "topics": [
+        "3ds-homebrew",
+        "citro3d",
+        "decompilation",
+        "devkitpro",
+        "ff7",
+        "final-fantasy-vii",
+        "gpl-3",
+        "homebrew",
+        "libctru",
+        "nintendo-3ds",
+        "port"
+      ],
+      "release": {
+        "tag_name": "v0.1.0-alpha.4",
+        "name": "v0.1.0-alpha.4 Full speed and 3D battles",
+        "published_at": "2026-12-13T09:28:54Z",
+        "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.4"
+      },
+      "assets": [
+        {
+          "name": "ff7-3ds.3dsx",
+          "format": "3dsx",
+          "size": 5644816,
+          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.3dsx"
+        },
+        {
+          "name": "ff7-3ds.cia",
+          "format": "cia",
+          "size": 3708352,
+          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "kellermartins-3ds-screenshot-viewer",
       "name": "3ds-screenshot-viewer",
       "owner": "KellerMartins",
@@ -5577,6 +5694,43 @@
           "format": "cia",
           "size": 611264,
           "download_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/download/v0.0.0/ScreenshotViewer_dark.cia"
+        }
+      ]
+    },
+    {
+      "slug": "lafiabrew-3ds_pokedash",
+      "name": "3ds_pokedash",
+      "owner": "lafiabrew",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
+      "description": "PokeDash — PKHaX Gen 3-7 & ROM-Hack Surgical Pokemon Save Editor + Type/Shiny/EV Companion for 3DS",
+      "html_url": "https://github.com/lafiabrew/3ds_pokedash",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "pkhex",
+        "pokemon",
+        "romhack",
+        "save-editor"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "3ds_pokedash v1.0.0 (3DS .cia + .3dsx)",
+        "published_at": "2026-11-02T20:16:35Z",
+        "html_url": "https://github.com/lafiabrew/3ds_pokedash/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "3ds_pokedash.3dsx",
+          "format": "3dsx",
+          "size": 171664,
+          "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.3dsx"
+        },
+        {
+          "name": "3ds_pokedash.cia",
+          "format": "cia",
+          "size": 197056,
+          "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.cia"
         }
       ]
     },
@@ -5800,6 +5954,39 @@
           "format": "cia",
           "size": 34948032,
           "download_url": "https://github.com/Memetrix/telegram-3ds/releases/download/v0.1.0/Telegram-3DS.cia"
+        }
+      ]
+    },
+    {
+      "slug": "nathaliafab-book-bridge-3ds",
+      "name": "book-bridge-3ds",
+      "owner": "nathaliafab",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/74332487?v=4",
+      "description": "Send books & progress between a Kindle (KOReader + ZenFM) and your 3DS",
+      "html_url": "https://github.com/nathaliafab/book-bridge-3ds",
+      "stars": 1,
+      "topics": [
+        "3ds-homebrew",
+        "kindle-jailbreak"
+      ],
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "v1.0.1",
+        "published_at": "2026-12-12T20:34:23Z",
+        "html_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/tag/v1.0.1"
+      },
+      "assets": [
+        {
+          "name": "bookbridge.3dsx",
+          "format": "3dsx",
+          "size": 1727396,
+          "download_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/download/v1.0.1/bookbridge.3dsx"
+        },
+        {
+          "name": "bookbridge.cia",
+          "format": "cia",
+          "size": 1062336,
+          "download_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/download/v1.0.1/bookbridge.cia"
         }
       ]
     },
@@ -6601,48 +6788,6 @@
       ]
     },
     {
-      "slug": "jrbarkin-ff7-3ds",
-      "name": "ff7-3ds",
-      "owner": "jrbarkin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
-      "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
-      "html_url": "https://github.com/jrbarkin/ff7-3ds",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "citro3d",
-        "decompilation",
-        "devkitpro",
-        "ff7",
-        "final-fantasy-vii",
-        "gpl-3",
-        "homebrew",
-        "libctru",
-        "nintendo-3ds",
-        "port"
-      ],
-      "release": {
-        "tag_name": "v0.1.0-alpha.3",
-        "name": "v0.1.0-alpha.3 First hardware fixes",
-        "published_at": "2026-12-07T08:58:22Z",
-        "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.3"
-      },
-      "assets": [
-        {
-          "name": "ff7-3ds.3dsx",
-          "format": "3dsx",
-          "size": 5615784,
-          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.3dsx"
-        },
-        {
-          "name": "ff7-3ds.cia",
-          "format": "cia",
-          "size": 3686848,
-          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.3/ff7-3ds.cia"
-        }
-      ]
-    },
-    {
       "slug": "k0rg-06-ca-ytm-3ds",
       "name": "ytm-3ds",
       "owner": "K0RG-06-CA",
@@ -6894,43 +7039,6 @@
           "format": "cia",
           "size": 282560,
           "download_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lafiabrew-3ds_pokedash",
-      "name": "3ds_pokedash",
-      "owner": "lafiabrew",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
-      "description": "PokeDash — PKHaX Gen 3-7 & ROM-Hack Surgical Pokemon Save Editor + Type/Shiny/EV Companion for 3DS",
-      "html_url": "https://github.com/lafiabrew/3ds_pokedash",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "pkhex",
-        "pokemon",
-        "romhack",
-        "save-editor"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3ds_pokedash v1.0.0 (3DS .cia + .3dsx)",
-        "published_at": "2026-11-02T20:16:35Z",
-        "html_url": "https://github.com/lafiabrew/3ds_pokedash/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3ds_pokedash.3dsx",
-          "format": "3dsx",
-          "size": 171664,
-          "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.3dsx"
-        },
-        {
-          "name": "3ds_pokedash.cia",
-          "format": "cia",
-          "size": 197056,
-          "download_url": "https://github.com/lafiabrew/3ds_pokedash/releases/download/v1.0.0/3ds_pokedash.cia"
         }
       ]
     },
@@ -7340,39 +7448,6 @@
       ]
     },
     {
-      "slug": "nathaliafab-book-bridge-3ds",
-      "name": "book-bridge-3ds",
-      "owner": "nathaliafab",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/74332487?v=4",
-      "description": "Send books & progress between a Kindle (KOReader + ZenFM) and your 3DS",
-      "html_url": "https://github.com/nathaliafab/book-bridge-3ds",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "kindle-jailbreak"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "v1.0.0",
-        "published_at": "2026-12-02T17:36:16Z",
-        "html_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "bookbridge.3dsx",
-          "format": "3dsx",
-          "size": 1132260,
-          "download_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/download/v1.0.0/bookbridge.3dsx"
-        },
-        {
-          "name": "bookbridge.cia",
-          "format": "cia",
-          "size": 853952,
-          "download_url": "https://github.com/nathaliafab/book-bridge-3ds/releases/download/v1.0.0/bookbridge.cia"
-        }
-      ]
-    },
-    {
       "slug": "ndvillalona-blip-sd-game-transfer",
       "name": "sd-game-transfer",
       "owner": "ndvillalona-blip",
@@ -7406,73 +7481,6 @@
           "format": "cia",
           "size": 278464,
           "download_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/download/v1.2.0/sd-game-transfer.cia"
-        }
-      ]
-    },
-    {
-      "slug": "nscabezon-3dsstream",
-      "name": "3DSStream",
-      "owner": "NSCabezon",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/563761?v=4",
-      "description": "Stream stereoscopic 3D video + audio to a New Nintendo 3DS (glasses-free). Hardware H.264 receiver CIA, Mac tools, spatial video support.",
-      "html_url": "https://github.com/NSCabezon/3DSStream",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "h264",
-        "libctru",
-        "nintendo-3ds",
-        "opus",
-        "spatial-video",
-        "stereoscopic-3d",
-        "video-streaming"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3D Streaming 1.0.0",
-        "published_at": "2026-10-14T15:42:09Z",
-        "html_url": "https://github.com/NSCabezon/3DSStream/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3DSStream.3dsx",
-          "format": "3dsx",
-          "size": 308108,
-          "download_url": "https://github.com/NSCabezon/3DSStream/releases/download/v1.0.0/3DSStream.3dsx"
-        },
-        {
-          "name": "3DSStream.cia",
-          "format": "cia",
-          "size": 396224,
-          "download_url": "https://github.com/NSCabezon/3DSStream/releases/download/v1.0.0/3DSStream.cia"
-        }
-      ]
-    },
-    {
-      "slug": "nuclearcodecat-3ds_show_touch_position",
-      "name": "3ds_show_touch_position",
-      "owner": "nuclearcodecat",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/96541955?v=4",
-      "description": "homebrew for the 3ds that displays the touchscreen's position",
-      "html_url": "https://github.com/nuclearcodecat/3ds_show_touch_position",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew"
-      ],
-      "release": {
-        "tag_name": "release",
-        "name": "release 1",
-        "published_at": "2024-05-14T16:35:40Z",
-        "html_url": "https://github.com/nuclearcodecat/3ds_show_touch_position/releases/tag/release"
-      },
-      "assets": [
-        {
-          "name": "3ds_libctru_show_touch_position.3dsx",
-          "format": "3dsx",
-          "size": 120724,
-          "download_url": "https://github.com/nuclearcodecat/3ds_show_touch_position/releases/download/release/3ds_libctru_show_touch_position.3dsx"
         }
       ]
     }

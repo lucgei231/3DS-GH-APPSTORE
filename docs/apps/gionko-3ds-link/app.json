@@ -17,23 +17,23 @@
     "plugin"
   ],
   "release": {
-    "tag_name": "v1.1.4",
-    "name": "3DS Link 1.1.4",
-    "published_at": "2026-11-22T13:57:43Z",
-    "html_url": "https://github.com/gionko/3DS-Link/releases/tag/v1.1.4"
+    "tag_name": "v1.1.5",
+    "name": "3DS Link 1.1.5",
+    "published_at": "2026-12-13T08:11:05Z",
+    "html_url": "https://github.com/gionko/3DS-Link/releases/tag/v1.1.5"
   },
   "assets": [
     {
       "name": "3DSLink.3dsx",
       "format": "3dsx",
-      "size": 4205744,
-      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.3dsx"
+      "size": 4430884,
+      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.5/3DSLink.3dsx"
     },
     {
       "name": "3DSLink.cia",
       "format": "cia",
-      "size": 2915264,
-      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.4/3DSLink.cia"
+      "size": 3124672,
+      "download_url": "https://github.com/gionko/3DS-Link/releases/download/v1.1.5/3DSLink.cia"
     }
   ]
 }

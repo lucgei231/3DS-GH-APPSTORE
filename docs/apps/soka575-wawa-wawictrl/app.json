@@ -1,0 +1,40 @@
+{
+  "slug": "soka575-wawa-wawictrl",
+  "name": "WAWIctrl",
+  "owner": "soka575-wawa",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
+  "description": "Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.",
+  "html_url": "https://github.com/soka575-wawa/WAWIctrl",
+  "stars": 3,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "android",
+    "controller",
+    "homebrew",
+    "kotlin",
+    "nintendo-3ds",
+    "shizuku",
+    "udp"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "WAWIctrl v1.1",
+    "published_at": "2026-12-13T09:56:17Z",
+    "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "WAWIctrl.3dsx",
+      "format": "3dsx",
+      "size": 223704,
+      "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.3dsx"
+    },
+    {
+      "name": "WAWIctrl.cia",
+      "format": "cia",
+      "size": 759744,
+      "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.cia"
+    }
+  ]
+}

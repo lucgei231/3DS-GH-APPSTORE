@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/140349740?v=4",
   "description": "Roadtrip: 18 offline homebrew games (arenas, board and card games) for the PSP and Nintendo 3DS, with bots, achievements and touch-screen support.",
   "html_url": "https://github.com/jorgechavezxyz/RoadTrip",
-  "stars": 6,
+  "stars": 9,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -17,23 +17,23 @@
     "psp-homebrew"
   ],
   "release": {
-    "tag_name": "v0.11.1",
-    "name": "Roadtrip v0.11.1",
-    "published_at": "2026-12-12T12:19:13Z",
-    "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.11.1"
+    "tag_name": "v0.12.3",
+    "name": "Roadtrip v0.12.3",
+    "published_at": "2026-12-13T04:22:23Z",
+    "html_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/tag/v0.12.3"
   },
   "assets": [
     {
       "name": "Roadtrip.3dsx",
       "format": "3dsx",
-      "size": 5670916,
-      "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.3dsx"
+      "size": 5781780,
+      "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.12.3/Roadtrip.3dsx"
     },
     {
       "name": "Roadtrip.cia",
       "format": "cia",
-      "size": 4209600,
-      "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.11.1/Roadtrip.cia"
+      "size": 4289984,
+      "download_url": "https://github.com/jorgechavezxyz/RoadTrip/releases/download/v0.12.3/Roadtrip.cia"
     }
   ]
 }

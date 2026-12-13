@@ -1,0 +1,35 @@
+{
+  "slug": "ronokopl-themora-3ds",
+  "name": "Themora-3DS",
+  "owner": "ronokopl",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+  "description": "Themora - theme downloader for 3DS: themes, splashes and badges from Themezer and Theme Plaza, for Anemone3DS",
+  "html_url": "https://github.com/ronokopl/Themora-3DS",
+  "stars": 2,
+  "topics": [
+    "3ds-homebrew",
+    "anemone3ds",
+    "nintendo-3ds",
+    "themes"
+  ],
+  "release": {
+    "tag_name": "v2.5.1",
+    "name": "Themora 2.5.1",
+    "published_at": "2026-12-13T00:20:59Z",
+    "html_url": "https://github.com/ronokopl/Themora-3DS/releases/tag/v2.5.1"
+  },
+  "assets": [
+    {
+      "name": "Themora.3dsx",
+      "format": "3dsx",
+      "size": 2202756,
+      "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.3dsx"
+    },
+    {
+      "name": "Themora.cia",
+      "format": "cia",
+      "size": 1967040,
+      "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.cia"
+    }
+  ]
+}
