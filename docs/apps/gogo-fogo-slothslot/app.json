@@ -1,0 +1,36 @@
+{
+  "slug": "gogo-fogo-slothslot",
+  "name": "SlothSlot",
+  "owner": "Gogo-Fogo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65122359?v=4",
+  "description": "SlothSlot: Autoboot cartridges. A Luma3DS HOME Menu patch for New 3DS: insert a cartridge at HOME and it starts",
+  "html_url": "https://github.com/Gogo-Fogo/SlothSlot",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "luma3ds",
+    "nintendo-3ds"
+  ],
+  "release": {
+    "tag_name": "v1.0.1",
+    "name": "SlothSlot: Autoboot cartridges 1.0.1",
+    "published_at": "2026-12-13T16:57:55Z",
+    "html_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/tag/v1.0.1"
+  },
+  "assets": [
+    {
+      "name": "SlothSlot.3dsx",
+      "format": "3dsx",
+      "size": 235344,
+      "download_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/download/v1.0.1/SlothSlot.3dsx"
+    },
+    {
+      "name": "SlothSlot.cia",
+      "format": "cia",
+      "size": 598976,
+      "download_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/download/v1.0.1/SlothSlot.cia"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T11:34:02Z",
+  "generated_at": "2026-12-14T12:20:47Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -47,7 +47,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3153,
+      "stars": 3154,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -86,7 +86,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1362,
+      "stars": 1363,
       "topics": [
         "3ds",
         "cpp",
@@ -122,7 +122,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/7305572?v=4",
       "description": "A theme and boot splash manager for the Nintendo 3DS console",
       "html_url": "https://github.com/astronautlevel2/Anemone3DS",
-      "stars": 1190,
+      "stars": 1191,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -156,7 +156,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
       "description": "Amiibo Emulation for 3ds",
       "html_url": "https://github.com/hax0kartik/wumiibo",
-      "stars": 504,
+      "stars": 505,
       "topics": [
         "3ds",
         "amiibo",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 305,
+      "stars": 306,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -411,7 +411,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 239,
+      "stars": 240,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -734,7 +734,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 139,
+      "stars": 140,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1879,6 +1879,48 @@
       ]
     },
     {
+      "slug": "njlent-tougelike-3ds-pub",
+      "name": "tougelike-3ds-pub",
+      "owner": "njlent",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/10400593?v=4",
+      "description": "Tougelike for Nintendo 3DS: a night racing roguelike on Japanese mountain roads. Downloads (CIA and 3DSX), changelog and screenshots.",
+      "html_url": "https://github.com/njlent/tougelike-3ds-pub",
+      "stars": 28,
+      "topics": [
+        "2ds",
+        "3ds",
+        "3ds-homebrew",
+        "3dsx",
+        "cia",
+        "drift",
+        "homebrew",
+        "nintendo-3ds",
+        "racing-game",
+        "roguelike",
+        "touge"
+      ],
+      "release": {
+        "tag_name": "v0.1.74",
+        "name": "Tougelike for Nintendo 3DS 00.01.74",
+        "published_at": "2026-11-30T20:58:27Z",
+        "html_url": "https://github.com/njlent/tougelike-3ds-pub/releases/tag/v0.1.74"
+      },
+      "assets": [
+        {
+          "name": "tougelike.3dsx",
+          "format": "3dsx",
+          "size": 52628516,
+          "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx"
+        },
+        {
+          "name": "tougelike.cia",
+          "format": "cia",
+          "size": 52777920,
+          "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia"
+        }
+      ]
+    },
+    {
       "slug": "kaykcaputo-whats3ds",
       "name": "Whats3DS",
       "owner": "KaykCaputo",
@@ -1930,48 +1972,6 @@
       ]
     },
     {
-      "slug": "njlent-tougelike-3ds-pub",
-      "name": "tougelike-3ds-pub",
-      "owner": "njlent",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/10400593?v=4",
-      "description": "Tougelike for Nintendo 3DS: a night racing roguelike on Japanese mountain roads. Downloads (CIA and 3DSX), changelog and screenshots.",
-      "html_url": "https://github.com/njlent/tougelike-3ds-pub",
-      "stars": 26,
-      "topics": [
-        "2ds",
-        "3ds",
-        "3ds-homebrew",
-        "3dsx",
-        "cia",
-        "drift",
-        "homebrew",
-        "nintendo-3ds",
-        "racing-game",
-        "roguelike",
-        "touge"
-      ],
-      "release": {
-        "tag_name": "v0.1.74",
-        "name": "Tougelike for Nintendo 3DS 00.01.74",
-        "published_at": "2026-11-30T20:58:27Z",
-        "html_url": "https://github.com/njlent/tougelike-3ds-pub/releases/tag/v0.1.74"
-      },
-      "assets": [
-        {
-          "name": "tougelike.3dsx",
-          "format": "3dsx",
-          "size": 52628516,
-          "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx"
-        },
-        {
-          "name": "tougelike.cia",
-          "format": "cia",
-          "size": 52777920,
-          "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia"
-        }
-      ]
-    },
-    {
       "slug": "brainphreak-clownsec-moflex-player",
       "name": "clownsec-moflex-player",
       "owner": "brainphreak",
@@ -1997,13 +1997,13 @@
         {
           "name": "clownsec_player.3dsx",
           "format": "3dsx",
-          "size": 7424760,
+          "size": 7441572,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
         },
         {
           "name": "clownsec_player.cia",
           "format": "cia",
-          "size": 6964160,
+          "size": 6976448,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
         }
       ]
@@ -2081,7 +2081,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
       "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
       "html_url": "https://github.com/LiamTrader43/TMN3DS",
-      "stars": 22,
+      "stars": 23,
       "topics": [
         "3ds-homebrew",
         "port",
@@ -2137,6 +2137,39 @@
           "format": "cia",
           "size": 2241472,
           "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.1/spelunkr3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "natsuneco-magic-draw",
+      "name": "magic-draw",
+      "owner": "natsuneco",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/135076690?v=4",
+      "description": "Super powerful drawing app for 3DS",
+      "html_url": "https://github.com/natsuneco/magic-draw",
+      "stars": 20,
+      "topics": [
+        "3ds",
+        "3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "v2.2.0",
+        "name": "v2.2.0",
+        "published_at": "2026-11-20T06:54:13Z",
+        "html_url": "https://github.com/natsuneco/magic-draw/releases/tag/v2.2.0"
+      },
+      "assets": [
+        {
+          "name": "magic-draw.3dsx",
+          "format": "3dsx",
+          "size": 554704,
+          "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.3dsx"
+        },
+        {
+          "name": "magic-draw.cia",
+          "format": "cia",
+          "size": 631744,
+          "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.cia"
         }
       ]
     },
@@ -2200,39 +2233,6 @@
           "format": "cia",
           "size": 1369024,
           "download_url": "https://github.com/TricksterGuy/bottomless-block-barrage/releases/download/v0.2.0/bottomless-block-barrage.cia"
-        }
-      ]
-    },
-    {
-      "slug": "natsuneco-magic-draw",
-      "name": "magic-draw",
-      "owner": "natsuneco",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/135076690?v=4",
-      "description": "Super powerful drawing app for 3DS",
-      "html_url": "https://github.com/natsuneco/magic-draw",
-      "stars": 19,
-      "topics": [
-        "3ds",
-        "3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "v2.2.0",
-        "name": "v2.2.0",
-        "published_at": "2026-11-20T06:54:13Z",
-        "html_url": "https://github.com/natsuneco/magic-draw/releases/tag/v2.2.0"
-      },
-      "assets": [
-        {
-          "name": "magic-draw.3dsx",
-          "format": "3dsx",
-          "size": 554704,
-          "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.3dsx"
-        },
-        {
-          "name": "magic-draw.cia",
-          "format": "cia",
-          "size": 631744,
-          "download_url": "https://github.com/natsuneco/magic-draw/releases/download/v2.2.0/magic-draw.cia"
         }
       ]
     },
@@ -2404,6 +2404,45 @@
       ]
     },
     {
+      "slug": "themezernx-themezer-3ds",
+      "name": "Themezer-3DS",
+      "owner": "ThemezerNX",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
+      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
+      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
+      "stars": 17,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "badges",
+        "luma3ds",
+        "nintendo",
+        "nintendo-3ds",
+        "splashscreen",
+        "themes"
+      ],
+      "release": {
+        "tag_name": "v1.4.0",
+        "name": "v1.4.0",
+        "published_at": "2026-12-02T17:22:12Z",
+        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
+      },
+      "assets": [
+        {
+          "name": "themezer-3ds.3dsx",
+          "format": "3dsx",
+          "size": 4614400,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
+        },
+        {
+          "name": "themezer-3ds.cia",
+          "format": "cia",
+          "size": 4076480,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "zzcx88-neo3ds",
       "name": "neo3ds",
       "owner": "zzcx88",
@@ -2493,45 +2532,6 @@
           "format": "cia",
           "size": 1384518592,
           "download_url": "https://github.com/thatsammyy/Minecraft-Story-Mode-3DS-Edition/releases/download/1.0.0/Episode5.cia"
-        }
-      ]
-    },
-    {
-      "slug": "themezernx-themezer-3ds",
-      "name": "Themezer-3DS",
-      "owner": "ThemezerNX",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
-      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
-      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
-      "stars": 16,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "badges",
-        "luma3ds",
-        "nintendo",
-        "nintendo-3ds",
-        "splashscreen",
-        "themes"
-      ],
-      "release": {
-        "tag_name": "v1.4.0",
-        "name": "v1.4.0",
-        "published_at": "2026-12-02T17:22:12Z",
-        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.0"
-      },
-      "assets": [
-        {
-          "name": "themezer-3ds.3dsx",
-          "format": "3dsx",
-          "size": 4614400,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.3dsx"
-        },
-        {
-          "name": "themezer-3ds.cia",
-          "format": "cia",
-          "size": 4076480,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.0/themezer-3ds.cia"
         }
       ]
     },
@@ -4080,6 +4080,41 @@
       ]
     },
     {
+      "slug": "stereolab3d-stereolab",
+      "name": "StereoLab",
+      "owner": "StereoLab3D",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/368502061?v=4",
+      "description": "A stereoscopic photo editor, gallery and photo-sharing community for Nintendo 3DS.",
+      "html_url": "https://github.com/StereoLab3D/StereoLab",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "citro2d",
+        "citro3d",
+        "devkitpro",
+        "mpo",
+        "nintendo-3ds",
+        "photo-editing",
+        "photography",
+        "stereoscopic-3d"
+      ],
+      "release": {
+        "tag_name": "v1.6.0",
+        "name": "StereoLab 1.6.0",
+        "published_at": "2026-12-13T11:19:05Z",
+        "html_url": "https://github.com/StereoLab3D/StereoLab/releases/tag/v1.6.0"
+      },
+      "assets": [
+        {
+          "name": "StereoLab.3dsx",
+          "format": "3dsx",
+          "size": 17440536,
+          "download_url": "https://github.com/StereoLab3D/StereoLab/releases/download/v1.6.0/StereoLab.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "ts-dev-debug-v2-gbemu43ds",
       "name": "GBEMU43DS",
       "owner": "TS-DEV-DEBUG-V2",
@@ -4533,23 +4568,23 @@
         "udp"
       ],
       "release": {
-        "tag_name": "v1.1",
-        "name": "WAWIctrl v1.1",
-        "published_at": "2026-12-13T09:56:17Z",
-        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/v1.1"
+        "tag_name": "v1.2",
+        "name": "WAWIctrl v1.2",
+        "published_at": "2026-12-14T04:19:14Z",
+        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/v1.2"
       },
       "assets": [
         {
           "name": "WAWIctrl.3dsx",
           "format": "3dsx",
-          "size": 223704,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.3dsx"
+          "size": 238708,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.2/WAWIctrl.3dsx"
         },
         {
           "name": "WAWIctrl.cia",
           "format": "cia",
-          "size": 759744,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.1/WAWIctrl.cia"
+          "size": 767424,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.2/WAWIctrl.cia"
         }
       ]
     },
@@ -5522,6 +5557,42 @@
           "format": "cia",
           "size": 1059776,
           "download_url": "https://github.com/codescv/psx3ds/releases/download/v0.2.11/psx3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "gogo-fogo-slothslot",
+      "name": "SlothSlot",
+      "owner": "Gogo-Fogo",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65122359?v=4",
+      "description": "SlothSlot: Autoboot cartridges. A Luma3DS HOME Menu patch for New 3DS: insert a cartridge at HOME and it starts",
+      "html_url": "https://github.com/Gogo-Fogo/SlothSlot",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "luma3ds",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "SlothSlot: Autoboot cartridges 1.0.1",
+        "published_at": "2026-12-13T16:57:55Z",
+        "html_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/tag/v1.0.1"
+      },
+      "assets": [
+        {
+          "name": "SlothSlot.3dsx",
+          "format": "3dsx",
+          "size": 235344,
+          "download_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/download/v1.0.1/SlothSlot.3dsx"
+        },
+        {
+          "name": "SlothSlot.cia",
+          "format": "cia",
+          "size": 598976,
+          "download_url": "https://github.com/Gogo-Fogo/SlothSlot/releases/download/v1.0.1/SlothSlot.cia"
         }
       ]
     },
@@ -7413,74 +7484,6 @@
           "format": "cia",
           "size": 39896512,
           "download_url": "https://github.com/Miro-Ali-Akbar/3DSToPDF/releases/download/v0.1.30/3dsToPdf.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mist-eros-attempt-2-3ds-game",
-      "name": "Attempt-2-3ds-game",
-      "owner": "Mist-Eros",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/285421149?v=4",
-      "description": "Second attempt at my elemental tower defense game, this time natively for the 3DS",
-      "html_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "c",
-        "citro2d",
-        "devkitpro",
-        "homebrew",
-        "tower-defense"
-      ],
-      "release": {
-        "tag_name": "v0.7.0",
-        "name": "Elemental Defense v0.7.0 — 1000 rounds, no tower cap, one-screen cute UI",
-        "published_at": "2026-11-04T23:51:05Z",
-        "html_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game/releases/tag/v0.7.0"
-      },
-      "assets": [
-        {
-          "name": "ElementalDefense.3dsx",
-          "format": "3dsx",
-          "size": 6831800,
-          "download_url": "https://github.com/Mist-Eros/Attempt-2-3ds-game/releases/download/v0.7.0/ElementalDefense.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "ndvillalona-blip-sd-game-transfer",
-      "name": "sd-game-transfer",
-      "owner": "ndvillalona-blip",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/289183198?v=4",
-      "description": "SD Game Transfer - copia archivos y respalda partidas en la SD desde una Nintendo 2DS/3DS. Por frisk.",
-      "html_url": "https://github.com/ndvillalona-blip/sd-game-transfer",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "citro2d",
-        "homebrew",
-        "nintendo-2ds",
-        "nintendo-3ds",
-        "sd-card"
-      ],
-      "release": {
-        "tag_name": "v1.2.0",
-        "name": "SD Game Transfer 1.2.0 - con animaciones y CIA",
-        "published_at": "2026-11-15T22:17:24Z",
-        "html_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/tag/v1.2.0"
-      },
-      "assets": [
-        {
-          "name": "sd-game-transfer.3dsx",
-          "format": "3dsx",
-          "size": 202244,
-          "download_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/download/v1.2.0/sd-game-transfer.3dsx"
-        },
-        {
-          "name": "sd-game-transfer.cia",
-          "format": "cia",
-          "size": 278464,
-          "download_url": "https://github.com/ndvillalona-blip/sd-game-transfer/releases/download/v1.2.0/sd-game-transfer.cia"
         }
       ]
     }

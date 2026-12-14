@@ -1,0 +1,35 @@
+{
+  "slug": "stereolab3d-stereolab",
+  "name": "StereoLab",
+  "owner": "StereoLab3D",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/368502061?v=4",
+  "description": "A stereoscopic photo editor, gallery and photo-sharing community for Nintendo 3DS.",
+  "html_url": "https://github.com/StereoLab3D/StereoLab",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "citro2d",
+    "citro3d",
+    "devkitpro",
+    "mpo",
+    "nintendo-3ds",
+    "photo-editing",
+    "photography",
+    "stereoscopic-3d"
+  ],
+  "release": {
+    "tag_name": "v1.6.0",
+    "name": "StereoLab 1.6.0",
+    "published_at": "2026-12-13T11:19:05Z",
+    "html_url": "https://github.com/StereoLab3D/StereoLab/releases/tag/v1.6.0"
+  },
+  "assets": [
+    {
+      "name": "StereoLab.3dsx",
+      "format": "3dsx",
+      "size": 17440536,
+      "download_url": "https://github.com/StereoLab3D/StereoLab/releases/download/v1.6.0/StereoLab.3dsx"
+    }
+  ]
+}
