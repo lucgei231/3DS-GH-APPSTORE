@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
   "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
   "html_url": "https://github.com/ankushKun/3dsDL",
-  "stars": 306,
+  "stars": 305,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -15,23 +15,23 @@
     "qr-code"
   ],
   "release": {
-    "tag_name": "v0.10.0",
-    "name": "3dsDL v0.10.0",
-    "published_at": "2026-11-29T17:50:43Z",
-    "html_url": "https://github.com/ankushKun/3dsDL/releases/tag/v0.10.0"
+    "tag_name": "v0.10.1",
+    "name": "3dsDL v0.10.1",
+    "published_at": "2026-12-16T09:38:18Z",
+    "html_url": "https://github.com/ankushKun/3dsDL/releases/tag/v0.10.1"
   },
   "assets": [
     {
       "name": "3dsDL.3dsx",
       "format": "3dsx",
-      "size": 4154388,
-      "download_url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx"
+      "size": 4208880,
+      "download_url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.3dsx"
     },
     {
       "name": "3dsDL.cia",
       "format": "cia",
-      "size": 3097536,
-      "download_url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia"
+      "size": 3130304,
+      "download_url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.cia"
     }
   ]
 }

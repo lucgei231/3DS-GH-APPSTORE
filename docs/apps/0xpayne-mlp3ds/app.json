@@ -1,0 +1,56 @@
+{
+  "slug": "0xpayne-mlp3ds",
+  "name": "mlp3ds",
+  "owner": "0xPayne",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
+  "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+  "html_url": "https://github.com/0xPayne/mlp3ds",
+  "stars": 2,
+  "topics": [
+    "3ds-homebrew",
+    "autodiff",
+    "automatic-differentiation",
+    "backpropagation",
+    "c99",
+    "deep-learning",
+    "devkitpro",
+    "embedded",
+    "gesture-recognition",
+    "gyroscope",
+    "homebrew",
+    "inference",
+    "keras",
+    "machine-learning",
+    "mlp",
+    "neural-network",
+    "nintendo-3ds",
+    "on-device-training",
+    "pytorch"
+  ],
+  "release": {
+    "tag_name": "v0.5.0",
+    "name": "v0.5.0",
+    "published_at": "2026-12-16T01:36:32Z",
+    "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
+  },
+  "assets": [
+    {
+      "name": "mlp3ds-gesture.3dsx",
+      "format": "3dsx",
+      "size": 198952,
+      "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
+    },
+    {
+      "name": "mlp3ds-paddle.3dsx",
+      "format": "3dsx",
+      "size": 175644,
+      "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
+    },
+    {
+      "name": "mlp3ds.3dsx",
+      "format": "3dsx",
+      "size": 55542072,
+      "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
+    }
+  ]
+}

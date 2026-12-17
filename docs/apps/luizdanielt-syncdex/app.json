@@ -1,0 +1,31 @@
+{
+  "slug": "luizdanielt-syncdex",
+  "name": "Syncdex",
+  "owner": "luizdanielt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/57077538?v=4",
+  "description": "Homebrew de Nintendo 3DS que sincroniza o histórico de jogo com o celular via QR Code.",
+  "html_url": "https://github.com/luizdanielt/Syncdex",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "luma3ds",
+    "nintendo-3ds",
+    "play-history",
+    "qr-code"
+  ],
+  "release": {
+    "tag_name": "v15",
+    "name": "SyncDex v15",
+    "published_at": "2026-12-14T22:56:33Z",
+    "html_url": "https://github.com/luizdanielt/Syncdex/releases/tag/v15"
+  },
+  "assets": [
+    {
+      "name": "syncdex.cia",
+      "format": "cia",
+      "size": 434624,
+      "download_url": "https://github.com/luizdanielt/Syncdex/releases/download/v15/syncdex.cia"
+    }
+  ]
+}

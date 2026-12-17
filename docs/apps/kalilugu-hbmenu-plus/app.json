@@ -1,0 +1,34 @@
+{
+  "slug": "kalilugu-hbmenu-plus",
+  "name": "hbmenu-plus",
+  "owner": "KaliLugu",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/73293125?v=4",
+  "description": "A Rust rewrite of the Homebrew game launcher for the 3DS that adds theme support",
+  "html_url": "https://github.com/KaliLugu/hbmenu-plus",
+  "stars": 7,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "v1.1.0",
+    "published_at": "2026-12-01T08:42:37Z",
+    "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "boot.3dsx",
+      "format": "3dsx",
+      "size": 826248,
+      "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/boot.3dsx"
+    },
+    {
+      "name": "hbc-rs.3dsx",
+      "format": "3dsx",
+      "size": 826628,
+      "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/hbc-rs.3dsx"
+    }
+  ]
+}
