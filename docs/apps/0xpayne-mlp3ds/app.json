@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
   "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
   "html_url": "https://github.com/0xPayne/mlp3ds",
-  "stars": 2,
+  "stars": 3,
   "topics": [
     "3ds-homebrew",
     "autodiff",

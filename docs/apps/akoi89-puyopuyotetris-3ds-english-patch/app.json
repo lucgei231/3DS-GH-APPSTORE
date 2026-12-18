@@ -18,7 +18,8 @@
     "rom-hacking",
     "sega",
     "tetris",
-    "translation"
+    "translation",
+    "xdelta"
   ],
   "release": {
     "tag_name": "v1.0.0",

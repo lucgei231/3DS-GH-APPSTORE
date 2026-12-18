@@ -12,23 +12,17 @@
     "homebrew"
   ],
   "release": {
-    "tag_name": "v1.1.0",
-    "name": "v1.1.0",
-    "published_at": "2026-12-01T08:42:37Z",
-    "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.1.0"
+    "tag_name": "v1.2.0",
+    "name": "v1.2.0",
+    "published_at": "2026-12-17T16:46:57Z",
+    "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.0"
   },
   "assets": [
     {
       "name": "boot.3dsx",
       "format": "3dsx",
-      "size": 826248,
-      "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/boot.3dsx"
-    },
-    {
-      "name": "hbc-rs.3dsx",
-      "format": "3dsx",
-      "size": 826628,
-      "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/hbc-rs.3dsx"
+      "size": 924772,
+      "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.0/boot.3dsx"
     }
   ]
 }

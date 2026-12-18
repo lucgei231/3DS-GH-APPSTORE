@@ -1,0 +1,49 @@
+{
+  "slug": "akoi89-mhxx-english-fixup",
+  "name": "mhxx-english-fixup",
+  "owner": "Akoi89",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
+  "description": "Corrected build of klark231's English patch for Monster Hunter Double Cross (3DS), as xdelta patches for the official update",
+  "html_url": "https://github.com/Akoi89/mhxx-english-fixup",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "capcom",
+    "english-patch",
+    "fan-translation",
+    "localization",
+    "monster-hunter",
+    "monster-hunter-double-cross",
+    "monster-hunter-xx",
+    "nintendo-3ds",
+    "rom-hacking",
+    "translation",
+    "xdelta"
+  ],
+  "release": {
+    "tag_name": "fix-up-1",
+    "name": "fix-up 1",
+    "published_at": "2026-12-17T05:54:16Z",
+    "html_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/tag/fix-up-1"
+  },
+  "assets": [
+    {
+      "name": "MHXX_English_V3.1_fixup1_30fps.cia",
+      "format": "cia",
+      "size": 40252352,
+      "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_English_V3.1_fixup1_30fps.cia"
+    },
+    {
+      "name": "MHXX_English_V3.1_fixup1_60fps.cia",
+      "format": "cia",
+      "size": 40252352,
+      "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_English_V3.1_fixup1_60fps.cia"
+    },
+    {
+      "name": "MHXX_Item_Pack_Installer.3dsx",
+      "format": "3dsx",
+      "size": 531048,
+      "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_Item_Pack_Installer.3dsx"
+    }
+  ]
+}

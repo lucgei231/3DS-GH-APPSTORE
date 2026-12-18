@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T04:35:10Z",
+  "generated_at": "2026-12-18T03:52:20Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -47,7 +47,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3159,
+      "stars": 3162,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -86,7 +86,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1366,
+      "stars": 1367,
       "topics": [
         "3ds",
         "cpp",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 305,
+      "stars": 306,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -707,6 +707,36 @@
       ]
     },
     {
+      "slug": "2b-zipper-tricord",
+      "name": "TriCord",
+      "owner": "2b-zipper",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/119087427?v=4",
+      "description": "Discord client for Nintendo 3DS",
+      "html_url": "https://github.com/2b-zipper/TriCord",
+      "stars": 143,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "discord",
+        "discord-client",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v0.6.1",
+        "name": "v0.6.1",
+        "published_at": "2026-11-03T14:56:25Z",
+        "html_url": "https://github.com/2b-zipper/TriCord/releases/tag/v0.6.1"
+      },
+      "assets": [
+        {
+          "name": "TriCord.cia",
+          "format": "cia",
+          "size": 9388992,
+          "download_url": "https://github.com/2b-zipper/TriCord/releases/download/v0.6.1/TriCord.cia"
+        }
+      ]
+    },
+    {
       "slug": "ryuzaki-mrl-cthulhu",
       "name": "Cthulhu",
       "owner": "Ryuzaki-MrL",
@@ -731,36 +761,6 @@
           "format": "3dsx",
           "size": 234800,
           "download_url": "https://github.com/Ryuzaki-MrL/Cthulhu/releases/download/1.3.5/Cthulhu.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "2b-zipper-tricord",
-      "name": "TriCord",
-      "owner": "2b-zipper",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/119087427?v=4",
-      "description": "Discord client for Nintendo 3DS",
-      "html_url": "https://github.com/2b-zipper/TriCord",
-      "stars": 142,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "discord",
-        "discord-client",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v0.6.1",
-        "name": "v0.6.1",
-        "published_at": "2026-11-03T14:56:25Z",
-        "html_url": "https://github.com/2b-zipper/TriCord/releases/tag/v0.6.1"
-      },
-      "assets": [
-        {
-          "name": "TriCord.cia",
-          "format": "cia",
-          "size": 9388992,
-          "download_url": "https://github.com/2b-zipper/TriCord/releases/download/v0.6.1/TriCord.cia"
         }
       ]
     },
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 115,
+      "stars": 119,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -938,7 +938,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/147747767?v=4",
       "description": "Nintendo 3DS SSH client with on-screen pinyin IME, RSA auth, citro2d ANSI terminal, and a crab",
       "html_url": "https://github.com/Fishason/DSSH",
-      "stars": 113,
+      "stars": 114,
       "topics": [
         "3ds",
         "ansi-terminal",
@@ -1808,52 +1808,13 @@
       ]
     },
     {
-      "slug": "hax0kartik-mk7se",
-      "name": "Mk7se",
-      "owner": "hax0kartik",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
-      "description": "Edit your mk7 saves right from your 3ds!",
-      "html_url": "https://github.com/hax0kartik/Mk7se",
-      "stars": 31,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "mario-kart-7",
-        "mk7",
-        "mk7-save-editor",
-        "mk7se",
-        "save-editor"
-      ],
-      "release": {
-        "tag_name": "v2.1",
-        "name": "MK7SE v2.1",
-        "published_at": "2017-06-13T07:53:58Z",
-        "html_url": "https://github.com/hax0kartik/Mk7se/releases/tag/v2.1"
-      },
-      "assets": [
-        {
-          "name": "MK7SE.3dsx",
-          "format": "3dsx",
-          "size": 1371160,
-          "download_url": "https://github.com/hax0kartik/Mk7se/releases/download/v2.1/MK7SE.3dsx"
-        },
-        {
-          "name": "MK7SE.cia",
-          "format": "cia",
-          "size": 1421760,
-          "download_url": "https://github.com/hax0kartik/Mk7se/releases/download/v2.1/MK7SE.cia"
-        }
-      ]
-    },
-    {
       "slug": "kaykcaputo-whats3ds",
       "name": "Whats3DS",
       "owner": "KaykCaputo",
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 31,
+      "stars": 32,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1894,6 +1855,45 @@
           "format": "cia",
           "size": 45401024,
           "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.2/whats3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "hax0kartik-mk7se",
+      "name": "Mk7se",
+      "owner": "hax0kartik",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
+      "description": "Edit your mk7 saves right from your 3ds!",
+      "html_url": "https://github.com/hax0kartik/Mk7se",
+      "stars": 31,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "mario-kart-7",
+        "mk7",
+        "mk7-save-editor",
+        "mk7se",
+        "save-editor"
+      ],
+      "release": {
+        "tag_name": "v2.1",
+        "name": "MK7SE v2.1",
+        "published_at": "2017-06-13T07:53:58Z",
+        "html_url": "https://github.com/hax0kartik/Mk7se/releases/tag/v2.1"
+      },
+      "assets": [
+        {
+          "name": "MK7SE.3dsx",
+          "format": "3dsx",
+          "size": 1371160,
+          "download_url": "https://github.com/hax0kartik/Mk7se/releases/download/v2.1/MK7SE.3dsx"
+        },
+        {
+          "name": "MK7SE.cia",
+          "format": "cia",
+          "size": 1421760,
+          "download_url": "https://github.com/hax0kartik/Mk7se/releases/download/v2.1/MK7SE.cia"
         }
       ]
     },
@@ -2009,6 +2009,34 @@
       ]
     },
     {
+      "slug": "liamtrader43-tmn3ds",
+      "name": "TMN3DS",
+      "owner": "LiamTrader43",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
+      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
+      "html_url": "https://github.com/LiamTrader43/TMN3DS",
+      "stars": 25,
+      "topics": [
+        "3ds-homebrew",
+        "port",
+        "tmnt"
+      ],
+      "release": {
+        "tag_name": "v1.0.2",
+        "name": "TMN3DS 1.0.2",
+        "published_at": "2026-12-03T21:54:45Z",
+        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
+      },
+      "assets": [
+        {
+          "name": "TMN3DS.cia",
+          "format": "cia",
+          "size": 1348032,
+          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
+        }
+      ]
+    },
+    {
       "slug": "hax0kartik-wolf4sdl-3ds",
       "name": "wolf4sdl-3ds",
       "owner": "hax0kartik",
@@ -2040,34 +2068,6 @@
           "format": "3dsx",
           "size": 2352968,
           "download_url": "https://github.com/hax0kartik/wolf4sdl-3ds/releases/download/v1.0/wolf4sdl.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "liamtrader43-tmn3ds",
-      "name": "TMN3DS",
-      "owner": "LiamTrader43",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/146754564?v=4",
-      "description": "A port of Shredder''s Revenge to the Nintendo 3DS",
-      "html_url": "https://github.com/LiamTrader43/TMN3DS",
-      "stars": 24,
-      "topics": [
-        "3ds-homebrew",
-        "port",
-        "tmnt"
-      ],
-      "release": {
-        "tag_name": "v1.0.2",
-        "name": "TMN3DS 1.0.2",
-        "published_at": "2026-12-03T21:54:45Z",
-        "html_url": "https://github.com/LiamTrader43/TMN3DS/releases/tag/v1.0.2"
-      },
-      "assets": [
-        {
-          "name": "TMN3DS.cia",
-          "format": "cia",
-          "size": 1348032,
-          "download_url": "https://github.com/LiamTrader43/TMN3DS/releases/download/v1.0.2/TMN3DS.cia"
         }
       ]
     },
@@ -2273,6 +2273,45 @@
       ]
     },
     {
+      "slug": "themezernx-themezer-3ds",
+      "name": "Themezer-3DS",
+      "owner": "ThemezerNX",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
+      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
+      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
+      "stars": 19,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "badges",
+        "luma3ds",
+        "nintendo",
+        "nintendo-3ds",
+        "splashscreen",
+        "themes"
+      ],
+      "release": {
+        "tag_name": "v1.4.1",
+        "name": "v1.4.1",
+        "published_at": "2026-12-14T19:13:08Z",
+        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.1"
+      },
+      "assets": [
+        {
+          "name": "themezer-3ds.3dsx",
+          "format": "3dsx",
+          "size": 4617368,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.1/themezer-3ds.3dsx"
+        },
+        {
+          "name": "themezer-3ds.cia",
+          "format": "cia",
+          "size": 4076480,
+          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.1/themezer-3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "deathbygin-pixeldungeon-3ds",
       "name": "pixeldungeon-3ds",
       "owner": "deathbygin",
@@ -2338,45 +2377,6 @@
           "format": "cia",
           "size": 10458048,
           "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "themezernx-themezer-3ds",
-      "name": "Themezer-3DS",
-      "owner": "ThemezerNX",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/65415089?v=4",
-      "description": "A 3DS theme manager that can also pull from https://themezer.net/ and https://themeplaza.art/",
-      "html_url": "https://github.com/ThemezerNX/Themezer-3DS",
-      "stars": 18,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "badges",
-        "luma3ds",
-        "nintendo",
-        "nintendo-3ds",
-        "splashscreen",
-        "themes"
-      ],
-      "release": {
-        "tag_name": "v1.4.1",
-        "name": "v1.4.1",
-        "published_at": "2026-12-14T19:13:08Z",
-        "html_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/tag/v1.4.1"
-      },
-      "assets": [
-        {
-          "name": "themezer-3ds.3dsx",
-          "format": "3dsx",
-          "size": 4617368,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.1/themezer-3ds.3dsx"
-        },
-        {
-          "name": "themezer-3ds.cia",
-          "format": "cia",
-          "size": 4076480,
-          "download_url": "https://github.com/ThemezerNX/Themezer-3DS/releases/download/v1.4.1/themezer-3ds.cia"
         }
       ]
     },
@@ -2639,6 +2639,75 @@
           "format": "cia",
           "size": 17241024,
           "download_url": "https://github.com/skrimby1/controlmole-3ds/releases/download/v1.3.0/ControlMole.cia"
+        }
+      ]
+    },
+    {
+      "slug": "akoi89-tgaa-3ds-english-patch",
+      "name": "tgaa-3ds-english-patch",
+      "owner": "Akoi89",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
+      "description": "Capcom's official English text, voices and art from The Great Ace Attorney Chronicles, carried onto the Japanese 3DS releases - including all the DLC, translated here for the first time. Built on senyarom/tgaa2-en-patch.",
+      "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch",
+      "stars": 13,
+      "topics": [
+        "3ds",
+        "ace-attorney",
+        "capcom",
+        "dai-gyakuten-saiban",
+        "english-patch",
+        "fan-translation",
+        "great-ace-attorney",
+        "localization",
+        "nintendo-3ds",
+        "python",
+        "reverse-engineering",
+        "rom-hacking",
+        "translation",
+        "xdelta"
+      ],
+      "release": {
+        "tag_name": "v1.9v",
+        "name": "v1.9v",
+        "published_at": "2026-11-05T06:07:15Z",
+        "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/tag/v1.9v"
+      },
+      "assets": [
+        {
+          "name": "TGAA1-base-3.4.5.cia",
+          "format": "cia",
+          "size": 93455360,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-base-3.4.5.cia"
+        },
+        {
+          "name": "TGAA1-DLC-1.0.23.cia",
+          "format": "cia",
+          "size": 326388736,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-DLC-1.0.23.cia"
+        },
+        {
+          "name": "TGAA1-EN-DLC-v1.9m.cia",
+          "format": "cia",
+          "size": 326388736,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-EN-DLC-v1.9m.cia"
+        },
+        {
+          "name": "TGAA2-base-1.0.33.cia",
+          "format": "cia",
+          "size": 88699904,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-base-1.0.33.cia"
+        },
+        {
+          "name": "TGAA2-DLC-1.0.19.cia",
+          "format": "cia",
+          "size": 40249728,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-DLC-1.0.19.cia"
+        },
+        {
+          "name": "TGAA2-EN-DLC-v1.9q.cia",
+          "format": "cia",
+          "size": 40249728,
+          "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-EN-DLC-v1.9q.cia"
         }
       ]
     },
@@ -3217,23 +3286,17 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "v1.1.0",
-        "name": "v1.1.0",
-        "published_at": "2026-12-01T08:42:37Z",
-        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.1.0"
+        "tag_name": "v1.2.0",
+        "name": "v1.2.0",
+        "published_at": "2026-12-17T16:46:57Z",
+        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.0"
       },
       "assets": [
         {
           "name": "boot.3dsx",
           "format": "3dsx",
-          "size": 826248,
-          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/boot.3dsx"
-        },
-        {
-          "name": "hbc-rs.3dsx",
-          "format": "3dsx",
-          "size": 826628,
-          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.1.0/hbc-rs.3dsx"
+          "size": 924772,
+          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.0/boot.3dsx"
         }
       ]
     },
@@ -3683,6 +3746,39 @@
       ]
     },
     {
+      "slug": "deathbygin-retroachievements-3ds",
+      "name": "retroachievements-3ds",
+      "owner": "deathbygin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+      "description": "Vibe-coded RetroAchievements app for 3DS.",
+      "html_url": "https://github.com/deathbygin/retroachievements-3ds",
+      "stars": 5,
+      "topics": [
+        "3ds",
+        "3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "release",
+        "name": "RetroAchievements 3DS 1.0.0",
+        "published_at": "2026-10-12T21:52:53Z",
+        "html_url": "https://github.com/deathbygin/retroachievements-3ds/releases/tag/release"
+      },
+      "assets": [
+        {
+          "name": "RetroAchievements.3dsx",
+          "format": "3dsx",
+          "size": 1207160,
+          "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.3dsx"
+        },
+        {
+          "name": "RetroAchievements.cia",
+          "format": "cia",
+          "size": 847296,
+          "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.cia"
+        }
+      ]
+    },
+    {
       "slug": "frilxy-am2r_3ds_cn",
       "name": "AM2R_3DS_CN",
       "owner": "frilxy",
@@ -3895,39 +3991,6 @@
           "format": "3dsx",
           "size": 290760,
           "download_url": "https://github.com/Cracko298/3DCaster/releases/download/v0.9.1/3DCaster.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "deathbygin-retroachievements-3ds",
-      "name": "retroachievements-3ds",
-      "owner": "deathbygin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
-      "description": "Vibe-coded RetroAchievements app for 3DS.",
-      "html_url": "https://github.com/deathbygin/retroachievements-3ds",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "release",
-        "name": "RetroAchievements 3DS 1.0.0",
-        "published_at": "2026-10-12T21:52:53Z",
-        "html_url": "https://github.com/deathbygin/retroachievements-3ds/releases/tag/release"
-      },
-      "assets": [
-        {
-          "name": "RetroAchievements.3dsx",
-          "format": "3dsx",
-          "size": 1207160,
-          "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.3dsx"
-        },
-        {
-          "name": "RetroAchievements.cia",
-          "format": "cia",
-          "size": 847296,
-          "download_url": "https://github.com/deathbygin/retroachievements-3ds/releases/download/release/RetroAchievements.cia"
         }
       ]
     },
@@ -4220,6 +4283,50 @@
       ]
     },
     {
+      "slug": "soka575-wawa-wawictrl",
+      "name": "WAWIctrl",
+      "owner": "soka575-wawa",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
+      "description": "Use a Nintendo 3DS as a wireless controller for Android, Linux and Windows over local Wi-Fi.",
+      "html_url": "https://github.com/soka575-wawa/WAWIctrl",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "android",
+        "controller",
+        "homebrew",
+        "kotlin",
+        "linux",
+        "linux-mint",
+        "nintendo-3ds",
+        "shizuku",
+        "udp",
+        "windows",
+        "windows-10"
+      ],
+      "release": {
+        "tag_name": "1.3",
+        "name": "WAWIctrl 1.3 — Android, Nintendo 3DS, Windows and Linux",
+        "published_at": "2026-12-17T20:57:44Z",
+        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/1.3"
+      },
+      "assets": [
+        {
+          "name": "WAWIctrl.3dsx",
+          "format": "3dsx",
+          "size": 247132,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.3dsx"
+        },
+        {
+          "name": "WAWIctrl.cia",
+          "format": "cia",
+          "size": 773056,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.cia"
+        }
+      ]
+    },
+    {
       "slug": "ts-dev-debug-v2-gbemu43ds",
       "name": "GBEMU43DS",
       "owner": "TS-DEV-DEBUG-V2",
@@ -4258,6 +4365,62 @@
       ]
     },
     {
+      "slug": "0xpayne-mlp3ds",
+      "name": "mlp3ds",
+      "owner": "0xPayne",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
+      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+      "html_url": "https://github.com/0xPayne/mlp3ds",
+      "stars": 3,
+      "topics": [
+        "3ds-homebrew",
+        "autodiff",
+        "automatic-differentiation",
+        "backpropagation",
+        "c99",
+        "deep-learning",
+        "devkitpro",
+        "embedded",
+        "gesture-recognition",
+        "gyroscope",
+        "homebrew",
+        "inference",
+        "keras",
+        "machine-learning",
+        "mlp",
+        "neural-network",
+        "nintendo-3ds",
+        "on-device-training",
+        "pytorch"
+      ],
+      "release": {
+        "tag_name": "v0.5.0",
+        "name": "v0.5.0",
+        "published_at": "2026-12-16T01:36:32Z",
+        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
+      },
+      "assets": [
+        {
+          "name": "mlp3ds-gesture.3dsx",
+          "format": "3dsx",
+          "size": 198952,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
+        },
+        {
+          "name": "mlp3ds-paddle.3dsx",
+          "format": "3dsx",
+          "size": 175644,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
+        },
+        {
+          "name": "mlp3ds.3dsx",
+          "format": "3dsx",
+          "size": 55542072,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "akoi89-puyopuyotetris-3ds-english-patch",
       "name": "puyopuyotetris-3ds-english-patch",
       "owner": "Akoi89",
@@ -4277,7 +4440,8 @@
         "rom-hacking",
         "sega",
         "tetris",
-        "translation"
+        "translation",
+        "xdelta"
       ],
       "release": {
         "tag_name": "v1.0.0",
@@ -4593,6 +4757,41 @@
       ]
     },
     {
+      "slug": "ronokopl-themora-3ds",
+      "name": "Themora-3DS",
+      "owner": "ronokopl",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
+      "description": "Themora - theme downloader for 3DS: themes, splashes and badges from Themezer and Theme Plaza, for Anemone3DS",
+      "html_url": "https://github.com/ronokopl/Themora-3DS",
+      "stars": 3,
+      "topics": [
+        "3ds-homebrew",
+        "anemone3ds",
+        "nintendo-3ds",
+        "themes"
+      ],
+      "release": {
+        "tag_name": "v2.5.1",
+        "name": "Themora 2.5.1",
+        "published_at": "2026-12-13T00:20:59Z",
+        "html_url": "https://github.com/ronokopl/Themora-3DS/releases/tag/v2.5.1"
+      },
+      "assets": [
+        {
+          "name": "Themora.3dsx",
+          "format": "3dsx",
+          "size": 2202756,
+          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.3dsx"
+        },
+        {
+          "name": "Themora.cia",
+          "format": "cia",
+          "size": 1967040,
+          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.cia"
+        }
+      ]
+    },
+    {
       "slug": "ryuzaki-mrl-minimalistquest3ds",
       "name": "MinimalistQuest3DS",
       "owner": "Ryuzaki-MrL",
@@ -4621,46 +4820,6 @@
           "format": "3dsx",
           "size": 242768,
           "download_url": "https://github.com/Ryuzaki-MrL/MinimalistQuest3DS/releases/download/1.0/MinimalistQuest.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "soka575-wawa-wawictrl",
-      "name": "WAWIctrl",
-      "owner": "soka575-wawa",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
-      "description": "Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.",
-      "html_url": "https://github.com/soka575-wawa/WAWIctrl",
-      "stars": 3,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "android",
-        "controller",
-        "homebrew",
-        "kotlin",
-        "nintendo-3ds",
-        "shizuku",
-        "udp"
-      ],
-      "release": {
-        "tag_name": "v1.2",
-        "name": "WAWIctrl v1.2",
-        "published_at": "2026-12-14T04:19:14Z",
-        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/v1.2"
-      },
-      "assets": [
-        {
-          "name": "WAWIctrl.3dsx",
-          "format": "3dsx",
-          "size": 238708,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.2/WAWIctrl.3dsx"
-        },
-        {
-          "name": "WAWIctrl.cia",
-          "format": "cia",
-          "size": 767424,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/v1.2/WAWIctrl.cia"
         }
       ]
     },
@@ -4733,62 +4892,6 @@
           "format": "3dsx",
           "size": 1482708,
           "download_url": "https://github.com/ZerdaDev/DualPaw/releases/download/v0.1.5-alpha/dualpaw.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "0xpayne-mlp3ds",
-      "name": "mlp3ds",
-      "owner": "0xPayne",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
-      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
-      "html_url": "https://github.com/0xPayne/mlp3ds",
-      "stars": 2,
-      "topics": [
-        "3ds-homebrew",
-        "autodiff",
-        "automatic-differentiation",
-        "backpropagation",
-        "c99",
-        "deep-learning",
-        "devkitpro",
-        "embedded",
-        "gesture-recognition",
-        "gyroscope",
-        "homebrew",
-        "inference",
-        "keras",
-        "machine-learning",
-        "mlp",
-        "neural-network",
-        "nintendo-3ds",
-        "on-device-training",
-        "pytorch"
-      ],
-      "release": {
-        "tag_name": "v0.5.0",
-        "name": "v0.5.0",
-        "published_at": "2026-12-16T01:36:32Z",
-        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
-      },
-      "assets": [
-        {
-          "name": "mlp3ds-gesture.3dsx",
-          "format": "3dsx",
-          "size": 198952,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
-        },
-        {
-          "name": "mlp3ds-paddle.3dsx",
-          "format": "3dsx",
-          "size": 175644,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
-        },
-        {
-          "name": "mlp3ds.3dsx",
-          "format": "3dsx",
-          "size": 55542072,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
         }
       ]
     },
@@ -5340,41 +5443,6 @@
           "format": "cia",
           "size": 2921408,
           "download_url": "https://github.com/platanopp/pkCare-3ds/releases/download/v1.0.0/pkcare.cia"
-        }
-      ]
-    },
-    {
-      "slug": "ronokopl-themora-3ds",
-      "name": "Themora-3DS",
-      "owner": "ronokopl",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/28021518?v=4",
-      "description": "Themora - theme downloader for 3DS: themes, splashes and badges from Themezer and Theme Plaza, for Anemone3DS",
-      "html_url": "https://github.com/ronokopl/Themora-3DS",
-      "stars": 2,
-      "topics": [
-        "3ds-homebrew",
-        "anemone3ds",
-        "nintendo-3ds",
-        "themes"
-      ],
-      "release": {
-        "tag_name": "v2.5.1",
-        "name": "Themora 2.5.1",
-        "published_at": "2026-12-13T00:20:59Z",
-        "html_url": "https://github.com/ronokopl/Themora-3DS/releases/tag/v2.5.1"
-      },
-      "assets": [
-        {
-          "name": "Themora.3dsx",
-          "format": "3dsx",
-          "size": 2202756,
-          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.3dsx"
-        },
-        {
-          "name": "Themora.cia",
-          "format": "cia",
-          "size": 1967040,
-          "download_url": "https://github.com/ronokopl/Themora-3DS/releases/download/v2.5.1/Themora.cia"
         }
       ]
     },
@@ -6500,6 +6568,55 @@
       ]
     },
     {
+      "slug": "akoi89-mhxx-english-fixup",
+      "name": "mhxx-english-fixup",
+      "owner": "Akoi89",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
+      "description": "Corrected build of klark231's English patch for Monster Hunter Double Cross (3DS), as xdelta patches for the official update",
+      "html_url": "https://github.com/Akoi89/mhxx-english-fixup",
+      "stars": 0,
+      "topics": [
+        "3ds",
+        "capcom",
+        "english-patch",
+        "fan-translation",
+        "localization",
+        "monster-hunter",
+        "monster-hunter-double-cross",
+        "monster-hunter-xx",
+        "nintendo-3ds",
+        "rom-hacking",
+        "translation",
+        "xdelta"
+      ],
+      "release": {
+        "tag_name": "fix-up-1",
+        "name": "fix-up 1",
+        "published_at": "2026-12-17T05:54:16Z",
+        "html_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/tag/fix-up-1"
+      },
+      "assets": [
+        {
+          "name": "MHXX_English_V3.1_fixup1_30fps.cia",
+          "format": "cia",
+          "size": 40252352,
+          "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_English_V3.1_fixup1_30fps.cia"
+        },
+        {
+          "name": "MHXX_English_V3.1_fixup1_60fps.cia",
+          "format": "cia",
+          "size": 40252352,
+          "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_English_V3.1_fixup1_60fps.cia"
+        },
+        {
+          "name": "MHXX_Item_Pack_Installer.3dsx",
+          "format": "3dsx",
+          "size": 531048,
+          "download_url": "https://github.com/Akoi89/mhxx-english-fixup/releases/download/fix-up-1/MHXX_Item_Pack_Installer.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "alonnnzo-cronio",
       "name": "cronio",
       "owner": "alonnnzo",
@@ -7405,72 +7522,6 @@
           "format": "3dsx",
           "size": 3260992,
           "download_url": "https://github.com/lucasAnni/candles3ds/releases/download/v1.0/candles3ds.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "mbaliver-petwings-3ds",
-      "name": "Petwings-3DS",
-      "owner": "MBaliver",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
-      "description": "PetWings (Saito Games, 1999) for Nintendo 3DS: the game on the top screen, status and menus on the touch screen",
-      "html_url": "https://github.com/MBaliver/Petwings-3DS",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "nintendo-3ds",
-        "petwings",
-        "shmup"
-      ],
-      "release": {
-        "tag_name": "v1.1.1",
-        "name": "PetWings 3DS 1.1.1",
-        "published_at": "2026-12-09T22:24:05Z",
-        "html_url": "https://github.com/MBaliver/Petwings-3DS/releases/tag/v1.1.1"
-      },
-      "assets": [
-        {
-          "name": "PetWings-3DS.3dsx",
-          "format": "3dsx",
-          "size": 12445596,
-          "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.3dsx"
-        },
-        {
-          "name": "PetWings-3DS.cia",
-          "format": "cia",
-          "size": 12653504,
-          "download_url": "https://github.com/MBaliver/Petwings-3DS/releases/download/v1.1.1/PetWings-3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mcrx0-3dsmsc",
-      "name": "3dsmsc",
-      "owner": "mcrx0",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/50674897?v=4",
-      "description": "3DSMSC is a lightweight Nintendo 3DS homebrew music player.",
-      "html_url": "https://github.com/mcrx0/3dsmsc",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "3dsxl",
-        "homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v0.5.2",
-        "name": "3DSMSC 0.5.2",
-        "published_at": "2026-10-03T14:18:19Z",
-        "html_url": "https://github.com/mcrx0/3dsmsc/releases/tag/v0.5.2"
-      },
-      "assets": [
-        {
-          "name": "3dsmsc-v0.5.2.3dsx",
-          "format": "3dsx",
-          "size": 1322596,
-          "download_url": "https://github.com/mcrx0/3dsmsc/releases/download/v0.5.2/3dsmsc-v0.5.2.3dsx"
         }
       ]
     }
