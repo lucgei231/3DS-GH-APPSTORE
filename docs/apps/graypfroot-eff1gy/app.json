@@ -1,0 +1,48 @@
+{
+  "slug": "graypfroot-eff1gy",
+  "name": "eff1gy",
+  "owner": "graypfroot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/368710366?v=4",
+  "description": "Pokémon save editor for every main game, Red/Blue to Legends Z-A. Runs on Windows, Mac, Linux and your phone, with legality checks and one-click fixes.",
+  "html_url": "https://github.com/graypfroot/eff1gy",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "electron",
+    "emulator",
+    "gameboy",
+    "legality-checker",
+    "nintendo-ds",
+    "nintendo-switch",
+    "pokemon",
+    "pokemon-games",
+    "pokemon-save-editor",
+    "pokemon-tools",
+    "react",
+    "save-editor",
+    "save-file",
+    "switch-homebrew",
+    "typescript"
+  ],
+  "release": {
+    "tag_name": "v0.3.90",
+    "name": "v0.3.90",
+    "published_at": "2026-12-17T23:03:30Z",
+    "html_url": "https://github.com/graypfroot/eff1gy/releases/tag/v0.3.90"
+  },
+  "assets": [
+    {
+      "name": "Eff1gy-Link.3dsx",
+      "format": "3dsx",
+      "size": 1011504,
+      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.3dsx"
+    },
+    {
+      "name": "Eff1gy-Link.cia",
+      "format": "cia",
+      "size": 711104,
+      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.cia"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:52:20Z",
+  "generated_at": "2026-12-19T03:47:15Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -47,7 +47,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3162,
+      "stars": 3163,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 306,
+      "stars": 307,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -411,7 +411,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 241,
+      "stars": 243,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -556,7 +556,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 164,
+      "stars": 165,
       "topics": [
         "3ds",
         "devkitpro",
@@ -676,7 +676,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 145,
+      "stars": 148,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 119,
+      "stars": 122,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1779,42 +1779,13 @@
       ]
     },
     {
-      "slug": "zetaprime-libstarlight",
-      "name": "libstarlight",
-      "owner": "zetaPRIME",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/6675194?v=4",
-      "description": "3DS Homebrew Application Framework",
-      "html_url": "https://github.com/zetaPRIME/libstarlight",
-      "stars": 33,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "ui"
-      ],
-      "release": {
-        "tag_name": "v0.5.0",
-        "name": "v0.5.0",
-        "published_at": "2017-03-17T11:31:37Z",
-        "html_url": "https://github.com/zetaPRIME/libstarlight/releases/tag/v0.5.0"
-      },
-      "assets": [
-        {
-          "name": "starlight-testbed.3dsx",
-          "format": "3dsx",
-          "size": 1419848,
-          "download_url": "https://github.com/zetaPRIME/libstarlight/releases/download/v0.5.0/starlight-testbed.3dsx"
-        }
-      ]
-    },
-    {
       "slug": "kaykcaputo-whats3ds",
       "name": "Whats3DS",
       "owner": "KaykCaputo",
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 32,
+      "stars": 33,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1855,6 +1826,35 @@
           "format": "cia",
           "size": 45401024,
           "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.2/whats3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "zetaprime-libstarlight",
+      "name": "libstarlight",
+      "owner": "zetaPRIME",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6675194?v=4",
+      "description": "3DS Homebrew Application Framework",
+      "html_url": "https://github.com/zetaPRIME/libstarlight",
+      "stars": 33,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "ui"
+      ],
+      "release": {
+        "tag_name": "v0.5.0",
+        "name": "v0.5.0",
+        "published_at": "2017-03-17T11:31:37Z",
+        "html_url": "https://github.com/zetaPRIME/libstarlight/releases/tag/v0.5.0"
+      },
+      "assets": [
+        {
+          "name": "starlight-testbed.3dsx",
+          "format": "3dsx",
+          "size": 1419848,
+          "download_url": "https://github.com/zetaPRIME/libstarlight/releases/download/v0.5.0/starlight-testbed.3dsx"
         }
       ]
     },
@@ -1997,7 +1997,7 @@
         {
           "name": "clownsec_player.3dsx",
           "format": "3dsx",
-          "size": 4505068,
+          "size": 7451340,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
         },
         {
@@ -2988,6 +2988,62 @@
       ]
     },
     {
+      "slug": "0xpayne-mlp3ds",
+      "name": "mlp3ds",
+      "owner": "0xPayne",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
+      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+      "html_url": "https://github.com/0xPayne/mlp3ds",
+      "stars": 9,
+      "topics": [
+        "3ds-homebrew",
+        "autodiff",
+        "automatic-differentiation",
+        "backpropagation",
+        "c99",
+        "deep-learning",
+        "devkitpro",
+        "embedded",
+        "gesture-recognition",
+        "gyroscope",
+        "homebrew",
+        "inference",
+        "keras",
+        "machine-learning",
+        "mlp",
+        "neural-network",
+        "nintendo-3ds",
+        "on-device-training",
+        "pytorch"
+      ],
+      "release": {
+        "tag_name": "v0.5.0",
+        "name": "v0.5.0",
+        "published_at": "2026-12-16T01:36:32Z",
+        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
+      },
+      "assets": [
+        {
+          "name": "mlp3ds-gesture.3dsx",
+          "format": "3dsx",
+          "size": 198952,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
+        },
+        {
+          "name": "mlp3ds-paddle.3dsx",
+          "format": "3dsx",
+          "size": 175644,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
+        },
+        {
+          "name": "mlp3ds.3dsx",
+          "format": "3dsx",
+          "size": 55542072,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "phlexplexico-3input",
       "name": "3input",
       "owner": "PhlexPlexico",
@@ -3001,23 +3057,23 @@
         "input-view"
       ],
       "release": {
-        "tag_name": "v0.2",
-        "name": "Version 0.2",
-        "published_at": "2026-10-23T21:16:56Z",
-        "html_url": "https://github.com/PhlexPlexico/3input/releases/tag/v0.2"
+        "tag_name": "v0.3",
+        "name": "Version 0.3",
+        "published_at": "2026-12-18T17:49:16Z",
+        "html_url": "https://github.com/PhlexPlexico/3input/releases/tag/v0.3"
       },
       "assets": [
         {
           "name": "3input.cia",
           "format": "cia",
-          "size": 54528,
-          "download_url": "https://github.com/PhlexPlexico/3input/releases/download/v0.2/3input.cia"
+          "size": 58624,
+          "download_url": "https://github.com/PhlexPlexico/3input/releases/download/v0.3/3input.cia"
         },
         {
           "name": "Launcher.cia",
           "format": "cia",
           "size": 803776,
-          "download_url": "https://github.com/PhlexPlexico/3input/releases/download/v0.2/Launcher.cia"
+          "download_url": "https://github.com/PhlexPlexico/3input/releases/download/v0.3/Launcher.cia"
         }
       ]
     },
@@ -3177,6 +3233,44 @@
       ]
     },
     {
+      "slug": "nicedayzhu-3ds-live",
+      "name": "3ds-live",
+      "owner": "nicedayzhu",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5286862?v=4",
+      "description": "Wirelessly stream both New Nintendo 3DS screens and game audio to a Windows PC, with a Luma3DS sysmodule and a Qt player.",
+      "html_url": "https://github.com/nicedayzhu/3ds-live",
+      "stars": 8,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "luma3ds",
+        "nintendo-3ds",
+        "qt",
+        "video-streaming",
+        "windows"
+      ],
+      "release": {
+        "tag_name": "v0.1.14",
+        "name": "3DS Live 0.1.14",
+        "published_at": "2026-11-29T13:50:48Z",
+        "html_url": "https://github.com/nicedayzhu/3ds-live/releases/tag/v0.1.14"
+      },
+      "assets": [
+        {
+          "name": "3ds-live.3dsx",
+          "format": "3dsx",
+          "size": 1818868,
+          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.3dsx"
+        },
+        {
+          "name": "3ds-live.cia",
+          "format": "cia",
+          "size": 1733568,
+          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.cia"
+        }
+      ]
+    },
+    {
       "slug": "planetdogecodes-pocket-compiler",
       "name": "Pocket-Compiler",
       "owner": "PlanetDogeCodes",
@@ -3286,17 +3380,17 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "v1.2.0",
-        "name": "v1.2.0",
-        "published_at": "2026-12-17T16:46:57Z",
-        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.0"
+        "tag_name": "v1.2.1",
+        "name": "v1.2.1",
+        "published_at": "2026-12-18T14:46:12Z",
+        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.1"
       },
       "assets": [
         {
           "name": "boot.3dsx",
           "format": "3dsx",
-          "size": 924772,
-          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.0/boot.3dsx"
+          "size": 1778816,
+          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.1/boot.3dsx"
         }
       ]
     },
@@ -3348,44 +3442,6 @@
           "format": "cia",
           "size": 893723584,
           "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.cia"
-        }
-      ]
-    },
-    {
-      "slug": "nicedayzhu-3ds-live",
-      "name": "3ds-live",
-      "owner": "nicedayzhu",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/5286862?v=4",
-      "description": "Wirelessly stream both New Nintendo 3DS screens and game audio to a Windows PC, with a Luma3DS sysmodule and a Qt player.",
-      "html_url": "https://github.com/nicedayzhu/3ds-live",
-      "stars": 7,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "luma3ds",
-        "nintendo-3ds",
-        "qt",
-        "video-streaming",
-        "windows"
-      ],
-      "release": {
-        "tag_name": "v0.1.14",
-        "name": "3DS Live 0.1.14",
-        "published_at": "2026-11-29T13:50:48Z",
-        "html_url": "https://github.com/nicedayzhu/3ds-live/releases/tag/v0.1.14"
-      },
-      "assets": [
-        {
-          "name": "3ds-live.3dsx",
-          "format": "3dsx",
-          "size": 1818868,
-          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.3dsx"
-        },
-        {
-          "name": "3ds-live.cia",
-          "format": "cia",
-          "size": 1733568,
-          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.cia"
         }
       ]
     },
@@ -4166,6 +4222,45 @@
       ]
     },
     {
+      "slug": "mrissaoussama-savetinker",
+      "name": "SaveTinker",
+      "owner": "mrissaoussama",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
+      "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
+      "html_url": "https://github.com/mrissaoussama/SaveTinker",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "lua",
+        "pc",
+        "save-editor",
+        "switch",
+        "switch-2",
+        "windows"
+      ],
+      "release": {
+        "tag_name": "v0.6.0",
+        "name": "SaveTinker 0.6.0",
+        "published_at": "2026-12-18T11:00:17Z",
+        "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+      },
+      "assets": [
+        {
+          "name": "SaveTinker.3dsx",
+          "format": "3dsx",
+          "size": 5103152,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
+        },
+        {
+          "name": "SaveTinker.cia",
+          "format": "cia",
+          "size": 3216832,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
+        }
+      ]
+    },
+    {
       "slug": "pedro8b-vn3ds",
       "name": "VN3DS",
       "owner": "Pedro8b",
@@ -4361,62 +4456,6 @@
           "format": "cia",
           "size": 377280,
           "download_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS/releases/download/v1.2/gbemu-3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "0xpayne-mlp3ds",
-      "name": "mlp3ds",
-      "owner": "0xPayne",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
-      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
-      "html_url": "https://github.com/0xPayne/mlp3ds",
-      "stars": 3,
-      "topics": [
-        "3ds-homebrew",
-        "autodiff",
-        "automatic-differentiation",
-        "backpropagation",
-        "c99",
-        "deep-learning",
-        "devkitpro",
-        "embedded",
-        "gesture-recognition",
-        "gyroscope",
-        "homebrew",
-        "inference",
-        "keras",
-        "machine-learning",
-        "mlp",
-        "neural-network",
-        "nintendo-3ds",
-        "on-device-training",
-        "pytorch"
-      ],
-      "release": {
-        "tag_name": "v0.5.0",
-        "name": "v0.5.0",
-        "published_at": "2026-12-16T01:36:32Z",
-        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
-      },
-      "assets": [
-        {
-          "name": "mlp3ds-gesture.3dsx",
-          "format": "3dsx",
-          "size": 198952,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
-        },
-        {
-          "name": "mlp3ds-paddle.3dsx",
-          "format": "3dsx",
-          "size": 175644,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
-        },
-        {
-          "name": "mlp3ds.3dsx",
-          "format": "3dsx",
-          "size": 55542072,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
         }
       ]
     },
@@ -5118,6 +5157,54 @@
       ]
     },
     {
+      "slug": "graypfroot-eff1gy",
+      "name": "eff1gy",
+      "owner": "graypfroot",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/368710366?v=4",
+      "description": "Pokémon save editor for every main game, Red/Blue to Legends Z-A. Runs on Windows, Mac, Linux and your phone, with legality checks and one-click fixes.",
+      "html_url": "https://github.com/graypfroot/eff1gy",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "electron",
+        "emulator",
+        "gameboy",
+        "legality-checker",
+        "nintendo-ds",
+        "nintendo-switch",
+        "pokemon",
+        "pokemon-games",
+        "pokemon-save-editor",
+        "pokemon-tools",
+        "react",
+        "save-editor",
+        "save-file",
+        "switch-homebrew",
+        "typescript"
+      ],
+      "release": {
+        "tag_name": "v0.3.90",
+        "name": "v0.3.90",
+        "published_at": "2026-12-17T23:03:30Z",
+        "html_url": "https://github.com/graypfroot/eff1gy/releases/tag/v0.3.90"
+      },
+      "assets": [
+        {
+          "name": "Eff1gy-Link.3dsx",
+          "format": "3dsx",
+          "size": 1011504,
+          "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.3dsx"
+        },
+        {
+          "name": "Eff1gy-Link.cia",
+          "format": "cia",
+          "size": 711104,
+          "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.cia"
+        }
+      ]
+    },
+    {
       "slug": "halyard-interactive-sizzle-and-fizz",
       "name": "sizzle-and-fizz",
       "owner": "Halyard-Interactive",
@@ -5780,6 +5867,42 @@
           "format": "cia",
           "size": 262592,
           "download_url": "https://github.com/AtexBg/bred-editor/releases/download/b0.4.0/bred-editor.cia"
+        }
+      ]
+    },
+    {
+      "slug": "basis4ajake-sonnis",
+      "name": "sonnis",
+      "owner": "Basis4ajake",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/181267183?v=4",
+      "description": "Sonos remote for Nintendo 2DS/3DS (homebrew)",
+      "html_url": "https://github.com/Basis4ajake/sonnis",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "nintendo-3ds",
+        "sonos"
+      ],
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "Sonnis v1.0.1",
+        "published_at": "2026-12-09T21:50:10Z",
+        "html_url": "https://github.com/Basis4ajake/sonnis/releases/tag/v1.0.1"
+      },
+      "assets": [
+        {
+          "name": "sonnis.3dsx",
+          "format": "3dsx",
+          "size": 402292,
+          "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.1/sonnis.3dsx"
+        },
+        {
+          "name": "sonnis.cia",
+          "format": "cia",
+          "size": 370624,
+          "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.1/sonnis.cia"
         }
       ]
     },
@@ -6687,42 +6810,6 @@
       ]
     },
     {
-      "slug": "basis4ajake-sonnis",
-      "name": "sonnis",
-      "owner": "Basis4ajake",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/181267183?v=4",
-      "description": "Sonos remote for Nintendo 2DS/3DS (homebrew)",
-      "html_url": "https://github.com/Basis4ajake/sonnis",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "nintendo-3ds",
-        "sonos"
-      ],
-      "release": {
-        "tag_name": "v1.0.1",
-        "name": "Sonnis v1.0.1",
-        "published_at": "2026-12-09T21:50:10Z",
-        "html_url": "https://github.com/Basis4ajake/sonnis/releases/tag/v1.0.1"
-      },
-      "assets": [
-        {
-          "name": "sonnis.3dsx",
-          "format": "3dsx",
-          "size": 402292,
-          "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.1/sonnis.3dsx"
-        },
-        {
-          "name": "sonnis.cia",
-          "format": "cia",
-          "size": 370624,
-          "download_url": "https://github.com/Basis4ajake/sonnis/releases/download/v1.0.1/sonnis.cia"
-        }
-      ]
-    },
-    {
       "slug": "crazykitty357-bmp2jpg-3ds",
       "name": "bmp2jpg-3DS",
       "owner": "CrazyKitty357",
@@ -6746,6 +6833,34 @@
           "format": "3dsx",
           "size": 239488,
           "download_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS/releases/download/v1.1.0/bmp2jpg.3dsx"
+        }
+      ]
+    },
+    {
+      "slug": "cristonimus-islandays-translation",
+      "name": "islandays-translation",
+      "owner": "Cristonimus",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/52188915?v=4",
+      "description": "English machine Translation of the game Island Days.",
+      "html_url": "https://github.com/Cristonimus/islandays-translation",
+      "stars": 0,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "island-days"
+      ],
+      "release": {
+        "tag_name": "v2.2",
+        "name": "Island Days English Translation v2.2",
+        "published_at": "2026-12-17T17:39:46Z",
+        "html_url": "https://github.com/Cristonimus/islandays-translation/releases/tag/v2.2"
+      },
+      "assets": [
+        {
+          "name": "IslandDays-EN-v2.2-Update.cia",
+          "format": "cia",
+          "size": 47032256,
+          "download_url": "https://github.com/Cristonimus/islandays-translation/releases/download/v2.2/IslandDays-EN-v2.2-Update.cia"
         }
       ]
     },
@@ -7422,106 +7537,6 @@
           "format": "cia",
           "size": 196032,
           "download_url": "https://github.com/lafiabrew/3ds_rngtool/releases/download/v1.0.0/3ds_rngtool.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lafiabrew-3ds_wigle",
-      "name": "3ds_wigle",
-      "owner": "lafiabrew",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
-      "description": "WiGLE 3DS — WiGLE-Wifi-1.4 CSV Wardriver, 2.4GHz Spectrum Analyzer & 3DS UDS Beacon Radar",
-      "html_url": "https://github.com/lafiabrew/3ds_wigle",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "uds",
-        "wardriving",
-        "wifi",
-        "wigle"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3ds_wigle v1.0.0 (3DS .cia + .3dsx)",
-        "published_at": "2026-11-02T20:16:52Z",
-        "html_url": "https://github.com/lafiabrew/3ds_wigle/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3ds_wigle.3dsx",
-          "format": "3dsx",
-          "size": 177988,
-          "download_url": "https://github.com/lafiabrew/3ds_wigle/releases/download/v1.0.0/3ds_wigle.3dsx"
-        },
-        {
-          "name": "3ds_wigle.cia",
-          "format": "cia",
-          "size": 199616,
-          "download_url": "https://github.com/lafiabrew/3ds_wigle/releases/download/v1.0.0/3ds_wigle.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lhansen-dev-rom-io",
-      "name": "rom-io",
-      "owner": "lhansen-dev",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/309860729?v=4",
-      "description": "Download your ROMs to a 3DS over the home network: a stdlib Python server and a libctru homebrew client with parallel HTTP range downloads and CIA installation.",
-      "html_url": "https://github.com/lhansen-dev/rom-io",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "c",
-        "devkitpro",
-        "homebrew",
-        "libctru",
-        "nintendo-3ds",
-        "python"
-      ],
-      "release": {
-        "tag_name": "v0.1.0",
-        "name": "v0.1.0",
-        "published_at": "2026-10-29T06:32:16Z",
-        "html_url": "https://github.com/lhansen-dev/rom-io/releases/tag/v0.1.0"
-      },
-      "assets": [
-        {
-          "name": "rom-io.3dsx",
-          "format": "3dsx",
-          "size": 177276,
-          "download_url": "https://github.com/lhansen-dev/rom-io/releases/download/v0.1.0/rom-io.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "lucasanni-candles3ds",
-      "name": "candles3ds",
-      "owner": "lucasAnni",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/136112523?v=4",
-      "description": "Virtual church candles for Nintendo 3DS. Light one and it shows up live on candles3ds.github.io",
-      "html_url": "https://github.com/lucasAnni/candles3ds",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "candles",
-        "homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v1.0",
-        "name": "Candles 3DS v1.0",
-        "published_at": "2026-12-06T16:21:22Z",
-        "html_url": "https://github.com/lucasAnni/candles3ds/releases/tag/v1.0"
-      },
-      "assets": [
-        {
-          "name": "candles3ds.3dsx",
-          "format": "3dsx",
-          "size": 3260992,
-          "download_url": "https://github.com/lucasAnni/candles3ds/releases/download/v1.0/candles3ds.3dsx"
         }
       ]
     }

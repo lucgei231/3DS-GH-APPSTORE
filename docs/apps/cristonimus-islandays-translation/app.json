@@ -1,0 +1,28 @@
+{
+  "slug": "cristonimus-islandays-translation",
+  "name": "islandays-translation",
+  "owner": "Cristonimus",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/52188915?v=4",
+  "description": "English machine Translation of the game Island Days.",
+  "html_url": "https://github.com/Cristonimus/islandays-translation",
+  "stars": 0,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "island-days"
+  ],
+  "release": {
+    "tag_name": "v2.2",
+    "name": "Island Days English Translation v2.2",
+    "published_at": "2026-12-17T17:39:46Z",
+    "html_url": "https://github.com/Cristonimus/islandays-translation/releases/tag/v2.2"
+  },
+  "assets": [
+    {
+      "name": "IslandDays-EN-v2.2-Update.cia",
+      "format": "cia",
+      "size": 47032256,
+      "download_url": "https://github.com/Cristonimus/islandays-translation/releases/download/v2.2/IslandDays-EN-v2.2-Update.cia"
+    }
+  ]
+}

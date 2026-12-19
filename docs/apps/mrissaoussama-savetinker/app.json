@@ -1,0 +1,39 @@
+{
+  "slug": "mrissaoussama-savetinker",
+  "name": "SaveTinker",
+  "owner": "mrissaoussama",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
+  "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
+  "html_url": "https://github.com/mrissaoussama/SaveTinker",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "lua",
+    "pc",
+    "save-editor",
+    "switch",
+    "switch-2",
+    "windows"
+  ],
+  "release": {
+    "tag_name": "v0.6.0",
+    "name": "SaveTinker 0.6.0",
+    "published_at": "2026-12-18T11:00:17Z",
+    "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+  },
+  "assets": [
+    {
+      "name": "SaveTinker.3dsx",
+      "format": "3dsx",
+      "size": 5103152,
+      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
+    },
+    {
+      "name": "SaveTinker.cia",
+      "format": "cia",
+      "size": 3216832,
+      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
+    }
+  ]
+}
