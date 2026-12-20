@@ -1,0 +1,38 @@
+{
+  "slug": "anriadev-layer-sketch-3d",
+  "name": "layer-sketch-3d",
+  "owner": "Anriadev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/370909361?v=4",
+  "description": "Draw in layers in real stereoscopic 3D on your Nintendo 3DS and share it on Sketch Plaza · 3DS homebrew",
+  "html_url": "https://github.com/Anriadev/layer-sketch-3d",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "citro2d",
+    "cloudflare-workers",
+    "drawing-app",
+    "homebrew",
+    "nintendo-3ds",
+    "stereoscopic-3d"
+  ],
+  "release": {
+    "tag_name": "v1.1.0",
+    "name": "Layer Sketch 3D 1.1",
+    "published_at": "2026-12-19T22:35:47Z",
+    "html_url": "https://github.com/Anriadev/layer-sketch-3d/releases/tag/v1.1.0"
+  },
+  "assets": [
+    {
+      "name": "LayerSketch3D.3dsx",
+      "format": "3dsx",
+      "size": 1650868,
+      "download_url": "https://github.com/Anriadev/layer-sketch-3d/releases/download/v1.1.0/LayerSketch3D.3dsx"
+    },
+    {
+      "name": "LayerSketch3D.cia",
+      "format": "cia",
+      "size": 1237952,
+      "download_url": "https://github.com/Anriadev/layer-sketch-3d/releases/download/v1.1.0/LayerSketch3D.cia"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T03:47:15Z",
+  "generated_at": "2026-12-20T03:34:28Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -47,7 +47,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/17624378?v=4",
       "description": "Fast and simple homebrew save management framework for 3DS and Switch.",
       "html_url": "https://github.com/BernardoGiordano/Checkpoint",
-      "stars": 3163,
+      "stars": 3164,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -156,7 +156,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/16360444?v=4",
       "description": "Amiibo Emulation for 3ds",
       "html_url": "https://github.com/hax0kartik/wumiibo",
-      "stars": 506,
+      "stars": 507,
       "topics": [
         "3ds",
         "amiibo",
@@ -184,7 +184,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/39171744?v=4",
       "description": "JK's Save Manager for 3DS",
       "html_url": "https://github.com/J-D-K/JKSM",
-      "stars": 400,
+      "stars": 401,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 307,
+      "stars": 308,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -445,7 +445,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/2081018?v=4",
       "description": "3DS SharedFontTool",
       "html_url": "https://github.com/dnasdw/SharedFontTool",
-      "stars": 238,
+      "stars": 239,
       "topics": [
         "3ds",
         "bcfnt",
@@ -522,7 +522,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/55950650?v=4",
       "description": "Geometry Dash for the 3DS",
       "html_url": "https://github.com/AleFunky/gd3ds",
-      "stars": 166,
+      "stars": 167,
       "topics": [
         "3ds",
         "geometry-dash",
@@ -556,7 +556,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 165,
+      "stars": 167,
       "topics": [
         "3ds",
         "devkitpro",
@@ -676,7 +676,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 148,
+      "stars": 150,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 122,
+      "stars": 123,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1785,7 +1785,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 33,
+      "stars": 34,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -2109,7 +2109,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
       "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
       "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-      "stars": 22,
+      "stars": 23,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -2204,6 +2204,42 @@
       ]
     },
     {
+      "slug": "romualdyt-3decks",
+      "name": "3Decks",
+      "owner": "RomualdYT",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/20307499?v=4",
+      "description": "3Decks turns your Nintendo 3DS into a customizable Stream Deck-like controller for Windows and macOS. Create your own buttons, launch apps, switch windows, control Spotify and audio, change devices, receive PC notifications, view album artwork, and more, all directly from your 3DS.",
+      "html_url": "https://github.com/RomualdYT/3Decks",
+      "stars": 20,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "streamdeck",
+        "streaming"
+      ],
+      "release": {
+        "tag_name": "v1.1.0",
+        "name": "3Decks v1.1.0",
+        "published_at": "2026-12-19T19:23:56Z",
+        "html_url": "https://github.com/RomualdYT/3Decks/releases/tag/v1.1.0"
+      },
+      "assets": [
+        {
+          "name": "deck3ds.3dsx",
+          "format": "3dsx",
+          "size": 4198504,
+          "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.1.0/deck3ds.3dsx"
+        },
+        {
+          "name": "deck3ds.cia",
+          "format": "cia",
+          "size": 4158400,
+          "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.1.0/deck3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "tricksterguy-bottomless-block-barrage",
       "name": "bottomless-block-barrage",
       "owner": "TricksterGuy",
@@ -2233,42 +2269,6 @@
           "format": "cia",
           "size": 1369024,
           "download_url": "https://github.com/TricksterGuy/bottomless-block-barrage/releases/download/v0.2.0/bottomless-block-barrage.cia"
-        }
-      ]
-    },
-    {
-      "slug": "romualdyt-3decks",
-      "name": "3Decks",
-      "owner": "RomualdYT",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/20307499?v=4",
-      "description": "3Decks turns your Nintendo 3DS into a customizable Stream Deck-like controller for Windows and macOS. Create your own buttons, launch apps, switch windows, control Spotify and audio, change devices, receive PC notifications, view album artwork, and more, all directly from your 3DS.",
-      "html_url": "https://github.com/RomualdYT/3Decks",
-      "stars": 19,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "streamdeck",
-        "streaming"
-      ],
-      "release": {
-        "tag_name": "v1.0.2",
-        "name": "3Decks v1.0.2",
-        "published_at": "2026-10-10T15:16:42Z",
-        "html_url": "https://github.com/RomualdYT/3Decks/releases/tag/v1.0.2"
-      },
-      "assets": [
-        {
-          "name": "deck3ds.3dsx",
-          "format": "3dsx",
-          "size": 4198164,
-          "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.0.2/deck3ds.3dsx"
-        },
-        {
-          "name": "deck3ds.cia",
-          "format": "cia",
-          "size": 4158400,
-          "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.0.2/deck3ds.cia"
         }
       ]
     },
@@ -2604,6 +2604,35 @@
       ]
     },
     {
+      "slug": "mbaliver-ladxhd-3ds",
+      "name": "ladxhd-3ds",
+      "owner": "MBaliver",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
+      "description": "Link's Awakening DS HD: the Link's Awakening DX HD fan remake running natively on the New Nintendo 3DS, with a dual-screen interface",
+      "html_url": "https://github.com/MBaliver/ladxhd-3ds",
+      "stars": 14,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v0.9.1",
+        "name": "Link's Awakening DS HD · Beta 0.9.1",
+        "published_at": "2026-12-14T20:31:55Z",
+        "html_url": "https://github.com/MBaliver/ladxhd-3ds/releases/tag/v0.9.1"
+      },
+      "assets": [
+        {
+          "name": "ladxhd3ds.cia",
+          "format": "cia",
+          "size": 5042112,
+          "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.1/ladxhd3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "skrimby1-controlmole-3ds",
       "name": "controlmole-3ds",
       "owner": "skrimby1",
@@ -2782,35 +2811,6 @@
       ]
     },
     {
-      "slug": "mbaliver-ladxhd-3ds",
-      "name": "ladxhd-3ds",
-      "owner": "MBaliver",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
-      "description": "Link's Awakening DS HD: the Link's Awakening DX HD fan remake running natively on the New Nintendo 3DS, with a dual-screen interface",
-      "html_url": "https://github.com/MBaliver/ladxhd-3ds",
-      "stars": 13,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v0.9.1",
-        "name": "Link's Awakening DS HD · Beta 0.9.1",
-        "published_at": "2026-12-14T20:31:55Z",
-        "html_url": "https://github.com/MBaliver/ladxhd-3ds/releases/tag/v0.9.1"
-      },
-      "assets": [
-        {
-          "name": "ladxhd3ds.cia",
-          "format": "cia",
-          "size": 5042112,
-          "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.1/ladxhd3ds.cia"
-        }
-      ]
-    },
-    {
       "slug": "thevalmarch-localsend3ds",
       "name": "localsend3ds",
       "owner": "thevalmarch",
@@ -2877,6 +2877,62 @@
           "format": "cia",
           "size": 218048,
           "download_url": "https://github.com/zoogie/uloader/releases/download/1.0/uloader.cia"
+        }
+      ]
+    },
+    {
+      "slug": "0xpayne-mlp3ds",
+      "name": "mlp3ds",
+      "owner": "0xPayne",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
+      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+      "html_url": "https://github.com/0xPayne/mlp3ds",
+      "stars": 10,
+      "topics": [
+        "3ds-homebrew",
+        "autodiff",
+        "automatic-differentiation",
+        "backpropagation",
+        "c99",
+        "deep-learning",
+        "devkitpro",
+        "embedded",
+        "gesture-recognition",
+        "gyroscope",
+        "homebrew",
+        "inference",
+        "keras",
+        "machine-learning",
+        "mlp",
+        "neural-network",
+        "nintendo-3ds",
+        "on-device-training",
+        "pytorch"
+      ],
+      "release": {
+        "tag_name": "v0.5.0",
+        "name": "v0.5.0",
+        "published_at": "2026-12-16T01:36:32Z",
+        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
+      },
+      "assets": [
+        {
+          "name": "mlp3ds-gesture.3dsx",
+          "format": "3dsx",
+          "size": 198952,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
+        },
+        {
+          "name": "mlp3ds-paddle.3dsx",
+          "format": "3dsx",
+          "size": 175644,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
+        },
+        {
+          "name": "mlp3ds.3dsx",
+          "format": "3dsx",
+          "size": 55542072,
+          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
         }
       ]
     },
@@ -2988,58 +3044,40 @@
       ]
     },
     {
-      "slug": "0xpayne-mlp3ds",
-      "name": "mlp3ds",
-      "owner": "0xPayne",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/113269578?v=4",
-      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
-      "html_url": "https://github.com/0xPayne/mlp3ds",
+      "slug": "nicedayzhu-3ds-live",
+      "name": "3ds-live",
+      "owner": "nicedayzhu",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5286862?v=4",
+      "description": "Wirelessly stream both New Nintendo 3DS screens and game audio to a Windows PC, with a Luma3DS sysmodule and a Qt player.",
+      "html_url": "https://github.com/nicedayzhu/3ds-live",
       "stars": 9,
       "topics": [
-        "3ds-homebrew",
-        "autodiff",
-        "automatic-differentiation",
-        "backpropagation",
-        "c99",
-        "deep-learning",
-        "devkitpro",
-        "embedded",
-        "gesture-recognition",
-        "gyroscope",
+        "3ds",
         "homebrew",
-        "inference",
-        "keras",
-        "machine-learning",
-        "mlp",
-        "neural-network",
+        "luma3ds",
         "nintendo-3ds",
-        "on-device-training",
-        "pytorch"
+        "qt",
+        "video-streaming",
+        "windows"
       ],
       "release": {
-        "tag_name": "v0.5.0",
-        "name": "v0.5.0",
-        "published_at": "2026-12-16T01:36:32Z",
-        "html_url": "https://github.com/0xPayne/mlp3ds/releases/tag/v0.5.0"
+        "tag_name": "v0.1.14",
+        "name": "3DS Live 0.1.14",
+        "published_at": "2026-11-29T13:50:48Z",
+        "html_url": "https://github.com/nicedayzhu/3ds-live/releases/tag/v0.1.14"
       },
       "assets": [
         {
-          "name": "mlp3ds-gesture.3dsx",
+          "name": "3ds-live.3dsx",
           "format": "3dsx",
-          "size": 198952,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-gesture.3dsx"
+          "size": 1818868,
+          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.3dsx"
         },
         {
-          "name": "mlp3ds-paddle.3dsx",
-          "format": "3dsx",
-          "size": 175644,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds-paddle.3dsx"
-        },
-        {
-          "name": "mlp3ds.3dsx",
-          "format": "3dsx",
-          "size": 55542072,
-          "download_url": "https://github.com/0xPayne/mlp3ds/releases/download/v0.5.0/mlp3ds.3dsx"
+          "name": "3ds-live.cia",
+          "format": "cia",
+          "size": 1733568,
+          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.cia"
         }
       ]
     },
@@ -3233,44 +3271,6 @@
       ]
     },
     {
-      "slug": "nicedayzhu-3ds-live",
-      "name": "3ds-live",
-      "owner": "nicedayzhu",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/5286862?v=4",
-      "description": "Wirelessly stream both New Nintendo 3DS screens and game audio to a Windows PC, with a Luma3DS sysmodule and a Qt player.",
-      "html_url": "https://github.com/nicedayzhu/3ds-live",
-      "stars": 8,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "luma3ds",
-        "nintendo-3ds",
-        "qt",
-        "video-streaming",
-        "windows"
-      ],
-      "release": {
-        "tag_name": "v0.1.14",
-        "name": "3DS Live 0.1.14",
-        "published_at": "2026-11-29T13:50:48Z",
-        "html_url": "https://github.com/nicedayzhu/3ds-live/releases/tag/v0.1.14"
-      },
-      "assets": [
-        {
-          "name": "3ds-live.3dsx",
-          "format": "3dsx",
-          "size": 1818868,
-          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.3dsx"
-        },
-        {
-          "name": "3ds-live.cia",
-          "format": "cia",
-          "size": 1733568,
-          "download_url": "https://github.com/nicedayzhu/3ds-live/releases/download/v0.1.14/3ds-live.cia"
-        }
-      ]
-    },
-    {
       "slug": "planetdogecodes-pocket-compiler",
       "name": "Pocket-Compiler",
       "owner": "PlanetDogeCodes",
@@ -3380,17 +3380,17 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "v1.2.1",
-        "name": "v1.2.1",
-        "published_at": "2026-12-18T14:46:12Z",
-        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.1"
+        "tag_name": "v1.2.2",
+        "name": "v1.2.2",
+        "published_at": "2026-12-19T18:52:09Z",
+        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.2"
       },
       "assets": [
         {
           "name": "boot.3dsx",
           "format": "3dsx",
-          "size": 1778816,
-          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.1/boot.3dsx"
+          "size": 1788908,
+          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.2/boot.3dsx"
         }
       ]
     },
@@ -3894,6 +3894,114 @@
       ]
     },
     {
+      "slug": "jrbarkin-ff7-3ds",
+      "name": "ff7-3ds",
+      "owner": "jrbarkin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
+      "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
+      "html_url": "https://github.com/jrbarkin/ff7-3ds",
+      "stars": 5,
+      "topics": [
+        "3ds-homebrew",
+        "citro3d",
+        "decompilation",
+        "devkitpro",
+        "ff7",
+        "final-fantasy-vii",
+        "gpl-3",
+        "homebrew",
+        "libctru",
+        "nintendo-3ds",
+        "port"
+      ],
+      "release": {
+        "tag_name": "v0.1.0-alpha.4",
+        "name": "v0.1.0-alpha.4 Full speed and 3D battles",
+        "published_at": "2026-12-13T09:28:54Z",
+        "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.4"
+      },
+      "assets": [
+        {
+          "name": "ff7-3ds.3dsx",
+          "format": "3dsx",
+          "size": 5644816,
+          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.3dsx"
+        },
+        {
+          "name": "ff7-3ds.cia",
+          "format": "cia",
+          "size": 3708352,
+          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "mirusu400-daemoon",
+      "name": "DaeMoon",
+      "owner": "mirusu400",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/25397908?v=4",
+      "description": "Save data sync for 3DS and Switch, by a self-hostable server.",
+      "html_url": "https://github.com/mirusu400/DaeMoon",
+      "stars": 5,
+      "topics": [
+        "3ds",
+        "switch"
+      ],
+      "release": {
+        "tag_name": "v0.1.2",
+        "name": "Release v0.1.2",
+        "published_at": "2026-09-12T13:14:10Z",
+        "html_url": "https://github.com/mirusu400/DaeMoon/releases/tag/v0.1.2"
+      },
+      "assets": [
+        {
+          "name": "daemoon-3ds-v0.1.2.cia",
+          "format": "cia",
+          "size": 1119680,
+          "download_url": "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia"
+        }
+      ]
+    },
+    {
+      "slug": "mrissaoussama-savetinker",
+      "name": "SaveTinker",
+      "owner": "mrissaoussama",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
+      "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
+      "html_url": "https://github.com/mrissaoussama/SaveTinker",
+      "stars": 5,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "lua",
+        "pc",
+        "save-editor",
+        "switch",
+        "switch-2",
+        "windows"
+      ],
+      "release": {
+        "tag_name": "v0.6.0",
+        "name": "SaveTinker 0.6.0",
+        "published_at": "2026-12-18T11:00:17Z",
+        "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+      },
+      "assets": [
+        {
+          "name": "SaveTinker.3dsx",
+          "format": "3dsx",
+          "size": 5103152,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
+        },
+        {
+          "name": "SaveTinker.cia",
+          "format": "cia",
+          "size": 3216832,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
+        }
+      ]
+    },
+    {
       "slug": "wiidatabase-power-off-cartridge-slot",
       "name": "Power-Off-Cartridge-Slot",
       "owner": "WiiDatabase",
@@ -3982,6 +4090,50 @@
           "format": "cia",
           "size": 2724800,
           "download_url": "https://github.com/3DS-Pro-Media-Suite/propaint/releases/download/v1.0.2/propaint.cia"
+        }
+      ]
+    },
+    {
+      "slug": "better-devils-netpass",
+      "name": "netpass",
+      "owner": "better-devils",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/168243518?v=4",
+      "description": "NetPass is the new way to experience StreetPass by choosing a lobby and swapping passes with other players.",
+      "html_url": "https://github.com/better-devils/netpass",
+      "stars": 4,
+      "topics": [
+        "2ds",
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "mii",
+        "miiverse",
+        "nintendo-2ds",
+        "nintendo-3ds",
+        "nintendo-3ds-games",
+        "nintendo-3ds-homebrew",
+        "nintendo-homebrew",
+        "streetpass",
+        "streetpass-relay"
+      ],
+      "release": {
+        "tag_name": "v2.1.3",
+        "name": "v2.1.3",
+        "published_at": "2026-11-08T21:25:48Z",
+        "html_url": "https://github.com/better-devils/netpass/releases/tag/v2.1.3"
+      },
+      "assets": [
+        {
+          "name": "netpass.3dsx",
+          "format": "3dsx",
+          "size": 8276368,
+          "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.3dsx"
+        },
+        {
+          "name": "netpass.cia",
+          "format": "cia",
+          "size": 8287168,
+          "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.cia"
         }
       ]
     },
@@ -4088,48 +4240,6 @@
       ]
     },
     {
-      "slug": "jrbarkin-ff7-3ds",
-      "name": "ff7-3ds",
-      "owner": "jrbarkin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
-      "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
-      "html_url": "https://github.com/jrbarkin/ff7-3ds",
-      "stars": 4,
-      "topics": [
-        "3ds-homebrew",
-        "citro3d",
-        "decompilation",
-        "devkitpro",
-        "ff7",
-        "final-fantasy-vii",
-        "gpl-3",
-        "homebrew",
-        "libctru",
-        "nintendo-3ds",
-        "port"
-      ],
-      "release": {
-        "tag_name": "v0.1.0-alpha.4",
-        "name": "v0.1.0-alpha.4 Full speed and 3D battles",
-        "published_at": "2026-12-13T09:28:54Z",
-        "html_url": "https://github.com/jrbarkin/ff7-3ds/releases/tag/v0.1.0-alpha.4"
-      },
-      "assets": [
-        {
-          "name": "ff7-3ds.3dsx",
-          "format": "3dsx",
-          "size": 5644816,
-          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.3dsx"
-        },
-        {
-          "name": "ff7-3ds.cia",
-          "format": "cia",
-          "size": 3708352,
-          "download_url": "https://github.com/jrbarkin/ff7-3ds/releases/download/v0.1.0-alpha.4/ff7-3ds.cia"
-        }
-      ]
-    },
-    {
       "slug": "kejran-ctraft",
       "name": "ctraft",
       "owner": "kejran",
@@ -4191,72 +4301,6 @@
           "format": "cia",
           "size": 493504,
           "download_url": "https://github.com/meerok/Meer-3DStify/releases/download/v1.0.0/3DStify.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mirusu400-daemoon",
-      "name": "DaeMoon",
-      "owner": "mirusu400",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/25397908?v=4",
-      "description": "Save data sync for 3DS and Switch, by a self-hostable server.",
-      "html_url": "https://github.com/mirusu400/DaeMoon",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "switch"
-      ],
-      "release": {
-        "tag_name": "v0.1.2",
-        "name": "Release v0.1.2",
-        "published_at": "2026-09-12T13:14:10Z",
-        "html_url": "https://github.com/mirusu400/DaeMoon/releases/tag/v0.1.2"
-      },
-      "assets": [
-        {
-          "name": "daemoon-3ds-v0.1.2.cia",
-          "format": "cia",
-          "size": 1119680,
-          "download_url": "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mrissaoussama-savetinker",
-      "name": "SaveTinker",
-      "owner": "mrissaoussama",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
-      "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
-      "html_url": "https://github.com/mrissaoussama/SaveTinker",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "lua",
-        "pc",
-        "save-editor",
-        "switch",
-        "switch-2",
-        "windows"
-      ],
-      "release": {
-        "tag_name": "v0.6.0",
-        "name": "SaveTinker 0.6.0",
-        "published_at": "2026-12-18T11:00:17Z",
-        "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
-      },
-      "assets": [
-        {
-          "name": "SaveTinker.3dsx",
-          "format": "3dsx",
-          "size": 5103152,
-          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
-        },
-        {
-          "name": "SaveTinker.cia",
-          "format": "cia",
-          "size": 3216832,
-          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
         }
       ]
     },
@@ -4500,50 +4544,6 @@
           "format": "cia",
           "size": 98640768,
           "download_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch/releases/download/v1.0.0/PuyoPuyoTetris-DLC-patched.cia"
-        }
-      ]
-    },
-    {
-      "slug": "better-devils-netpass",
-      "name": "netpass",
-      "owner": "better-devils",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/168243518?v=4",
-      "description": "NetPass is the new way to experience StreetPass by choosing a lobby and swapping passes with other players.",
-      "html_url": "https://github.com/better-devils/netpass",
-      "stars": 3,
-      "topics": [
-        "2ds",
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "mii",
-        "miiverse",
-        "nintendo-2ds",
-        "nintendo-3ds",
-        "nintendo-3ds-games",
-        "nintendo-3ds-homebrew",
-        "nintendo-homebrew",
-        "streetpass",
-        "streetpass-relay"
-      ],
-      "release": {
-        "tag_name": "v2.1.3",
-        "name": "v2.1.3",
-        "published_at": "2026-11-08T21:25:48Z",
-        "html_url": "https://github.com/better-devils/netpass/releases/tag/v2.1.3"
-      },
-      "assets": [
-        {
-          "name": "netpass.3dsx",
-          "format": "3dsx",
-          "size": 8276368,
-          "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.3dsx"
-        },
-        {
-          "name": "netpass.cia",
-          "format": "cia",
-          "size": 8287168,
-          "download_url": "https://github.com/better-devils/netpass/releases/download/v2.1.3/netpass.cia"
         }
       ]
     },
@@ -6450,6 +6450,43 @@
       ]
     },
     {
+      "slug": "sabicool-clamshell",
+      "name": "clamshell",
+      "owner": "Sabicool",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/43723884?v=4",
+      "description": "Anki-compatible flashcard client for the New Nintendo 3DS: FSRS scheduling identical to Anki, sync with AnkiWeb or a self-hosted Anki server",
+      "html_url": "https://github.com/Sabicool/clamshell",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "anki",
+        "flashcards",
+        "fsrs",
+        "spaced-repetition"
+      ],
+      "release": {
+        "tag_name": "v1.2.1",
+        "name": "Clamshell v1.2.1",
+        "published_at": "2026-12-16T12:28:16Z",
+        "html_url": "https://github.com/Sabicool/clamshell/releases/tag/v1.2.1"
+      },
+      "assets": [
+        {
+          "name": "clamshell.3dsx",
+          "format": "3dsx",
+          "size": 21951476,
+          "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.3dsx"
+        },
+        {
+          "name": "clamshell.cia",
+          "format": "cia",
+          "size": 13931456,
+          "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.cia"
+        }
+      ]
+    },
+    {
       "slug": "sharper-dev-sh-3ds-info",
       "name": "SH-3DS-Info",
       "owner": "Sharper-Dev",
@@ -6806,6 +6843,44 @@
           "format": "3dsx",
           "size": 232120,
           "download_url": "https://github.com/Aniwyhy/3DS-TouchCentre/releases/download/v0.1.0/3ds-touchcentre.3dsx"
+        }
+      ]
+    },
+    {
+      "slug": "anriadev-layer-sketch-3d",
+      "name": "layer-sketch-3d",
+      "owner": "Anriadev",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/370909361?v=4",
+      "description": "Draw in layers in real stereoscopic 3D on your Nintendo 3DS and share it on Sketch Plaza · 3DS homebrew",
+      "html_url": "https://github.com/Anriadev/layer-sketch-3d",
+      "stars": 0,
+      "topics": [
+        "3ds-homebrew",
+        "citro2d",
+        "cloudflare-workers",
+        "drawing-app",
+        "homebrew",
+        "nintendo-3ds",
+        "stereoscopic-3d"
+      ],
+      "release": {
+        "tag_name": "v1.1.0",
+        "name": "Layer Sketch 3D 1.1",
+        "published_at": "2026-12-19T22:35:47Z",
+        "html_url": "https://github.com/Anriadev/layer-sketch-3d/releases/tag/v1.1.0"
+      },
+      "assets": [
+        {
+          "name": "LayerSketch3D.3dsx",
+          "format": "3dsx",
+          "size": 1650868,
+          "download_url": "https://github.com/Anriadev/layer-sketch-3d/releases/download/v1.1.0/LayerSketch3D.3dsx"
+        },
+        {
+          "name": "LayerSketch3D.cia",
+          "format": "cia",
+          "size": 1237952,
+          "download_url": "https://github.com/Anriadev/layer-sketch-3d/releases/download/v1.1.0/LayerSketch3D.cia"
         }
       ]
     },
@@ -7463,80 +7538,6 @@
           "format": "cia",
           "size": 195520,
           "download_url": "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lafiabrew-3ds_pieceduel",
-      "name": "3ds_pieceduel",
-      "owner": "lafiabrew",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
-      "description": "PieceDuel — Stereoscopic 3D 4-in-a-Row Strategy Game for Nintendo 3DS (AI, Puzzles, UDS/LAN/Web PvP)",
-      "html_url": "https://github.com/lafiabrew/3ds_pieceduel",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "c11",
-        "citro2d",
-        "game",
-        "homebrew",
-        "libctru"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3ds_pieceduel v1.0.0 (3DS .cia + .3dsx)",
-        "published_at": "2026-11-02T20:16:31Z",
-        "html_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3ds_pieceduel.3dsx",
-          "format": "3dsx",
-          "size": 298092,
-          "download_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.3dsx"
-        },
-        {
-          "name": "3ds_pieceduel.cia",
-          "format": "cia",
-          "size": 282560,
-          "download_url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lafiabrew-3ds_rngtool",
-      "name": "3ds_rngtool",
-      "owner": "lafiabrew",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
-      "description": "PokeRNG — Pokemon RNG Shiny Frame Finder, TSV/G7TID Calculator & Luma3DS Rosalina Cheats Generator",
-      "html_url": "https://github.com/lafiabrew/3ds_rngtool",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "cheats",
-        "homebrew",
-        "luma3ds",
-        "pokemon",
-        "rng"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3ds_rngtool v1.0.0 (3DS .cia + .3dsx)",
-        "published_at": "2026-11-02T20:16:56Z",
-        "html_url": "https://github.com/lafiabrew/3ds_rngtool/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3ds_rngtool.3dsx",
-          "format": "3dsx",
-          "size": 174812,
-          "download_url": "https://github.com/lafiabrew/3ds_rngtool/releases/download/v1.0.0/3ds_rngtool.3dsx"
-        },
-        {
-          "name": "3ds_rngtool.cia",
-          "format": "cia",
-          "size": 196032,
-          "download_url": "https://github.com/lafiabrew/3ds_rngtool/releases/download/v1.0.0/3ds_rngtool.cia"
         }
       ]
     }

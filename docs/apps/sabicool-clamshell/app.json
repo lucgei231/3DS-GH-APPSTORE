@@ -1,0 +1,37 @@
+{
+  "slug": "sabicool-clamshell",
+  "name": "clamshell",
+  "owner": "Sabicool",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/43723884?v=4",
+  "description": "Anki-compatible flashcard client for the New Nintendo 3DS: FSRS scheduling identical to Anki, sync with AnkiWeb or a self-hosted Anki server",
+  "html_url": "https://github.com/Sabicool/clamshell",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "anki",
+    "flashcards",
+    "fsrs",
+    "spaced-repetition"
+  ],
+  "release": {
+    "tag_name": "v1.2.1",
+    "name": "Clamshell v1.2.1",
+    "published_at": "2026-12-16T12:28:16Z",
+    "html_url": "https://github.com/Sabicool/clamshell/releases/tag/v1.2.1"
+  },
+  "assets": [
+    {
+      "name": "clamshell.3dsx",
+      "format": "3dsx",
+      "size": 21951476,
+      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.3dsx"
+    },
+    {
+      "name": "clamshell.cia",
+      "format": "cia",
+      "size": 13931456,
+      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.cia"
+    }
+  ]
+}
