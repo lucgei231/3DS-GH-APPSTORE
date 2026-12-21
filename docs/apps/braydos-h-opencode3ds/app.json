@@ -1,0 +1,39 @@
+{
+  "slug": "braydos-h-opencode3ds",
+  "name": "opencode3ds",
+  "owner": "braydos-h",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/171927556?v=4",
+  "description": "OpenCode Go coding assistant for Nintendo 3DS homebrew with SD card workspace tools.",
+  "html_url": "https://github.com/braydos-h/opencode3ds",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "ai-coding-assistant",
+    "devkitpro",
+    "homebrew",
+    "libctru",
+    "new-nintendo-3ds",
+    "nintendo-3ds",
+    "opencode"
+  ],
+  "release": {
+    "tag_name": "v0.3.0",
+    "name": "OpenCode 3DS v0.3.0",
+    "published_at": "2026-12-20T09:24:41Z",
+    "html_url": "https://github.com/braydos-h/opencode3ds/releases/tag/v0.3.0"
+  },
+  "assets": [
+    {
+      "name": "opencode3ds.3dsx",
+      "format": "3dsx",
+      "size": 1543388,
+      "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.3dsx"
+    },
+    {
+      "name": "opencode3ds.cia",
+      "format": "cia",
+      "size": 1110976,
+      "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.cia"
+    }
+  ]
+}

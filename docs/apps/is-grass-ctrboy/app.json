@@ -15,23 +15,23 @@
     "gameboy-emulator"
   ],
   "release": {
-    "tag_name": "v1.0.0",
-    "name": "v1.0.0",
-    "published_at": "2026-12-15T21:29:42Z",
-    "html_url": "https://github.com/is-grass/CtrBoy/releases/tag/v1.0.0"
+    "tag_name": "v1.1.0",
+    "name": "v1.1.0",
+    "published_at": "2026-12-20T20:05:33Z",
+    "html_url": "https://github.com/is-grass/CtrBoy/releases/tag/v1.1.0"
   },
   "assets": [
     {
       "name": "CtrBoy.3dsx",
       "format": "3dsx",
-      "size": 373636,
-      "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.0.0/CtrBoy.3dsx"
+      "size": 378168,
+      "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.1.0/CtrBoy.3dsx"
     },
     {
       "name": "CtrBoy.cia",
       "format": "cia",
       "size": 558016,
-      "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.0.0/CtrBoy.cia"
+      "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.1.0/CtrBoy.cia"
     }
   ]
 }

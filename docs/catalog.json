@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T03:34:28Z",
+  "generated_at": "2026-12-21T03:53:29Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 308,
+      "stars": 309,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -516,6 +516,46 @@
       ]
     },
     {
+      "slug": "bolgarmaxym97-3ds-recorder",
+      "name": "3ds-recorder",
+      "owner": "BolgarMaxym97",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
+      "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
+      "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
+      "stars": 170,
+      "topics": [
+        "3ds",
+        "devkitpro",
+        "homebrew",
+        "libctru",
+        "luma3ds",
+        "mp4",
+        "nintendo-3ds",
+        "screen-recorder",
+        "sysmodule"
+      ],
+      "release": {
+        "tag_name": "v2.1.0",
+        "name": "3DS Recorder 2.1.0",
+        "published_at": "2026-12-11T10:29:23Z",
+        "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.1.0"
+      },
+      "assets": [
+        {
+          "name": "3ds-recorder.3dsx",
+          "format": "3dsx",
+          "size": 8847392,
+          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.3dsx"
+        },
+        {
+          "name": "3ds-recorder.cia",
+          "format": "cia",
+          "size": 8852416,
+          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.cia"
+        }
+      ]
+    },
+    {
       "slug": "alefunky-gd3ds",
       "name": "gd3ds",
       "owner": "AleFunky",
@@ -546,46 +586,6 @@
           "format": "cia",
           "size": 26616768,
           "download_url": "https://github.com/AleFunky/gd3ds/releases/download/v1.1/GeometryDash3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "bolgarmaxym97-3ds-recorder",
-      "name": "3ds-recorder",
-      "owner": "BolgarMaxym97",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
-      "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
-      "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 167,
-      "topics": [
-        "3ds",
-        "devkitpro",
-        "homebrew",
-        "libctru",
-        "luma3ds",
-        "mp4",
-        "nintendo-3ds",
-        "screen-recorder",
-        "sysmodule"
-      ],
-      "release": {
-        "tag_name": "v2.1.0",
-        "name": "3DS Recorder 2.1.0",
-        "published_at": "2026-12-11T10:29:23Z",
-        "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.1.0"
-      },
-      "assets": [
-        {
-          "name": "3ds-recorder.3dsx",
-          "format": "3dsx",
-          "size": 8847392,
-          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.3dsx"
-        },
-        {
-          "name": "3ds-recorder.cia",
-          "format": "cia",
-          "size": 8852416,
-          "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.cia"
         }
       ]
     },
@@ -676,7 +676,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 150,
+      "stars": 151,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1238,7 +1238,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50587289?v=4",
       "description": "Connect, share, play together: Nintendo 3DS local wireless games over the internet through an Azahar room (Luma3DS plugin + app).",
       "html_url": "https://github.com/gionko/3DS-Link",
-      "stars": 63,
+      "stars": 64,
       "topics": [
         "3ds",
         "azahar",
@@ -1997,13 +1997,13 @@
         {
           "name": "clownsec_player.3dsx",
           "format": "3dsx",
-          "size": 7451340,
+          "size": 7452780,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.3dsx"
         },
         {
           "name": "clownsec_player.cia",
           "format": "cia",
-          "size": 6980544,
+          "size": 6984640,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
         }
       ]
@@ -3380,17 +3380,17 @@
         "homebrew"
       ],
       "release": {
-        "tag_name": "v1.2.2",
-        "name": "v1.2.2",
-        "published_at": "2026-12-19T18:52:09Z",
-        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.2"
+        "tag_name": "v1.2.3",
+        "name": "v1.2.3",
+        "published_at": "2026-12-21T02:38:33Z",
+        "html_url": "https://github.com/KaliLugu/hbmenu-plus/releases/tag/v1.2.3"
       },
       "assets": [
         {
           "name": "boot.3dsx",
           "format": "3dsx",
-          "size": 1788908,
-          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.2/boot.3dsx"
+          "size": 1790492,
+          "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.3/boot.3dsx"
         }
       ]
     },
@@ -3657,6 +3657,45 @@
           "format": "cia",
           "size": 263616,
           "download_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers/releases/download/v0.0.1/FreakyBigFootServers.cia"
+        }
+      ]
+    },
+    {
+      "slug": "mrissaoussama-savetinker",
+      "name": "SaveTinker",
+      "owner": "mrissaoussama",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
+      "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
+      "html_url": "https://github.com/mrissaoussama/SaveTinker",
+      "stars": 6,
+      "topics": [
+        "3ds",
+        "homebrew",
+        "lua",
+        "pc",
+        "save-editor",
+        "switch",
+        "switch-2",
+        "windows"
+      ],
+      "release": {
+        "tag_name": "v0.6.0",
+        "name": "SaveTinker 0.6.0",
+        "published_at": "2026-12-18T11:00:17Z",
+        "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+      },
+      "assets": [
+        {
+          "name": "SaveTinker.3dsx",
+          "format": "3dsx",
+          "size": 5103152,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
+        },
+        {
+          "name": "SaveTinker.cia",
+          "format": "cia",
+          "size": 3216832,
+          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
         }
       ]
     },
@@ -3959,45 +3998,6 @@
           "format": "cia",
           "size": 1119680,
           "download_url": "https://github.com/mirusu400/DaeMoon/releases/download/v0.1.2/daemoon-3ds-v0.1.2.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mrissaoussama-savetinker",
-      "name": "SaveTinker",
-      "owner": "mrissaoussama",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/29640959?v=4",
-      "description": "Universal save editor for Switch, Switch 2, 3DS and PC",
-      "html_url": "https://github.com/mrissaoussama/SaveTinker",
-      "stars": 5,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "lua",
-        "pc",
-        "save-editor",
-        "switch",
-        "switch-2",
-        "windows"
-      ],
-      "release": {
-        "tag_name": "v0.6.0",
-        "name": "SaveTinker 0.6.0",
-        "published_at": "2026-12-18T11:00:17Z",
-        "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
-      },
-      "assets": [
-        {
-          "name": "SaveTinker.3dsx",
-          "format": "3dsx",
-          "size": 5103152,
-          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
-        },
-        {
-          "name": "SaveTinker.cia",
-          "format": "cia",
-          "size": 3216832,
-          "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
         }
       ]
     },
@@ -6885,6 +6885,45 @@
       ]
     },
     {
+      "slug": "braydos-h-opencode3ds",
+      "name": "opencode3ds",
+      "owner": "braydos-h",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/171927556?v=4",
+      "description": "OpenCode Go coding assistant for Nintendo 3DS homebrew with SD card workspace tools.",
+      "html_url": "https://github.com/braydos-h/opencode3ds",
+      "stars": 0,
+      "topics": [
+        "3ds-homebrew",
+        "ai-coding-assistant",
+        "devkitpro",
+        "homebrew",
+        "libctru",
+        "new-nintendo-3ds",
+        "nintendo-3ds",
+        "opencode"
+      ],
+      "release": {
+        "tag_name": "v0.3.0",
+        "name": "OpenCode 3DS v0.3.0",
+        "published_at": "2026-12-20T09:24:41Z",
+        "html_url": "https://github.com/braydos-h/opencode3ds/releases/tag/v0.3.0"
+      },
+      "assets": [
+        {
+          "name": "opencode3ds.3dsx",
+          "format": "3dsx",
+          "size": 1543388,
+          "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.3dsx"
+        },
+        {
+          "name": "opencode3ds.cia",
+          "format": "cia",
+          "size": 1110976,
+          "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "crazykitty357-bmp2jpg-3ds",
       "name": "bmp2jpg-3DS",
       "owner": "CrazyKitty357",
@@ -7212,23 +7251,23 @@
         "gameboy-emulator"
       ],
       "release": {
-        "tag_name": "v1.0.0",
-        "name": "v1.0.0",
-        "published_at": "2026-12-15T21:29:42Z",
-        "html_url": "https://github.com/is-grass/CtrBoy/releases/tag/v1.0.0"
+        "tag_name": "v1.1.0",
+        "name": "v1.1.0",
+        "published_at": "2026-12-20T20:05:33Z",
+        "html_url": "https://github.com/is-grass/CtrBoy/releases/tag/v1.1.0"
       },
       "assets": [
         {
           "name": "CtrBoy.3dsx",
           "format": "3dsx",
-          "size": 373636,
-          "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.0.0/CtrBoy.3dsx"
+          "size": 378168,
+          "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.1.0/CtrBoy.3dsx"
         },
         {
           "name": "CtrBoy.cia",
           "format": "cia",
           "size": 558016,
-          "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.0.0/CtrBoy.cia"
+          "download_url": "https://github.com/is-grass/CtrBoy/releases/download/v1.1.0/CtrBoy.cia"
         }
       ]
     },
@@ -7502,42 +7541,6 @@
           "format": "cia",
           "size": 197056,
           "download_url": "https://github.com/lafiabrew/3ds_netpass/releases/download/v1.0.0/3ds_netpass.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lafiabrew-3ds_padtest",
-      "name": "3ds_padtest",
-      "owner": "lafiabrew",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/351665158?v=4",
-      "description": "PadTest — 3DS Circle Pad Drift & Deadzone Analyzer, Button Matrix & Dead-Pixel Screen Tester",
-      "html_url": "https://github.com/lafiabrew/3ds_padtest",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "calibration",
-        "controller",
-        "hardware",
-        "homebrew"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "3ds_padtest v1.0.0 (3DS .cia + .3dsx)",
-        "published_at": "2026-11-02T20:17:03Z",
-        "html_url": "https://github.com/lafiabrew/3ds_padtest/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "3ds_padtest.3dsx",
-          "format": "3dsx",
-          "size": 172720,
-          "download_url": "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.3dsx"
-        },
-        {
-          "name": "3ds_padtest.cia",
-          "format": "cia",
-          "size": 195520,
-          "download_url": "https://github.com/lafiabrew/3ds_padtest/releases/download/v1.0.0/3ds_padtest.cia"
         }
       ]
     }
