@@ -1,0 +1,43 @@
+{
+  "slug": "persluffy-cl-goldensun3d-mgba3d",
+  "name": "GoldenSun3D-mGBA3D",
+  "owner": "persluffy-cl",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/353148255?v=4",
+  "description": "Golden Sun 3D + mGBA 3D: 3D estereoscopico para juegos de GBA en Nintendo 3DS, con edicion especial para Golden Sun / Stereoscopic 3D GBA emulation for the 3DS with a Golden Sun edition",
+  "html_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D",
+  "stars": 10,
+  "topics": [
+    "3ds",
+    "gba",
+    "golden-sun",
+    "homebrew",
+    "mgba",
+    "stereoscopic-3d"
+  ],
+  "release": {
+    "tag_name": "v0.1.7",
+    "name": "Golden Sun 3D + mGBA 3D v0.1.7",
+    "published_at": "2026-12-22T02:37:42Z",
+    "html_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/tag/v0.1.7"
+  },
+  "assets": [
+    {
+      "name": "GoldenSun3D.cia",
+      "format": "cia",
+      "size": 1180608,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/GoldenSun3D.cia"
+    },
+    {
+      "name": "mgba-medicion.3dsx",
+      "format": "3dsx",
+      "size": 1735604,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/mgba-medicion.3dsx"
+    },
+    {
+      "name": "mgba.3dsx",
+      "format": "3dsx",
+      "size": 1603540,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/mgba.3dsx"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "alexspinz-dub-pocket",
+  "name": "dub-pocket",
+  "owner": "alexspinz",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/79915434?v=4",
+  "description": "An offline, two-screen music workstation for New Nintendo 3DS and New Nintendo 3DS XL.",
+  "html_url": "https://github.com/alexspinz/dub-pocket",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "devkitpro",
+    "groovebox",
+    "libctru",
+    "music-production",
+    "nintendo-3ds",
+    "sampler",
+    "sequencer"
+  ],
+  "release": {
+    "tag_name": "v0.15.0",
+    "name": "Dub Pocket 0.15.0",
+    "published_at": "2026-12-15T03:27:15Z",
+    "html_url": "https://github.com/alexspinz/dub-pocket/releases/tag/v0.15.0"
+  },
+  "assets": [
+    {
+      "name": "dub-pocket.3dsx",
+      "format": "3dsx",
+      "size": 15816392,
+      "download_url": "https://github.com/alexspinz/dub-pocket/releases/download/v0.15.0/dub-pocket.3dsx"
+    }
+  ]
+}
