@@ -1,0 +1,44 @@
+{
+  "slug": "lyaguf-kotor-2-3ds",
+  "name": "kotor-2-3ds",
+  "owner": "Lyaguf",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/60889661?v=4",
+  "description": "Deckwalk — Unofficial native port of Star Wars: Knights of the Old Republic II – The Sith Lords (KOTOR 2) for Nintendo 3DS / 2DS. Homebrew engine with TSLRCM support.",
+  "html_url": "https://github.com/Lyaguf/kotor-2-3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "citro3d",
+    "deckwalk",
+    "devkitpro",
+    "game-engine",
+    "game-port",
+    "homebrew",
+    "homebrew-games",
+    "knights-of-the-old-republic",
+    "kotor",
+    "kotor-2",
+    "kotor2",
+    "new-3ds",
+    "nintendo-3ds",
+    "rpg",
+    "star-wars",
+    "the-sith-lords",
+    "tslrcm"
+  ],
+  "release": {
+    "tag_name": "v1.0.11",
+    "name": "Deckwalk v1.0.11",
+    "published_at": "2026-12-22T21:01:14Z",
+    "html_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/tag/v1.0.11"
+  },
+  "assets": [
+    {
+      "name": "Deckwalk.cia",
+      "format": "cia",
+      "size": 881600,
+      "download_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/download/v1.0.11/Deckwalk.cia"
+    }
+  ]
+}

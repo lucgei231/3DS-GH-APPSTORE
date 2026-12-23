@@ -1,0 +1,30 @@
+{
+  "slug": "tamamo-no-bae-starcraft64-3ds",
+  "name": "StarCraft64-3DS",
+  "owner": "Tamamo-no-Bae",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36137602?v=4",
+  "description": "Unofficial Nintendo 3DS port of StarCraft 64 (static recompilation, touch controls, two-screen layout). Needs your own ROM.",
+  "html_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS",
+  "stars": 2,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "n64",
+    "starcraft",
+    "static-recompilation"
+  ],
+  "release": {
+    "tag_name": "v2026-12-22",
+    "name": "StarCraft 64 for 3DS 2026-12-22",
+    "published_at": "2026-12-22T13:54:43Z",
+    "html_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/tag/v2026-12-22"
+  },
+  "assets": [
+    {
+      "name": "sc64.3dsx",
+      "format": "3dsx",
+      "size": 5641976,
+      "download_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/download/v2026-12-22/sc64.3dsx"
+    }
+  ]
+}

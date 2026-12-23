@@ -1,0 +1,30 @@
+{
+  "slug": "tamamo-no-bae-aoe3ds",
+  "name": "AoE3DS",
+  "owner": "Tamamo-no-Bae",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36137602?v=4",
+  "description": "Age of Empires for Pocket PC, running natively on the Nintendo 3DS (needs your own copy of the game)",
+  "html_url": "https://github.com/Tamamo-no-Bae/AoE3DS",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "age-of-empires",
+    "homebrew",
+    "nintendo-3ds",
+    "pocket-pc"
+  ],
+  "release": {
+    "tag_name": "v2026-12-22",
+    "name": "AoE3DS 2026-12-22",
+    "published_at": "2026-12-22T13:54:09Z",
+    "html_url": "https://github.com/Tamamo-no-Bae/AoE3DS/releases/tag/v2026-12-22"
+  },
+  "assets": [
+    {
+      "name": "aoe3ds.3dsx",
+      "format": "3dsx",
+      "size": 4316564,
+      "download_url": "https://github.com/Tamamo-no-Bae/AoE3DS/releases/download/v2026-12-22/aoe3ds.3dsx"
+    }
+  ]
+}

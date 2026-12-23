@@ -1,0 +1,30 @@
+{
+  "slug": "xe-ga-slaythespire3ds",
+  "name": "SlayTheSpire3DS",
+  "owner": "Xe-ga",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/354566216?v=4",
+  "description": "Unofficial Slay the Spire port for Nintendo 3DS and 2DS. Build a CIA locally from your Windows Steam installation.",
+  "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS",
+  "stars": 21,
+  "topics": [
+    "3ds-homebrew",
+    "deckbuilder",
+    "homebrew",
+    "nintendo-3ds",
+    "slay-the-spire"
+  ],
+  "release": {
+    "tag_name": "v1.0.3",
+    "name": "StS3D 1.0.3 · Byrd combat update",
+    "published_at": "2026-12-22T19:10:04Z",
+    "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/tag/v1.0.3"
+  },
+  "assets": [
+    {
+      "name": "StS3D-1.0.3-Update.cia",
+      "format": "cia",
+      "size": 854784,
+      "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.3/StS3D-1.0.3-Update.cia"
+    }
+  ]
+}

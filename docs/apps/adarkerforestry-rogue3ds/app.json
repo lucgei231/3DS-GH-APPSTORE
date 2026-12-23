@@ -1,0 +1,31 @@
+{
+  "slug": "adarkerforestry-rogue3ds",
+  "name": "rogue3ds",
+  "owner": "adarkerforestry",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/86411165?v=4",
+  "description": "Rogue 5.4.4 for the Nintendo 3DS, with the dungeon in 3D",
+  "html_url": "https://github.com/adarkerforestry/rogue3ds",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds",
+    "rogue",
+    "roguelike"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "Rogue 3DS 1.1",
+    "published_at": "2026-12-22T11:06:59Z",
+    "html_url": "https://github.com/adarkerforestry/rogue3ds/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "rogue.3dsx",
+      "format": "3dsx",
+      "size": 965864,
+      "download_url": "https://github.com/adarkerforestry/rogue3ds/releases/download/v1.1/rogue.3dsx"
+    }
+  ]
+}
