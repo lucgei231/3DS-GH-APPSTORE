@@ -1,0 +1,46 @@
+{
+  "slug": "regularfoot-maxpayn3ds",
+  "name": "MaxPayn3DS",
+  "owner": "regularfoot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
+  "description": "Fan-made native Max Payne port for Nintendo 3DS.",
+  "html_url": "https://github.com/regularfoot/MaxPayn3DS",
+  "stars": 12,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "c",
+    "citro3d",
+    "devkitpro",
+    "game-port",
+    "homebrew",
+    "libctru",
+    "max-payne",
+    "maxpayne",
+    "nintendo-3ds",
+    "nintendo3ds",
+    "port",
+    "stereoscopic-3d",
+    "third-person-shooter"
+  ],
+  "release": {
+    "tag_name": "v0.4.5",
+    "name": "MaxPayn3DS 0.4.5 — Turok Style",
+    "published_at": "2026-12-19T10:55:08Z",
+    "html_url": "https://github.com/regularfoot/MaxPayn3DS/releases/tag/v0.4.5"
+  },
+  "assets": [
+    {
+      "name": "MaxPayn3DS-Mini-EN.cia",
+      "format": "cia",
+      "size": 591808,
+      "download_url": "https://github.com/regularfoot/MaxPayn3DS/releases/download/v0.4.5/MaxPayn3DS-Mini-EN.cia"
+    },
+    {
+      "name": "MaxPayn3DS-Mini-RU.cia",
+      "format": "cia",
+      "size": 593344,
+      "download_url": "https://github.com/regularfoot/MaxPayn3DS/releases/download/v0.4.5/MaxPayn3DS-Mini-RU.cia"
+    }
+  ]
+}

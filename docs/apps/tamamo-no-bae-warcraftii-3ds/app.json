@@ -1,0 +1,30 @@
+{
+  "slug": "tamamo-no-bae-warcraftii-3ds",
+  "name": "WarcraftII-3DS",
+  "owner": "Tamamo-no-Bae",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36137602?v=4",
+  "description": "Unofficial Nintendo 3DS port of Warcraft II: The Dark Saga (PlayStation), with touch controls and a two-screen layout. Needs your own copy of the game.",
+  "html_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "nintendo-3ds",
+    "warcraft"
+  ],
+  "release": {
+    "tag_name": "v2026-12-20",
+    "name": "Warcraft II for 3DS 2026-12-20",
+    "published_at": "2026-12-22T14:01:13Z",
+    "html_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS/releases/tag/v2026-12-20"
+  },
+  "assets": [
+    {
+      "name": "wc2_3ds.3dsx",
+      "format": "3dsx",
+      "size": 830312,
+      "download_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS/releases/download/v2026-12-20/wc2_3ds.3dsx"
+    }
+  ]
+}

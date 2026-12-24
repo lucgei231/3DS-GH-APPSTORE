@@ -1,0 +1,35 @@
+{
+  "slug": "loxivit-pocket-monitor",
+  "name": "pocket-monitor",
+  "owner": "loxivit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/288516820?v=4",
+  "description": "Turn a Nintendo 3DS into a real extra PC monitor with a touchpad and stream deck. Windows 10/11, and Linux (KDE) in beta.",
+  "html_url": "https://github.com/loxivit/pocket-monitor",
+  "stars": 11,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "bazzite",
+    "homebrew",
+    "linux",
+    "second-monitor",
+    "stream-deck",
+    "windows",
+    "windows-10",
+    "windows-11"
+  ],
+  "release": {
+    "tag_name": "v1.0.1",
+    "name": "Pocket Monitor 1.0.1",
+    "published_at": "2026-12-23T18:13:28Z",
+    "html_url": "https://github.com/loxivit/pocket-monitor/releases/tag/v1.0.1"
+  },
+  "assets": [
+    {
+      "name": "pocket-monitor.3dsx",
+      "format": "3dsx",
+      "size": 300676,
+      "download_url": "https://github.com/loxivit/pocket-monitor/releases/download/v1.0.1/pocket-monitor.3dsx"
+    }
+  ]
+}

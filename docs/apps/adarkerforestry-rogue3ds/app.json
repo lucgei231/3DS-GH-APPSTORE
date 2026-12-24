@@ -15,17 +15,17 @@
     "roguelike"
   ],
   "release": {
-    "tag_name": "v1.1",
-    "name": "Rogue 3DS 1.1",
-    "published_at": "2026-12-22T11:06:59Z",
-    "html_url": "https://github.com/adarkerforestry/rogue3ds/releases/tag/v1.1"
+    "tag_name": "v1.1.1",
+    "name": "Rogue 3DS 1.1.1",
+    "published_at": "2026-12-23T16:29:11Z",
+    "html_url": "https://github.com/adarkerforestry/rogue3ds/releases/tag/v1.1.1"
   },
   "assets": [
     {
       "name": "rogue.3dsx",
       "format": "3dsx",
-      "size": 965864,
-      "download_url": "https://github.com/adarkerforestry/rogue3ds/releases/download/v1.1/rogue.3dsx"
+      "size": 966112,
+      "download_url": "https://github.com/adarkerforestry/rogue3ds/releases/download/v1.1.1/rogue.3dsx"
     }
   ]
 }
