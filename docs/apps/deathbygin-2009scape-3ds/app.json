@@ -1,0 +1,37 @@
+{
+  "slug": "deathbygin-2009scape-3ds",
+  "name": "2009scape-3ds",
+  "owner": "deathbygin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+  "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
+  "html_url": "https://github.com/deathbygin/2009scape-3ds",
+  "stars": 19,
+  "topics": [
+    "2009scape",
+    "3ds",
+    "3ds-homebrew",
+    "rsps",
+    "runescape",
+    "runescape-client"
+  ],
+  "release": {
+    "tag_name": "v1.2-beta",
+    "name": "v1.2-beta",
+    "published_at": "2026-12-26T04:18:51Z",
+    "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.2-beta"
+  },
+  "assets": [
+    {
+      "name": "2009scape-3ds.3dsx",
+      "format": "3dsx",
+      "size": 2211136,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.2-beta/2009scape-3ds.3dsx"
+    },
+    {
+      "name": "2009scape-3ds.cia",
+      "format": "cia",
+      "size": 1886144,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.2-beta/2009scape-3ds.cia"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "xplaysgamesyt-solis",
+  "name": "Solis",
+  "owner": "xplaysgamesyt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/221138730?v=4",
+  "description": "New 3DS Launcher inspired by the AYN Thor",
+  "html_url": "https://github.com/xplaysgamesyt/Solis",
+  "stars": 2,
+  "topics": [
+    "2ds",
+    "3ds",
+    "3ds-homebrew",
+    "3dsxl"
+  ],
+  "release": {
+    "tag_name": "v1.1",
+    "name": "V1.1",
+    "published_at": "2026-12-24T14:47:24Z",
+    "html_url": "https://github.com/xplaysgamesyt/Solis/releases/tag/v1.1"
+  },
+  "assets": [
+    {
+      "name": "Solis.v1.1.cia",
+      "format": "cia",
+      "size": 825280,
+      "download_url": "https://github.com/xplaysgamesyt/Solis/releases/download/v1.1/Solis.v1.1.cia"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
   "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
   "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-  "stars": 177,
+  "stars": 183,
   "topics": [
     "3ds",
     "devkitpro",
@@ -18,23 +18,23 @@
     "sysmodule"
   ],
   "release": {
-    "tag_name": "v2.2.1",
-    "name": "3DS Recorder 2.2.1",
-    "published_at": "2026-12-23T09:58:18Z",
-    "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.2.1"
+    "tag_name": "v2.3.0",
+    "name": "3DS Recorder 2.3.0",
+    "published_at": "2026-12-25T07:33:28Z",
+    "html_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.3.0"
   },
   "assets": [
     {
       "name": "3ds-recorder.3dsx",
       "format": "3dsx",
-      "size": 8951212,
-      "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.3dsx"
+      "size": 11106432,
+      "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.3dsx"
     },
     {
       "name": "3ds-recorder.cia",
       "format": "cia",
-      "size": 8942528,
-      "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.cia"
+      "size": 11084736,
+      "download_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.cia"
     }
   ]
 }

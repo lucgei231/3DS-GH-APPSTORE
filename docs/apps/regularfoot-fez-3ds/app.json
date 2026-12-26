@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
   "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
   "html_url": "https://github.com/regularfoot/fez-3ds",
-  "stars": 7,
+  "stars": 10,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -22,17 +22,17 @@
     "stereoscopic-3d"
   ],
   "release": {
-    "tag_name": "v1.0.1",
-    "name": "FEZ³DS 1.0.1",
-    "published_at": "2026-12-23T14:58:11Z",
-    "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.1"
+    "tag_name": "v1.0.2",
+    "name": "FEZ³DS 1.0.2",
+    "published_at": "2026-12-25T11:58:43Z",
+    "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.2"
   },
   "assets": [
     {
       "name": "FEZ-Mini.cia",
       "format": "cia",
-      "size": 899520,
-      "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.1/FEZ-Mini.cia"
+      "size": 907200,
+      "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.2/FEZ-Mini.cia"
     }
   ]
 }

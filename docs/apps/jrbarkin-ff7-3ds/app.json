@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/44305416?v=4",
   "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy.",
   "html_url": "https://github.com/jrbarkin/ff7-3ds",
-  "stars": 5,
+  "stars": 6,
   "topics": [
     "3ds-homebrew",
     "citro3d",

@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/44979938?v=4",
   "description": "Native Nintendo 3DS port of Castlevania: Aria of Sorrow (GBA)",
   "html_url": "https://github.com/LoadsOfBytes/cvaos-native-3ds",
-  "stars": 1,
+  "stars": 2,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -16,17 +16,17 @@
     "nintendo-3ds"
   ],
   "release": {
-    "tag_name": "v0.1.2",
-    "name": "v0.1.2 – map and 3D fixes",
-    "published_at": "2026-12-23T13:33:54Z",
-    "html_url": "https://github.com/LoadsOfBytes/cvaos-native-3ds/releases/tag/v0.1.2"
+    "tag_name": "v0.1.4",
+    "name": "v0.1.4 – new randomizer rules",
+    "published_at": "2026-12-25T20:59:42Z",
+    "html_url": "https://github.com/LoadsOfBytes/cvaos-native-3ds/releases/tag/v0.1.4"
   },
   "assets": [
     {
       "name": "cvaos.3dsx",
       "format": "3dsx",
-      "size": 1897812,
-      "download_url": "https://github.com/LoadsOfBytes/cvaos-native-3ds/releases/download/v0.1.2/cvaos.3dsx"
+      "size": 1900392,
+      "download_url": "https://github.com/LoadsOfBytes/cvaos-native-3ds/releases/download/v0.1.4/cvaos.3dsx"
     }
   ]
 }
