@@ -1,0 +1,39 @@
+{
+  "slug": "ethanb100-sarecomp3ds",
+  "name": "SARecomp3DS",
+  "owner": "EthanB100",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/191284015?v=4",
+  "description": "Sonic Adventure (Dreamcast) on the New 3DS. Needs your own European disc.",
+  "html_url": "https://github.com/EthanB100/SARecomp3DS",
+  "stars": 26,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "dreamcast",
+    "game-port",
+    "new-3ds",
+    "nintendo-3ds",
+    "recomp",
+    "recompilation",
+    "retro-gaming",
+    "retrogaming",
+    "sonic",
+    "sonic-adventure",
+    "sonic-the-hedgehog",
+    "static-recompilation"
+  ],
+  "release": {
+    "tag_name": "v0.5.1",
+    "name": "Sonic Adventure 3DS v0.5.1",
+    "published_at": "2026-12-27T02:25:57Z",
+    "html_url": "https://github.com/EthanB100/SARecomp3DS/releases/tag/v0.5.1"
+  },
+  "assets": [
+    {
+      "name": "sarecomp3ds.cia",
+      "format": "cia",
+      "size": 38481344,
+      "download_url": "https://github.com/EthanB100/SARecomp3DS/releases/download/v0.5.1/sarecomp3ds.cia"
+    }
+  ]
+}

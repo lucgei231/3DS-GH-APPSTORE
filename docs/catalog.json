@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:30:53Z",
+  "generated_at": "2026-12-27T04:12:21Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -86,7 +86,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1370,
+      "stars": 1369,
       "topics": [
         "3ds",
         "cpp",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 314,
+      "stars": 317,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -325,7 +325,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/45873899?v=4",
       "description": "Video player for 3ds",
       "html_url": "https://github.com/Core-2-Extreme/Video_player_for_3DS",
-      "stars": 277,
+      "stars": 280,
       "topics": [
         "3ds",
         "aac",
@@ -411,7 +411,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 250,
+      "stars": 251,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -522,7 +522,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 183,
+      "stars": 184,
       "topics": [
         "3ds",
         "devkitpro",
@@ -596,7 +596,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 162,
+      "stars": 165,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 126,
+      "stars": 127,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1048,53 +1048,13 @@
       ]
     },
     {
-      "slug": "r-yatian-tyss",
-      "name": "TYSS",
-      "owner": "R-YaTian",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/47445484?v=4",
-      "description": "RYaTian's Save Studio for 3DS",
-      "html_url": "https://github.com/R-YaTian/TYSS",
-      "stars": 80,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v1.1.2",
-        "name": "v1.1.2",
-        "published_at": "2025-09-11T10:49:35Z",
-        "html_url": "https://github.com/R-YaTian/TYSS/releases/tag/v1.1.2"
-      },
-      "assets": [
-        {
-          "name": "TYSS.3dsx",
-          "format": "3dsx",
-          "size": 5345816,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.3dsx"
-        },
-        {
-          "name": "TYSS.cia",
-          "format": "cia",
-          "size": 5235648,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.cia"
-        },
-        {
-          "name": "TYSS_mode3.cia",
-          "format": "cia",
-          "size": 5235648,
-          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS_mode3.cia"
-        }
-      ]
-    },
-    {
       "slug": "mkworldbigfan-fruit-tunes",
       "name": "Fruit-Tunes",
       "owner": "mkworldbigfan",
       "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
       "description": "repo for a cool music player that i made!",
       "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
-      "stars": 78,
+      "stars": 80,
       "topics": [
         "2ds",
         "3ds",
@@ -1132,6 +1092,46 @@
           "format": "cia",
           "size": 9094080,
           "download_url": "https://github.com/mkworldbigfan/Fruit-Tunes/releases/download/Release5thisfinallyends/frtn.cia"
+        }
+      ]
+    },
+    {
+      "slug": "r-yatian-tyss",
+      "name": "TYSS",
+      "owner": "R-YaTian",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/47445484?v=4",
+      "description": "RYaTian's Save Studio for 3DS",
+      "html_url": "https://github.com/R-YaTian/TYSS",
+      "stars": 80,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v1.1.2",
+        "name": "v1.1.2",
+        "published_at": "2025-09-11T10:49:35Z",
+        "html_url": "https://github.com/R-YaTian/TYSS/releases/tag/v1.1.2"
+      },
+      "assets": [
+        {
+          "name": "TYSS.3dsx",
+          "format": "3dsx",
+          "size": 5345816,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.3dsx"
+        },
+        {
+          "name": "TYSS.cia",
+          "format": "cia",
+          "size": 5235648,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS.cia"
+        },
+        {
+          "name": "TYSS_mode3.cia",
+          "format": "cia",
+          "size": 5235648,
+          "download_url": "https://github.com/R-YaTian/TYSS/releases/download/v1.1.2/TYSS_mode3.cia"
         }
       ]
     },
@@ -1600,6 +1600,57 @@
       ]
     },
     {
+      "slug": "kaykcaputo-whats3ds",
+      "name": "Whats3DS",
+      "owner": "KaykCaputo",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
+      "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
+      "html_url": "https://github.com/KaykCaputo/Whats3DS",
+      "stars": 38,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "arm",
+        "c",
+        "devkitarm",
+        "devkitpro",
+        "embedded",
+        "embedded-software",
+        "embedded-systems",
+        "golang",
+        "homebrew",
+        "nintendo-3ds",
+        "retrogaming",
+        "wasi",
+        "wasm",
+        "webassembly",
+        "whats3ds",
+        "whatsapp",
+        "whatsapp-client",
+        "whatsmeow"
+      ],
+      "release": {
+        "tag_name": "v0.2.3",
+        "name": "v0.2.3",
+        "published_at": "2026-12-23T14:46:53Z",
+        "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.2.3"
+      },
+      "assets": [
+        {
+          "name": "whats3ds.3dsx",
+          "format": "3dsx",
+          "size": 45031596,
+          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.3dsx"
+        },
+        {
+          "name": "whats3ds.cia",
+          "format": "cia",
+          "size": 45482944,
+          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "3dstris-3dstris",
       "name": "3DStris",
       "owner": "3DStris",
@@ -1641,57 +1692,6 @@
           "format": "cia",
           "size": 492480,
           "download_url": "https://github.com/3DStris/3DStris/releases/download/v1.6.9/3dstris-1.6.9-f4d8a52.cia"
-        }
-      ]
-    },
-    {
-      "slug": "kaykcaputo-whats3ds",
-      "name": "Whats3DS",
-      "owner": "KaykCaputo",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
-      "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
-      "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 37,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "arm",
-        "c",
-        "devkitarm",
-        "devkitpro",
-        "embedded",
-        "embedded-software",
-        "embedded-systems",
-        "golang",
-        "homebrew",
-        "nintendo-3ds",
-        "retrogaming",
-        "wasi",
-        "wasm",
-        "webassembly",
-        "whats3ds",
-        "whatsapp",
-        "whatsapp-client",
-        "whatsmeow"
-      ],
-      "release": {
-        "tag_name": "v0.2.3",
-        "name": "v0.2.3",
-        "published_at": "2026-12-23T14:46:53Z",
-        "html_url": "https://github.com/KaykCaputo/Whats3DS/releases/tag/v0.2.3"
-      },
-      "assets": [
-        {
-          "name": "whats3ds.3dsx",
-          "format": "3dsx",
-          "size": 45031596,
-          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.3dsx"
-        },
-        {
-          "name": "whats3ds.cia",
-          "format": "cia",
-          "size": 45482944,
-          "download_url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.cia"
         }
       ]
     },
@@ -2008,7 +2008,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/237749443?v=4",
       "description": "Native moflex/MobiClip and CIA stereoscopic 3D video player for the Nintendo 3DS",
       "html_url": "https://github.com/brainphreak/clownsec-moflex-player",
-      "stars": 26,
+      "stars": 27,
       "topics": [
         "2ds",
         "3d",
@@ -2035,6 +2035,45 @@
           "format": "cia",
           "size": 6984640,
           "download_url": "https://github.com/brainphreak/clownsec-moflex-player/releases/download/v1.0/clownsec_player.cia"
+        }
+      ]
+    },
+    {
+      "slug": "ethanb100-sarecomp3ds",
+      "name": "SARecomp3DS",
+      "owner": "EthanB100",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/191284015?v=4",
+      "description": "Sonic Adventure (Dreamcast) on the New 3DS. Needs your own European disc.",
+      "html_url": "https://github.com/EthanB100/SARecomp3DS",
+      "stars": 26,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "dreamcast",
+        "game-port",
+        "new-3ds",
+        "nintendo-3ds",
+        "recomp",
+        "recompilation",
+        "retro-gaming",
+        "retrogaming",
+        "sonic",
+        "sonic-adventure",
+        "sonic-the-hedgehog",
+        "static-recompilation"
+      ],
+      "release": {
+        "tag_name": "v0.5.1",
+        "name": "Sonic Adventure 3DS v0.5.1",
+        "published_at": "2026-12-27T02:25:57Z",
+        "html_url": "https://github.com/EthanB100/SARecomp3DS/releases/tag/v0.5.1"
+      },
+      "assets": [
+        {
+          "name": "sarecomp3ds.cia",
+          "format": "cia",
+          "size": 38481344,
+          "download_url": "https://github.com/EthanB100/SARecomp3DS/releases/download/v0.5.1/sarecomp3ds.cia"
         }
       ]
     },
@@ -2171,6 +2210,43 @@
       ]
     },
     {
+      "slug": "deathbygin-2009scape-3ds",
+      "name": "2009scape-3ds",
+      "owner": "deathbygin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+      "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
+      "html_url": "https://github.com/deathbygin/2009scape-3ds",
+      "stars": 22,
+      "topics": [
+        "2009scape",
+        "3ds",
+        "3ds-homebrew",
+        "rsps",
+        "runescape",
+        "runescape-client"
+      ],
+      "release": {
+        "tag_name": "v1.3-beta",
+        "name": "v1.3-beta",
+        "published_at": "2026-12-27T01:05:59Z",
+        "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.3-beta"
+      },
+      "assets": [
+        {
+          "name": "2009scape-3ds.3dsx",
+          "format": "3dsx",
+          "size": 2251144,
+          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3-beta/2009scape-3ds.3dsx"
+        },
+        {
+          "name": "2009scape-3ds.cia",
+          "format": "cia",
+          "size": 1914816,
+          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3-beta/2009scape-3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "romualdyt-3decks",
       "name": "3Decks",
       "owner": "RomualdYT",
@@ -2203,6 +2279,35 @@
           "format": "cia",
           "size": 4158400,
           "download_url": "https://github.com/RomualdYT/3Decks/releases/download/v1.1.0/deck3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "mbaliver-ladxhd-3ds",
+      "name": "ladxhd-3ds",
+      "owner": "MBaliver",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
+      "description": "Link's Awakening DS HD: the Link's Awakening DX HD fan remake running natively on the New Nintendo 3DS, with a dual-screen interface",
+      "html_url": "https://github.com/MBaliver/ladxhd-3ds",
+      "stars": 20,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "homebrew",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v0.9.1",
+        "name": "Link's Awakening DS HD · Beta 0.9.1",
+        "published_at": "2026-12-14T20:31:55Z",
+        "html_url": "https://github.com/MBaliver/ladxhd-3ds/releases/tag/v0.9.1"
+      },
+      "assets": [
+        {
+          "name": "ladxhd3ds.cia",
+          "format": "cia",
+          "size": 5042112,
+          "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.1/ladxhd3ds.cia"
         }
       ]
     },
@@ -2299,43 +2404,6 @@
           "format": "cia",
           "size": 1369024,
           "download_url": "https://github.com/TricksterGuy/bottomless-block-barrage/releases/download/v0.2.0/bottomless-block-barrage.cia"
-        }
-      ]
-    },
-    {
-      "slug": "deathbygin-2009scape-3ds",
-      "name": "2009scape-3ds",
-      "owner": "deathbygin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
-      "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
-      "html_url": "https://github.com/deathbygin/2009scape-3ds",
-      "stars": 19,
-      "topics": [
-        "2009scape",
-        "3ds",
-        "3ds-homebrew",
-        "rsps",
-        "runescape",
-        "runescape-client"
-      ],
-      "release": {
-        "tag_name": "v1.2-beta",
-        "name": "v1.2-beta",
-        "published_at": "2026-12-26T04:18:51Z",
-        "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.2-beta"
-      },
-      "assets": [
-        {
-          "name": "2009scape-3ds.3dsx",
-          "format": "3dsx",
-          "size": 2211136,
-          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.2-beta/2009scape-3ds.3dsx"
-        },
-        {
-          "name": "2009scape-3ds.cia",
-          "format": "cia",
-          "size": 1886144,
-          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.2-beta/2009scape-3ds.cia"
         }
       ]
     },
@@ -2479,35 +2547,6 @@
           "format": "cia",
           "size": 10458048,
           "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "mbaliver-ladxhd-3ds",
-      "name": "ladxhd-3ds",
-      "owner": "MBaliver",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/34187537?v=4",
-      "description": "Link's Awakening DS HD: the Link's Awakening DX HD fan remake running natively on the New Nintendo 3DS, with a dual-screen interface",
-      "html_url": "https://github.com/MBaliver/ladxhd-3ds",
-      "stars": 18,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v0.9.1",
-        "name": "Link's Awakening DS HD · Beta 0.9.1",
-        "published_at": "2026-12-14T20:31:55Z",
-        "html_url": "https://github.com/MBaliver/ladxhd-3ds/releases/tag/v0.9.1"
-      },
-      "assets": [
-        {
-          "name": "ladxhd3ds.cia",
-          "format": "cia",
-          "size": 5042112,
-          "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.1/ladxhd3ds.cia"
         }
       ]
     },
@@ -2704,44 +2743,13 @@
       ]
     },
     {
-      "slug": "tuxsh-3ds_play_event_exporter",
-      "name": "3ds_play_event_exporter",
-      "owner": "TuxSH",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1922548?v=4",
-      "description": "PTM event log exporter (NAND savefile -> SD card text file)",
-      "html_url": "https://github.com/TuxSH/3ds_play_event_exporter",
-      "stars": 15,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "application",
-        "homebrew",
-        "nintendo-3ds",
-        "nintendo-3ds-homebrew"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "v1.0.0",
-        "published_at": "2025-11-24T18:20:56Z",
-        "html_url": "https://github.com/TuxSH/3ds_play_event_exporter/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "play_event_exporter.3dsx",
-          "format": "3dsx",
-          "size": 699596,
-          "download_url": "https://github.com/TuxSH/3ds_play_event_exporter/releases/download/v1.0.0/play_event_exporter.3dsx"
-        }
-      ]
-    },
-    {
       "slug": "akoi89-tgaa-3ds-english-patch",
       "name": "tgaa-3ds-english-patch",
       "owner": "Akoi89",
       "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
       "description": "Capcom's official English text, voices and art from The Great Ace Attorney Chronicles, carried onto the Japanese 3DS releases - including all the DLC, translated here for the first time. Built on senyarom/tgaa2-en-patch.",
       "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch",
-      "stars": 14,
+      "stars": 15,
       "topics": [
         "3ds",
         "ace-attorney",
@@ -2800,6 +2808,37 @@
           "format": "cia",
           "size": 40249728,
           "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-EN-DLC-v1.9q.cia"
+        }
+      ]
+    },
+    {
+      "slug": "tuxsh-3ds_play_event_exporter",
+      "name": "3ds_play_event_exporter",
+      "owner": "TuxSH",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1922548?v=4",
+      "description": "PTM event log exporter (NAND savefile -> SD card text file)",
+      "html_url": "https://github.com/TuxSH/3ds_play_event_exporter",
+      "stars": 15,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "application",
+        "homebrew",
+        "nintendo-3ds",
+        "nintendo-3ds-homebrew"
+      ],
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "v1.0.0",
+        "published_at": "2025-11-24T18:20:56Z",
+        "html_url": "https://github.com/TuxSH/3ds_play_event_exporter/releases/tag/v1.0.0"
+      },
+      "assets": [
+        {
+          "name": "play_event_exporter.3dsx",
+          "format": "3dsx",
+          "size": 699596,
+          "download_url": "https://github.com/TuxSH/3ds_play_event_exporter/releases/download/v1.0.0/play_event_exporter.3dsx"
         }
       ]
     },
@@ -3117,6 +3156,44 @@
       ]
     },
     {
+      "slug": "regularfoot-fez-3ds",
+      "name": "fez-3ds",
+      "owner": "regularfoot",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
+      "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
+      "html_url": "https://github.com/regularfoot/fez-3ds",
+      "stars": 11,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "citro3d",
+        "cpp",
+        "devkitpro",
+        "fez",
+        "game-port",
+        "homebrew",
+        "libctru",
+        "nintendo-3ds",
+        "nintendo3ds",
+        "port",
+        "stereoscopic-3d"
+      ],
+      "release": {
+        "tag_name": "v1.0.2",
+        "name": "FEZ³DS 1.0.2",
+        "published_at": "2026-12-25T11:58:43Z",
+        "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.2"
+      },
+      "assets": [
+        {
+          "name": "FEZ-Mini.cia",
+          "format": "cia",
+          "size": 907200,
+          "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.2/FEZ-Mini.cia"
+        }
+      ]
+    },
+    {
       "slug": "zoogie-uloader",
       "name": "uloader",
       "owner": "zoogie",
@@ -3274,44 +3351,6 @@
       ]
     },
     {
-      "slug": "regularfoot-fez-3ds",
-      "name": "fez-3ds",
-      "owner": "regularfoot",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
-      "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
-      "html_url": "https://github.com/regularfoot/fez-3ds",
-      "stars": 10,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "citro3d",
-        "cpp",
-        "devkitpro",
-        "fez",
-        "game-port",
-        "homebrew",
-        "libctru",
-        "nintendo-3ds",
-        "nintendo3ds",
-        "port",
-        "stereoscopic-3d"
-      ],
-      "release": {
-        "tag_name": "v1.0.2",
-        "name": "FEZ³DS 1.0.2",
-        "published_at": "2026-12-25T11:58:43Z",
-        "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.2"
-      },
-      "assets": [
-        {
-          "name": "FEZ-Mini.cia",
-          "format": "cia",
-          "size": 907200,
-          "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.2/FEZ-Mini.cia"
-        }
-      ]
-    },
-    {
       "slug": "ronokopl-ultimate-doom-launcher-3ds",
       "name": "ultimate-doom-launcher-3ds",
       "owner": "ronokopl",
@@ -3345,6 +3384,57 @@
           "format": "cia",
           "size": 3957696,
           "download_url": "https://github.com/ronokopl/ultimate-doom-launcher-3ds/releases/download/v1.0.1/doomlauncher3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "mirezepam-needy-girl-overdose-3ds-rom",
+      "name": "needy-girl-overdose-3ds-rom",
+      "owner": "Mirezepam",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/101729388?v=4",
+      "description": "Unofficial Nintendo 3DS fan port of NEEDY GIRL OVERDOSE — dual-screen , ES/EN/JA, C + Lua engine ",
+      "html_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom",
+      "stars": 9,
+      "topics": [
+        "3ds-homebrew",
+        "citro2d",
+        "devkitpro",
+        "fan-port",
+        "homebrew",
+        "lua",
+        "needy-girl-overdose",
+        "nintendo-3ds"
+      ],
+      "release": {
+        "tag_name": "v1.0.15",
+        "name": "v1.0.15 —   (normal y 3D)",
+        "published_at": "2026-10-28T15:24:38Z",
+        "html_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/tag/v1.0.15"
+      },
+      "assets": [
+        {
+          "name": "needy3ds_3d.3dsx",
+          "format": "3dsx",
+          "size": 886506488,
+          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_3d.3dsx"
+        },
+        {
+          "name": "needy3ds_3d.cia",
+          "format": "cia",
+          "size": 893723584,
+          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_3d.cia"
+        },
+        {
+          "name": "needy3ds_full.3dsx",
+          "format": "3dsx",
+          "size": 886506440,
+          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.3dsx"
+        },
+        {
+          "name": "needy3ds_full.cia",
+          "format": "cia",
+          "size": 893723584,
+          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.cia"
         }
       ]
     },
@@ -3635,6 +3725,37 @@
       ]
     },
     {
+      "slug": "frilxy-am2r_3ds_cn",
+      "name": "AM2R_3DS_CN",
+      "owner": "frilxy",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/41298432?v=4",
+      "description": "AM2R 的 New 3DS 中文整合版：完整汉化、下屏实时地图与画面模式适配，需自备游戏数据",
+      "html_url": "https://github.com/frilxy/AM2R_3DS_CN",
+      "stars": 7,
+      "topics": [
+        "3ds",
+        "am2r",
+        "chinese",
+        "homebrew",
+        "metroid",
+        "new3ds"
+      ],
+      "release": {
+        "tag_name": "v0.3.15",
+        "name": "v0.3.15",
+        "published_at": "2026-11-15T03:36:16Z",
+        "html_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/tag/v0.3.15"
+      },
+      "assets": [
+        {
+          "name": "am2r-v0.3.15.cia",
+          "format": "cia",
+          "size": 1287104,
+          "download_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/download/v0.3.15/am2r-v0.3.15.cia"
+        }
+      ]
+    },
+    {
       "slug": "kalilugu-hbmenu-plus",
       "name": "hbmenu-plus",
       "owner": "KaliLugu",
@@ -3659,57 +3780,6 @@
           "format": "3dsx",
           "size": 1790492,
           "download_url": "https://github.com/KaliLugu/hbmenu-plus/releases/download/v1.2.3/boot.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "mirezepam-needy-girl-overdose-3ds-rom",
-      "name": "needy-girl-overdose-3ds-rom",
-      "owner": "Mirezepam",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/101729388?v=4",
-      "description": "Unofficial Nintendo 3DS fan port of NEEDY GIRL OVERDOSE — dual-screen , ES/EN/JA, C + Lua engine ",
-      "html_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom",
-      "stars": 7,
-      "topics": [
-        "3ds-homebrew",
-        "citro2d",
-        "devkitpro",
-        "fan-port",
-        "homebrew",
-        "lua",
-        "needy-girl-overdose",
-        "nintendo-3ds"
-      ],
-      "release": {
-        "tag_name": "v1.0.15",
-        "name": "v1.0.15 —   (normal y 3D)",
-        "published_at": "2026-10-28T15:24:38Z",
-        "html_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/tag/v1.0.15"
-      },
-      "assets": [
-        {
-          "name": "needy3ds_3d.3dsx",
-          "format": "3dsx",
-          "size": 886506488,
-          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_3d.3dsx"
-        },
-        {
-          "name": "needy3ds_3d.cia",
-          "format": "cia",
-          "size": 893723584,
-          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_3d.cia"
-        },
-        {
-          "name": "needy3ds_full.3dsx",
-          "format": "3dsx",
-          "size": 886506440,
-          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.3dsx"
-        },
-        {
-          "name": "needy3ds_full.cia",
-          "format": "cia",
-          "size": 893723584,
-          "download_url": "https://github.com/Mirezepam/needy-girl-overdose-3ds-rom/releases/download/v1.0.15/needy3ds_full.cia"
         }
       ]
     },
@@ -3898,6 +3968,39 @@
       ]
     },
     {
+      "slug": "colbyshores-forsaken-3ds",
+      "name": "forsaken-3ds",
+      "owner": "colbyshores",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
+      "description": "Native Nintendo 3DS port of Forsaken (1998) and Forsaken Remastered: 60 fps stereoscopic 3D on Old and New 3DS, citro3d renderer, HD textures, Remastered levels and N64 bosses, online play, in-game updater.",
+      "html_url": "https://github.com/colbyshores/forsaken-3ds",
+      "stars": 6,
+      "topics": [
+        "3ds-homebrew",
+        "citro3d",
+        "devkitpro",
+        "forsaken",
+        "game-port",
+        "libctru",
+        "nintendo-3ds",
+        "stereoscopic-3d"
+      ],
+      "release": {
+        "tag_name": "v1.21.8",
+        "name": "v1.21.8",
+        "published_at": "2026-12-19T02:40:51Z",
+        "html_url": "https://github.com/colbyshores/forsaken-3ds/releases/tag/v1.21.8"
+      },
+      "assets": [
+        {
+          "name": "forsaken3ds-1.21.8.cia",
+          "format": "cia",
+          "size": 289899456,
+          "download_url": "https://github.com/colbyshores/forsaken-3ds/releases/download/v1.21.8/forsaken3ds-1.21.8.cia"
+        }
+      ]
+    },
+    {
       "slug": "electron271-grairc",
       "name": "grairc",
       "owner": "electron271",
@@ -3960,37 +4063,6 @@
           "format": "cia",
           "size": 263616,
           "download_url": "https://github.com/FreakyBigFoot/fbf-3ds-servers/releases/download/v0.0.1/FreakyBigFootServers.cia"
-        }
-      ]
-    },
-    {
-      "slug": "frilxy-am2r_3ds_cn",
-      "name": "AM2R_3DS_CN",
-      "owner": "frilxy",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/41298432?v=4",
-      "description": "AM2R 的 New 3DS 中文整合版：完整汉化、下屏实时地图与画面模式适配，需自备游戏数据",
-      "html_url": "https://github.com/frilxy/AM2R_3DS_CN",
-      "stars": 6,
-      "topics": [
-        "3ds",
-        "am2r",
-        "chinese",
-        "homebrew",
-        "metroid",
-        "new3ds"
-      ],
-      "release": {
-        "tag_name": "v0.3.15",
-        "name": "v0.3.15",
-        "published_at": "2026-11-15T03:36:16Z",
-        "html_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/tag/v0.3.15"
-      },
-      "assets": [
-        {
-          "name": "am2r-v0.3.15.cia",
-          "format": "cia",
-          "size": 1287104,
-          "download_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/download/v0.3.15/am2r-v0.3.15.cia"
         }
       ]
     },
@@ -4438,6 +4510,47 @@
       ]
     },
     {
+      "slug": "colbyshores-t2k",
+      "name": "t2k",
+      "owner": "colbyshores",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
+      "description": "T2K: Psychedelic Tube Shooter. A stereoscopic-native reimagining of Tempest 2000 for the Nintendo 3DS, with audio-reactive neon visuals, 100 levels and a touch-screen jukebox. Open-source C++ engine tuned for the original 3DS, sharing one game core with a Vulkan desktop build and an experimental OpenXR (VR) path.",
+      "html_url": "https://github.com/colbyshores/t2k",
+      "stars": 4,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "arcade-game",
+        "audio-reactive",
+        "citro3d",
+        "cpp",
+        "devkitpro",
+        "homebrew",
+        "homebrew-game",
+        "nintendo-3ds",
+        "openxr",
+        "shoot-em-up",
+        "stereoscopic-3d",
+        "tempest-2000",
+        "tube-shooter",
+        "vulkan"
+      ],
+      "release": {
+        "tag_name": "v1.10",
+        "name": "T2K v1.10",
+        "published_at": "2026-12-15T05:59:35Z",
+        "html_url": "https://github.com/colbyshores/t2k/releases/tag/v1.10"
+      },
+      "assets": [
+        {
+          "name": "t2k.cia",
+          "format": "cia",
+          "size": 230126528,
+          "download_url": "https://github.com/colbyshores/t2k/releases/download/v1.10/t2k.cia"
+        }
+      ]
+    },
+    {
       "slug": "cracko298-3dcaster",
       "name": "3DCaster",
       "owner": "Cracko298",
@@ -4535,6 +4648,55 @@
       ]
     },
     {
+      "slug": "luisigle97-zynkui",
+      "name": "ZynkUI",
+      "owner": "Luisigle97",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/87453386?v=4",
+      "description": "Unofficial 60 FPS dual-screen homebrew launcher by Luisigle97 for all 3DS & 2DS models (Old & New) — 0ms backgrounds, NDSP/CSND auto audio, GSPLCD brightness, QR installer & OTA Manager",
+      "html_url": "https://github.com/Luisigle97/ZynkUI",
+      "stars": 4,
+      "topics": [
+        "3ds-homebrew",
+        "cia",
+        "citro2d",
+        "cpp17",
+        "devkitarm",
+        "homebrew-launcher",
+        "luma3ds",
+        "new-3ds",
+        "nintendo-2ds",
+        "nintendo-3ds",
+        "old-3ds",
+        "qr-installer"
+      ],
+      "release": {
+        "tag_name": "v2.9.2",
+        "name": "ZynkUI v2.9.2",
+        "published_at": "2026-12-26T18:36:12Z",
+        "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v2.9.2"
+      },
+      "assets": [
+        {
+          "name": "ZynkUI.3dsx",
+          "format": "3dsx",
+          "size": 1429344,
+          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.9.2/ZynkUI.3dsx"
+        },
+        {
+          "name": "ZynkUI.cia",
+          "format": "cia",
+          "size": 1016768,
+          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.9.2/ZynkUI.cia"
+        },
+        {
+          "name": "ZynkUI_Manager.cia",
+          "format": "cia",
+          "size": 3367872,
+          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.9.2/ZynkUI_Manager.cia"
+        }
+      ]
+    },
+    {
       "slug": "meerok-meer-3dstify",
       "name": "Meer-3DStify",
       "owner": "meerok",
@@ -4590,23 +4752,23 @@
         "vnds"
       ],
       "release": {
-        "tag_name": "v1.0.0",
-        "name": "VN3DS v1.0.0",
-        "published_at": "2026-10-07T18:49:42Z",
-        "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.0.0"
+        "tag_name": "v1.1.0",
+        "name": "VN3DS v1.1.0",
+        "published_at": "2026-12-26T12:16:50Z",
+        "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.1.0"
       },
       "assets": [
         {
           "name": "VN3DS.3dsx",
           "format": "3dsx",
-          "size": 2090168,
-          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx"
+          "size": 2930532,
+          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.3dsx"
         },
         {
           "name": "VN3DS.cia",
           "format": "cia",
-          "size": 2253760,
-          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia"
+          "size": 3089344,
+          "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.cia"
         }
       ]
     },
@@ -4647,50 +4809,6 @@
           "format": "cia",
           "size": 671680,
           "download_url": "https://github.com/selloa/3DS-Random-Game-Launcher/releases/download/v0.2.2/3DS-Random-Game-Launcher-v0.2.2.cia"
-        }
-      ]
-    },
-    {
-      "slug": "soka575-wawa-wawictrl",
-      "name": "WAWIctrl",
-      "owner": "soka575-wawa",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
-      "description": "Use a Nintendo 3DS as a wireless controller for Android, Linux and Windows over local Wi-Fi.",
-      "html_url": "https://github.com/soka575-wawa/WAWIctrl",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "android",
-        "controller",
-        "homebrew",
-        "kotlin",
-        "linux",
-        "linux-mint",
-        "nintendo-3ds",
-        "shizuku",
-        "udp",
-        "windows",
-        "windows-10"
-      ],
-      "release": {
-        "tag_name": "1.3",
-        "name": "WAWIctrl 1.3 — Android, Nintendo 3DS, Windows and Linux",
-        "published_at": "2026-12-17T20:57:44Z",
-        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/1.3"
-      },
-      "assets": [
-        {
-          "name": "WAWIctrl.3dsx",
-          "format": "3dsx",
-          "size": 247132,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.3dsx"
-        },
-        {
-          "name": "WAWIctrl.cia",
-          "format": "cia",
-          "size": 773056,
-          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.cia"
         }
       ]
     },
@@ -4757,7 +4875,7 @@
       ],
       "release": {
         "tag_name": "v1.0.0",
-        "name": "v1.0.0 tag, current build 1.1.8 / DLC 0.3.4",
+        "name": "v1.0.0 tag, current build 1.1.9 / DLC 0.3.4",
         "published_at": "2026-09-04T22:42:56Z",
         "html_url": "https://github.com/Akoi89/puyopuyotetris-3ds-english-patch/releases/tag/v1.0.0"
       },
@@ -5088,6 +5206,79 @@
           "format": "3dsx",
           "size": 242768,
           "download_url": "https://github.com/Ryuzaki-MrL/MinimalistQuest3DS/releases/download/1.0/MinimalistQuest.3dsx"
+        }
+      ]
+    },
+    {
+      "slug": "soka575-wawa-wawictrl",
+      "name": "WAWIctrl",
+      "owner": "soka575-wawa",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/268796051?v=4",
+      "description": "Use a Nintendo 3DS as a wireless controller for Android, Linux and Windows over local Wi-Fi.",
+      "html_url": "https://github.com/soka575-wawa/WAWIctrl",
+      "stars": 3,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "android",
+        "controller",
+        "homebrew",
+        "kotlin",
+        "linux",
+        "linux-mint",
+        "nintendo-3ds",
+        "shizuku",
+        "udp",
+        "windows",
+        "windows-10"
+      ],
+      "release": {
+        "tag_name": "1.3",
+        "name": "WAWIctrl 1.3 — Android, Nintendo 3DS, Windows and Linux",
+        "published_at": "2026-12-17T20:57:44Z",
+        "html_url": "https://github.com/soka575-wawa/WAWIctrl/releases/tag/1.3"
+      },
+      "assets": [
+        {
+          "name": "WAWIctrl.3dsx",
+          "format": "3dsx",
+          "size": 247132,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.3dsx"
+        },
+        {
+          "name": "WAWIctrl.cia",
+          "format": "cia",
+          "size": 773056,
+          "download_url": "https://github.com/soka575-wawa/WAWIctrl/releases/download/1.3/WAWIctrl.cia"
+        }
+      ]
+    },
+    {
+      "slug": "xplaysgamesyt-solis",
+      "name": "Solis",
+      "owner": "xplaysgamesyt",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/221138730?v=4",
+      "description": "New 3DS Launcher inspired by the AYN Thor",
+      "html_url": "https://github.com/xplaysgamesyt/Solis",
+      "stars": 3,
+      "topics": [
+        "2ds",
+        "3ds",
+        "3ds-homebrew",
+        "3dsxl"
+      ],
+      "release": {
+        "tag_name": "v1.1",
+        "name": "V1.1",
+        "published_at": "2026-12-24T14:47:24Z",
+        "html_url": "https://github.com/xplaysgamesyt/Solis/releases/tag/v1.1"
+      },
+      "assets": [
+        {
+          "name": "Solis.v1.1.cia",
+          "format": "cia",
+          "size": 825280,
+          "download_url": "https://github.com/xplaysgamesyt/Solis/releases/download/v1.1/Solis.v1.1.cia"
         }
       ]
     },
@@ -5493,6 +5684,40 @@
           "format": "cia",
           "size": 41739200,
           "download_url": "https://github.com/Halyard-Interactive/sizzle-and-fizz/releases/download/v0.10.1/sizzlefizz.cia"
+        }
+      ]
+    },
+    {
+      "slug": "kellermartins-3ds-screenshot-viewer",
+      "name": "3ds-screenshot-viewer",
+      "owner": "KellerMartins",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/9971123?v=4",
+      "description": "Simple homebrew app for viewing screenshots taken with Luma3DS",
+      "html_url": "https://github.com/KellerMartins/3ds-screenshot-viewer",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "screenshot"
+      ],
+      "release": {
+        "tag_name": "v0.0.0",
+        "name": "v0.0.0",
+        "published_at": "2026-02-16T19:31:21Z",
+        "html_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/tag/v0.0.0"
+      },
+      "assets": [
+        {
+          "name": "ScreenshotViewer.cia",
+          "format": "cia",
+          "size": 613312,
+          "download_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/download/v0.0.0/ScreenshotViewer.cia"
+        },
+        {
+          "name": "ScreenshotViewer_dark.cia",
+          "format": "cia",
+          "size": 611264,
+          "download_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/download/v0.0.0/ScreenshotViewer_dark.cia"
         }
       ]
     },
@@ -6149,35 +6374,6 @@
       ]
     },
     {
-      "slug": "xplaysgamesyt-solis",
-      "name": "Solis",
-      "owner": "xplaysgamesyt",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/221138730?v=4",
-      "description": "New 3DS Launcher inspired by the AYN Thor",
-      "html_url": "https://github.com/xplaysgamesyt/Solis",
-      "stars": 2,
-      "topics": [
-        "2ds",
-        "3ds",
-        "3ds-homebrew",
-        "3dsxl"
-      ],
-      "release": {
-        "tag_name": "v1.1",
-        "name": "V1.1",
-        "published_at": "2026-12-24T14:47:24Z",
-        "html_url": "https://github.com/xplaysgamesyt/Solis/releases/tag/v1.1"
-      },
-      "assets": [
-        {
-          "name": "Solis.v1.1.cia",
-          "format": "cia",
-          "size": 825280,
-          "download_url": "https://github.com/xplaysgamesyt/Solis/releases/download/v1.1/Solis.v1.1.cia"
-        }
-      ]
-    },
-    {
       "slug": "3ds-pro-media-suite-procam",
       "name": "procam",
       "owner": "3DS-Pro-Media-Suite",
@@ -6546,40 +6742,6 @@
       ]
     },
     {
-      "slug": "kellermartins-3ds-screenshot-viewer",
-      "name": "3ds-screenshot-viewer",
-      "owner": "KellerMartins",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/9971123?v=4",
-      "description": "Simple homebrew app for viewing screenshots taken with Luma3DS",
-      "html_url": "https://github.com/KellerMartins/3ds-screenshot-viewer",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "screenshot"
-      ],
-      "release": {
-        "tag_name": "v0.0.0",
-        "name": "v0.0.0",
-        "published_at": "2026-02-16T19:31:21Z",
-        "html_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/tag/v0.0.0"
-      },
-      "assets": [
-        {
-          "name": "ScreenshotViewer.cia",
-          "format": "cia",
-          "size": 613312,
-          "download_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/download/v0.0.0/ScreenshotViewer.cia"
-        },
-        {
-          "name": "ScreenshotViewer_dark.cia",
-          "format": "cia",
-          "size": 611264,
-          "download_url": "https://github.com/KellerMartins/3ds-screenshot-viewer/releases/download/v0.0.0/ScreenshotViewer_dark.cia"
-        }
-      ]
-    },
-    {
       "slug": "lafiabrew-3ds_pokedash",
       "name": "3ds_pokedash",
       "owner": "lafiabrew",
@@ -6685,55 +6847,6 @@
           "format": "cia",
           "size": 1340352,
           "download_url": "https://github.com/larm504/SDLPoP-3DS/releases/download/v1.1/prince.cia"
-        }
-      ]
-    },
-    {
-      "slug": "luisigle97-zynkui",
-      "name": "ZynkUI",
-      "owner": "Luisigle97",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/87453386?v=4",
-      "description": "Unofficial 60 FPS dual-screen homebrew launcher by Luisigle97 for all 3DS & 2DS models (Old & New) — GSPLCD brightness, auto backgrounds, QR installer & OTA Manager",
-      "html_url": "https://github.com/Luisigle97/ZynkUI",
-      "stars": 1,
-      "topics": [
-        "3ds-homebrew",
-        "cia",
-        "citro2d",
-        "cpp17",
-        "devkitarm",
-        "homebrew-launcher",
-        "luma3ds",
-        "new-3ds",
-        "nintendo-2ds",
-        "nintendo-3ds",
-        "old-3ds",
-        "qr-installer"
-      ],
-      "release": {
-        "tag_name": "v2.3.0",
-        "name": "ZynkUI v2.3.0",
-        "published_at": "2026-12-26T04:28:50Z",
-        "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v2.3.0"
-      },
-      "assets": [
-        {
-          "name": "ZynkUI.3dsx",
-          "format": "3dsx",
-          "size": 1334124,
-          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.3.0/ZynkUI.3dsx"
-        },
-        {
-          "name": "ZynkUI.cia",
-          "format": "cia",
-          "size": 959424,
-          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.3.0/ZynkUI.cia"
-        },
-        {
-          "name": "ZynkUI_Manager.cia",
-          "format": "cia",
-          "size": 2425792,
-          "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v2.3.0/ZynkUI_Manager.cia"
         }
       ]
     },
@@ -7452,100 +7565,6 @@
           "format": "cia",
           "size": 1237952,
           "download_url": "https://github.com/Anriadev/layer-sketch-3d/releases/download/v1.1.0/LayerSketch3D.cia"
-        }
-      ]
-    },
-    {
-      "slug": "braydos-h-opencode3ds",
-      "name": "opencode3ds",
-      "owner": "braydos-h",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/171927556?v=4",
-      "description": "OpenCode Go coding assistant for Nintendo 3DS homebrew with SD card workspace tools.",
-      "html_url": "https://github.com/braydos-h/opencode3ds",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "ai-coding-assistant",
-        "devkitpro",
-        "homebrew",
-        "libctru",
-        "new-nintendo-3ds",
-        "nintendo-3ds",
-        "opencode"
-      ],
-      "release": {
-        "tag_name": "v0.3.0",
-        "name": "OpenCode 3DS v0.3.0",
-        "published_at": "2026-12-20T09:24:41Z",
-        "html_url": "https://github.com/braydos-h/opencode3ds/releases/tag/v0.3.0"
-      },
-      "assets": [
-        {
-          "name": "opencode3ds.3dsx",
-          "format": "3dsx",
-          "size": 1543388,
-          "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.3dsx"
-        },
-        {
-          "name": "opencode3ds.cia",
-          "format": "cia",
-          "size": 1110976,
-          "download_url": "https://github.com/braydos-h/opencode3ds/releases/download/v0.3.0/opencode3ds.cia"
-        }
-      ]
-    },
-    {
-      "slug": "crazykitty357-bmp2jpg-3ds",
-      "name": "bmp2jpg-3DS",
-      "owner": "CrazyKitty357",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/73915693?v=4",
-      "description": "a 3ds homebrew application for converting bitmaps to jpgs",
-      "html_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS",
-      "stars": 0,
-      "topics": [
-        "3ds-homebrew",
-        "3dsx"
-      ],
-      "release": {
-        "tag_name": "v1.1.0",
-        "name": "v1.1.0",
-        "published_at": "2025-07-21T00:32:06Z",
-        "html_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS/releases/tag/v1.1.0"
-      },
-      "assets": [
-        {
-          "name": "bmp2jpg.3dsx",
-          "format": "3dsx",
-          "size": 239488,
-          "download_url": "https://github.com/CrazyKitty357/bmp2jpg-3DS/releases/download/v1.1.0/bmp2jpg.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "cristonimus-islandays-translation",
-      "name": "islandays-translation",
-      "owner": "Cristonimus",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/52188915?v=4",
-      "description": "English machine Translation of the game Island Days.",
-      "html_url": "https://github.com/Cristonimus/islandays-translation",
-      "stars": 0,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "island-days"
-      ],
-      "release": {
-        "tag_name": "v2.2",
-        "name": "Island Days English Translation v2.2",
-        "published_at": "2026-12-17T17:39:46Z",
-        "html_url": "https://github.com/Cristonimus/islandays-translation/releases/tag/v2.2"
-      },
-      "assets": [
-        {
-          "name": "IslandDays-EN-v2.2-Update.cia",
-          "format": "cia",
-          "size": 47032256,
-          "download_url": "https://github.com/Cristonimus/islandays-translation/releases/download/v2.2/IslandDays-EN-v2.2-Update.cia"
         }
       ]
     }

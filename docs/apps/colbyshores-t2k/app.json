@@ -1,0 +1,41 @@
+{
+  "slug": "colbyshores-t2k",
+  "name": "t2k",
+  "owner": "colbyshores",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
+  "description": "T2K: Psychedelic Tube Shooter. A stereoscopic-native reimagining of Tempest 2000 for the Nintendo 3DS, with audio-reactive neon visuals, 100 levels and a touch-screen jukebox. Open-source C++ engine tuned for the original 3DS, sharing one game core with a Vulkan desktop build and an experimental OpenXR (VR) path.",
+  "html_url": "https://github.com/colbyshores/t2k",
+  "stars": 4,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "arcade-game",
+    "audio-reactive",
+    "citro3d",
+    "cpp",
+    "devkitpro",
+    "homebrew",
+    "homebrew-game",
+    "nintendo-3ds",
+    "openxr",
+    "shoot-em-up",
+    "stereoscopic-3d",
+    "tempest-2000",
+    "tube-shooter",
+    "vulkan"
+  ],
+  "release": {
+    "tag_name": "v1.10",
+    "name": "T2K v1.10",
+    "published_at": "2026-12-15T05:59:35Z",
+    "html_url": "https://github.com/colbyshores/t2k/releases/tag/v1.10"
+  },
+  "assets": [
+    {
+      "name": "t2k.cia",
+      "format": "cia",
+      "size": 230126528,
+      "download_url": "https://github.com/colbyshores/t2k/releases/download/v1.10/t2k.cia"
+    }
+  ]
+}

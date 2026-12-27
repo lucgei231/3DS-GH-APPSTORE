@@ -16,23 +16,23 @@
     "vnds"
   ],
   "release": {
-    "tag_name": "v1.0.0",
-    "name": "VN3DS v1.0.0",
-    "published_at": "2026-10-07T18:49:42Z",
-    "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.0.0"
+    "tag_name": "v1.1.0",
+    "name": "VN3DS v1.1.0",
+    "published_at": "2026-12-26T12:16:50Z",
+    "html_url": "https://github.com/Pedro8b/VN3DS/releases/tag/v1.1.0"
   },
   "assets": [
     {
       "name": "VN3DS.3dsx",
       "format": "3dsx",
-      "size": 2090168,
-      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx"
+      "size": 2930532,
+      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.3dsx"
     },
     {
       "name": "VN3DS.cia",
       "format": "cia",
-      "size": 2253760,
-      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia"
+      "size": 3089344,
+      "download_url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.cia"
     }
   ]
 }
