@@ -28,17 +28,23 @@
     "tslrcm"
   ],
   "release": {
-    "tag_name": "v1.0.11",
-    "name": "Deckwalk v1.0.11",
-    "published_at": "2026-12-22T21:01:14Z",
-    "html_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/tag/v1.0.11"
+    "tag_name": "v1.0.12",
+    "name": "Deckwalk v1.0.12",
+    "published_at": "2026-12-27T18:59:28Z",
+    "html_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/tag/v1.0.12"
   },
   "assets": [
     {
+      "name": "Deckwalk-Update.cia",
+      "format": "cia",
+      "size": 707328,
+      "download_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/download/v1.0.12/Deckwalk-Update.cia"
+    },
+    {
       "name": "Deckwalk.cia",
       "format": "cia",
-      "size": 881600,
-      "download_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/download/v1.0.11/Deckwalk.cia"
+      "size": 889792,
+      "download_url": "https://github.com/Lyaguf/kotor-2-3ds/releases/download/v1.0.12/Deckwalk.cia"
     }
   ]
 }

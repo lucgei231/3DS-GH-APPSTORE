@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/208718624?v=4",
   "description": "Free, unofficial New 3DS app for spelunkr.tv: retro cable TV from the Internet Archive, with the guide, chat, reactions and captions.",
   "html_url": "https://github.com/Weigh13/spelunkr-3ds",
-  "stars": 24,
+  "stars": 25,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -16,23 +16,23 @@
     "spelunkr"
   ],
   "release": {
-    "tag_name": "v1.2.2",
-    "name": "v1.2.2",
-    "published_at": "2026-12-14T18:34:44Z",
-    "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.2"
+    "tag_name": "v1.2.3",
+    "name": "v1.2.3",
+    "published_at": "2026-12-28T02:29:30Z",
+    "html_url": "https://github.com/Weigh13/spelunkr-3ds/releases/tag/v1.2.3"
   },
   "assets": [
     {
       "name": "spelunkr3ds.3dsx",
       "format": "3dsx",
-      "size": 2872436,
-      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.2/spelunkr3ds.3dsx"
+      "size": 2873732,
+      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.3/spelunkr3ds.3dsx"
     },
     {
       "name": "spelunkr3ds.cia",
       "format": "cia",
       "size": 2249664,
-      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.2/spelunkr3ds.cia"
+      "download_url": "https://github.com/Weigh13/spelunkr-3ds/releases/download/v1.2.3/spelunkr3ds.cia"
     }
   ]
 }

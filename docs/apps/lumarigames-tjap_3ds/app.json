@@ -14,23 +14,23 @@
     "tjaplayer"
   ],
   "release": {
-    "tag_name": "v2.4.5B",
-    "name": "TJAPlayer for 3DS v2.4.5(B)",
-    "published_at": "2026-12-15T20:18:28Z",
-    "html_url": "https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5B"
+    "tag_name": "v2.4.5C",
+    "name": "TJAPlayer for 3DS v2.4.5(C)",
+    "published_at": "2026-12-25T06:41:28Z",
+    "html_url": "https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5C"
   },
   "assets": [
     {
       "name": "TJAP_3DS.3dsx",
       "format": "3dsx",
-      "size": 10304088,
-      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx"
+      "size": 10313100,
+      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.3dsx"
     },
     {
       "name": "TJAP_3DS.cia",
       "format": "cia",
-      "size": 10458048,
-      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia"
+      "size": 10466240,
+      "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.cia"
     }
   ]
 }

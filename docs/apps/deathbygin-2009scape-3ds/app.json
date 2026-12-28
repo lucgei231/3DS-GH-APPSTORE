@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
   "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
   "html_url": "https://github.com/deathbygin/2009scape-3ds",
-  "stars": 22,
+  "stars": 23,
   "topics": [
     "2009scape",
     "3ds",
@@ -15,23 +15,23 @@
     "runescape-client"
   ],
   "release": {
-    "tag_name": "v1.3-beta",
-    "name": "v1.3-beta",
-    "published_at": "2026-12-27T01:05:59Z",
-    "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.3-beta"
+    "tag_name": "v1.3.1-beta",
+    "name": "v1.3.1-beta",
+    "published_at": "2026-12-27T22:59:44Z",
+    "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.3.1-beta"
   },
   "assets": [
     {
       "name": "2009scape-3ds.3dsx",
       "format": "3dsx",
-      "size": 2251144,
-      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3-beta/2009scape-3ds.3dsx"
+      "size": 2295012,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3.1-beta/2009scape-3ds.3dsx"
     },
     {
       "name": "2009scape-3ds.cia",
       "format": "cia",
-      "size": 1914816,
-      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3-beta/2009scape-3ds.cia"
+      "size": 1954240,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3.1-beta/2009scape-3ds.cia"
     }
   ]
 }

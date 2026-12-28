@@ -26,23 +26,23 @@
     "typescript"
   ],
   "release": {
-    "tag_name": "v0.3.90",
-    "name": "v0.3.90",
-    "published_at": "2026-12-17T23:03:30Z",
-    "html_url": "https://github.com/graypfroot/eff1gy/releases/tag/v0.3.90"
+    "tag_name": "v0.3.96",
+    "name": "v0.3.96",
+    "published_at": "2026-12-27T19:42:40Z",
+    "html_url": "https://github.com/graypfroot/eff1gy/releases/tag/v0.3.96"
   },
   "assets": [
     {
       "name": "Eff1gy-Link.3dsx",
       "format": "3dsx",
-      "size": 1011504,
-      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.3dsx"
+      "size": 1013572,
+      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.96/Eff1gy-Link.3dsx"
     },
     {
       "name": "Eff1gy-Link.cia",
       "format": "cia",
-      "size": 711104,
-      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.cia"
+      "size": 712640,
+      "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.96/Eff1gy-Link.cia"
     }
   ]
 }
