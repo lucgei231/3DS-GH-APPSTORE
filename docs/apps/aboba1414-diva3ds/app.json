@@ -1,0 +1,47 @@
+{
+  "slug": "aboba1414-diva3ds",
+  "name": "diva3ds",
+  "owner": "aboba1414",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/181554791?v=4",
+  "description": "Hatsune Miku: Project DIVA Extend — native Nintendo 3DS engine (diva3ds): source, installers and guide",
+  "html_url": "https://github.com/aboba1414/diva3ds",
+  "stars": 0,
+  "topics": [
+    "3ds-homebrew",
+    "c",
+    "citro3d",
+    "devkitpro",
+    "hatsune-miku",
+    "homebrew",
+    "native-port",
+    "nintendo-3ds",
+    "project-diva",
+    "reverse-engineering"
+  ],
+  "release": {
+    "tag_name": "v1.0",
+    "name": "diva3ds v1.0 (M34)",
+    "published_at": "2026-12-28T14:08:41Z",
+    "html_url": "https://github.com/aboba1414/diva3ds/releases/tag/v1.0"
+  },
+  "assets": [
+    {
+      "name": "diva3ds.3dsx",
+      "format": "3dsx",
+      "size": 649924,
+      "download_url": "https://github.com/aboba1414/diva3ds/releases/download/v1.0/diva3ds.3dsx"
+    },
+    {
+      "name": "diva3ds.cia",
+      "format": "cia",
+      "size": 646080,
+      "download_url": "https://github.com/aboba1414/diva3ds/releases/download/v1.0/diva3ds.cia"
+    },
+    {
+      "name": "diva3ds_o3ds.3dsx",
+      "format": "3dsx",
+      "size": 649908,
+      "download_url": "https://github.com/aboba1414/diva3ds/releases/download/v1.0/diva3ds_o3ds.3dsx"
+    }
+  ]
+}

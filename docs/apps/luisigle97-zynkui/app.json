@@ -3,9 +3,9 @@
   "name": "ZynkUI",
   "owner": "Luisigle97",
   "owner_avatar": "https://avatars.githubusercontent.com/u/87453386?v=4",
-  "description": "Unofficial 60 FPS dual-screen homebrew launcher by Luisigle97 for all 3DS & 2DS models (Old & New) — 0ms backgrounds, NDSP/CSND auto audio, GSPLCD brightness, QR installer & OTA Manager",
+  "description": "All-in-One 60 FPS Homebrew Launcher for Old & New Nintendo 3DS / 2DS with 3D Holograms, ZL Folders, Universal-DB, Wi-Fi FTP & StreetPass Plaza",
   "html_url": "https://github.com/Luisigle97/ZynkUI",
-  "stars": 6,
+  "stars": 7,
   "topics": [
     "3ds-homebrew",
     "cia",
@@ -21,29 +21,17 @@
     "qr-installer"
   ],
   "release": {
-    "tag_name": "v3.5.0",
-    "name": "ZynkUI v3.5.0",
-    "published_at": "2026-12-28T04:29:47Z",
-    "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v3.5.0"
+    "tag_name": "v5.0.1",
+    "name": "ZynkUI v5.0.1",
+    "published_at": "2026-12-29T05:17:51Z",
+    "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v5.0.1"
   },
   "assets": [
     {
-      "name": "ZynkUI.3dsx",
-      "format": "3dsx",
-      "size": 1610000,
-      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v3.5.0/ZynkUI.3dsx"
-    },
-    {
-      "name": "ZynkUI.cia",
-      "format": "cia",
-      "size": 1135552,
-      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v3.5.0/ZynkUI.cia"
-    },
-    {
       "name": "ZynkUI_Manager.cia",
       "format": "cia",
-      "size": 3556288,
-      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v3.5.0/ZynkUI_Manager.cia"
+      "size": 3834816,
+      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v5.0.1/ZynkUI_Manager.cia"
     }
   ]
 }

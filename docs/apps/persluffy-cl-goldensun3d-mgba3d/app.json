@@ -15,29 +15,29 @@
     "stereoscopic-3d"
   ],
   "release": {
-    "tag_name": "v0.1.7",
-    "name": "Golden Sun 3D + mGBA 3D v0.1.7",
-    "published_at": "2026-12-22T02:37:42Z",
-    "html_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/tag/v0.1.7"
+    "tag_name": "v0.1.8",
+    "name": "Golden Sun 3D + mGBA 3D v0.1.8",
+    "published_at": "2026-12-28T06:32:39Z",
+    "html_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/tag/v0.1.8"
   },
   "assets": [
     {
       "name": "GoldenSun3D.cia",
       "format": "cia",
-      "size": 1180608,
-      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/GoldenSun3D.cia"
+      "size": 1504704,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.8/GoldenSun3D.cia"
     },
     {
       "name": "mgba-medicion.3dsx",
       "format": "3dsx",
-      "size": 1735604,
-      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/mgba-medicion.3dsx"
+      "size": 2415656,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.8/mgba-medicion.3dsx"
     },
     {
       "name": "mgba.3dsx",
       "format": "3dsx",
-      "size": 1603540,
-      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.7/mgba.3dsx"
+      "size": 2297088,
+      "download_url": "https://github.com/persluffy-cl/GoldenSun3D-mGBA3D/releases/download/v0.1.8/mgba.3dsx"
     }
   ]
 }
