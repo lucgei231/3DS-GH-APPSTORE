@@ -3,9 +3,9 @@
   "name": "tgaa-3ds-english-patch",
   "owner": "Akoi89",
   "owner_avatar": "https://avatars.githubusercontent.com/u/91307941?v=4",
-  "description": "Capcom's official English text, voices and art from The Great Ace Attorney Chronicles, carried onto the Japanese 3DS releases - including all the DLC, translated here for the first time. Built on senyarom/tgaa2-en-patch.",
+  "description": "Capcom's official English text and voices from The Great Ace Attorney Chronicles carried onto the Japanese 3DS games, DLC included",
   "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch",
-  "stars": 15,
+  "stars": 16,
   "topics": [
     "3ds",
     "ace-attorney",
@@ -23,47 +23,47 @@
     "xdelta"
   ],
   "release": {
-    "tag_name": "v1.9v",
-    "name": "v1.9v",
-    "published_at": "2026-11-05T06:07:15Z",
-    "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/tag/v1.9v"
+    "tag_name": "v1.9w",
+    "name": "v1.9w",
+    "published_at": "2026-12-29T11:24:24Z",
+    "html_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/tag/v1.9w"
   },
   "assets": [
     {
-      "name": "TGAA1-base-3.4.5.cia",
+      "name": "TGAA1-base-3.4.7.cia",
       "format": "cia",
-      "size": 93455360,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-base-3.4.5.cia"
+      "size": 186389504,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA1-base-3.4.7.cia"
     },
     {
-      "name": "TGAA1-DLC-1.0.23.cia",
+      "name": "TGAA1-DLC-1.0.24.cia",
       "format": "cia",
-      "size": 326388736,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-DLC-1.0.23.cia"
+      "size": 326695936,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA1-DLC-1.0.24.cia"
     },
     {
-      "name": "TGAA1-EN-DLC-v1.9m.cia",
+      "name": "TGAA1-EN-DLC-v1.9w.cia",
       "format": "cia",
-      "size": 326388736,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA1-EN-DLC-v1.9m.cia"
+      "size": 326695936,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA1-EN-DLC-v1.9w.cia"
     },
     {
-      "name": "TGAA2-base-1.0.33.cia",
+      "name": "TGAA2-base-1.0.34.cia",
       "format": "cia",
-      "size": 88699904,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-base-1.0.33.cia"
+      "size": 94409728,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA2-base-1.0.34.cia"
     },
     {
-      "name": "TGAA2-DLC-1.0.19.cia",
+      "name": "TGAA2-DLC-1.0.20.cia",
       "format": "cia",
-      "size": 40249728,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-DLC-1.0.19.cia"
+      "size": 40274304,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA2-DLC-1.0.20.cia"
     },
     {
-      "name": "TGAA2-EN-DLC-v1.9q.cia",
+      "name": "TGAA2-EN-DLC-v1.9w.cia",
       "format": "cia",
-      "size": 40249728,
-      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9v/TGAA2-EN-DLC-v1.9q.cia"
+      "size": 40274304,
+      "download_url": "https://github.com/Akoi89/tgaa-3ds-english-patch/releases/download/v1.9w/TGAA2-EN-DLC-v1.9w.cia"
     }
   ]
 }

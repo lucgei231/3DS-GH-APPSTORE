@@ -21,17 +21,17 @@
     "qr-installer"
   ],
   "release": {
-    "tag_name": "v5.0.1",
-    "name": "ZynkUI v5.0.1",
-    "published_at": "2026-12-29T05:17:51Z",
-    "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v5.0.1"
+    "tag_name": "v5.4.0",
+    "name": "ZynkUI v5.4.0 ? Fast Chat + Guided Onboarding & Google Drive Setup",
+    "published_at": "2026-12-30T04:13:30Z",
+    "html_url": "https://github.com/Luisigle97/ZynkUI/releases/tag/v5.4.0"
   },
   "assets": [
     {
       "name": "ZynkUI_Manager.cia",
       "format": "cia",
-      "size": 3834816,
-      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v5.0.1/ZynkUI_Manager.cia"
+      "size": 4056000,
+      "download_url": "https://github.com/Luisigle97/ZynkUI/releases/download/v5.4.0/ZynkUI_Manager.cia"
     }
   ]
 }
