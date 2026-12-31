@@ -15,23 +15,23 @@
     "runescape-client"
   ],
   "release": {
-    "tag_name": "v1.3.2-beta",
-    "name": "v1.3.2-beta",
-    "published_at": "2026-12-28T14:00:51Z",
-    "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.3.2-beta"
+    "tag_name": "v1.4-beta",
+    "name": "v1.4-beta",
+    "published_at": "2026-12-30T04:52:51Z",
+    "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.4-beta"
   },
   "assets": [
     {
       "name": "2009scape-3ds.3dsx",
       "format": "3dsx",
-      "size": 2308200,
-      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3.2-beta/2009scape-3ds.3dsx"
+      "size": 2340812,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.4-beta/2009scape-3ds.3dsx"
     },
     {
       "name": "2009scape-3ds.cia",
       "format": "cia",
-      "size": 1962432,
-      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.3.2-beta/2009scape-3ds.cia"
+      "size": 1984960,
+      "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.4-beta/2009scape-3ds.cia"
     }
   ]
 }

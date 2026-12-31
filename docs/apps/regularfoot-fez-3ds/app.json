@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
   "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
   "html_url": "https://github.com/regularfoot/fez-3ds",
-  "stars": 16,
+  "stars": 18,
   "topics": [
     "3ds",
     "3ds-homebrew",

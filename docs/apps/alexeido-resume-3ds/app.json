@@ -1,0 +1,38 @@
+{
+  "slug": "alexeido-resume-3ds",
+  "name": "resume-3ds",
+  "owner": "Alexeido",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/99427949?v=4",
+  "description": "Pick up your game where you left off: syncs save data between several 3DS consoles running Luma3DS",
+  "html_url": "https://github.com/Alexeido/resume-3ds",
+  "stars": 8,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "homebrew",
+    "luma3ds",
+    "nintendo-3ds",
+    "save-sync",
+    "sysmodule"
+  ],
+  "release": {
+    "tag_name": "v0.5.1",
+    "name": "Resume 0.5.1 (beta)",
+    "published_at": "2026-12-30T22:07:04Z",
+    "html_url": "https://github.com/Alexeido/resume-3ds/releases/tag/v0.5.1"
+  },
+  "assets": [
+    {
+      "name": "Resume.3dsx",
+      "format": "3dsx",
+      "size": 3981288,
+      "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.1/Resume.3dsx"
+    },
+    {
+      "name": "Resume.cia",
+      "format": "cia",
+      "size": 4076480,
+      "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.1/Resume.cia"
+    }
+  ]
+}

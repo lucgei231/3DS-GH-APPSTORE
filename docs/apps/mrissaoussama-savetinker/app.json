@@ -17,23 +17,23 @@
     "windows"
   ],
   "release": {
-    "tag_name": "v0.6.0",
-    "name": "SaveTinker 0.6.0",
-    "published_at": "2026-12-18T11:00:17Z",
-    "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+    "tag_name": "v0.7.0",
+    "name": "SaveTinker 0.7.0",
+    "published_at": "2026-12-30T18:36:11Z",
+    "html_url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.7.0"
   },
   "assets": [
     {
       "name": "SaveTinker.3dsx",
       "format": "3dsx",
-      "size": 5103152,
-      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.3dsx"
+      "size": 5153016,
+      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.7.0/SaveTinker.3dsx"
     },
     {
       "name": "SaveTinker.cia",
       "format": "cia",
-      "size": 3216832,
-      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker.cia"
+      "size": 3245504,
+      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.7.0/SaveTinker.cia"
     }
   ]
 }
