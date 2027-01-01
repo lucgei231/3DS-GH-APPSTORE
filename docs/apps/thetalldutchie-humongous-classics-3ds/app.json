@@ -1,0 +1,32 @@
+{
+  "slug": "thetalldutchie-humongous-classics-3ds",
+  "name": "Humongous-Classics-3DS",
+  "owner": "thetalldutchie",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1344250?v=4",
+  "description": "An unofficial Nintendo 3DS launcher for your own Humongous Entertainment games. Powered by ScummVM, with a 3D carousel, 2D gameplay and an offline SD card builder.",
+  "html_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "homebrew",
+    "humongous-entertainment",
+    "luma",
+    "nintendo",
+    "nintendo-3ds",
+    "port"
+  ],
+  "release": {
+    "tag_name": "v1.2.1",
+    "name": "Humongous Classics 3DS v1.2.1 · One launcher for your PC adventures",
+    "published_at": "2026-12-27T19:30:25Z",
+    "html_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS/releases/tag/v1.2.1"
+  },
+  "assets": [
+    {
+      "name": "Humongous-Classics-v1.2.1.cia",
+      "format": "cia",
+      "size": 29479872,
+      "download_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS/releases/download/v1.2.1/Humongous-Classics-v1.2.1.cia"
+    }
+  ]
+}

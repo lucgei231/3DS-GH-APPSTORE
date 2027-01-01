@@ -14,17 +14,17 @@
     "static-recompilation"
   ],
   "release": {
-    "tag_name": "v2026-12-30",
-    "name": "StarCraft 64 for 3DS 2026-12-30",
-    "published_at": "2026-12-30T22:59:36Z",
-    "html_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/tag/v2026-12-30"
+    "tag_name": "v2026-12-31",
+    "name": "StarCraft 64 for 3DS 2026-12-31",
+    "published_at": "2026-12-31T16:29:51Z",
+    "html_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/tag/v2026-12-31"
   },
   "assets": [
     {
       "name": "sc64.3dsx",
       "format": "3dsx",
-      "size": 5645912,
-      "download_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/download/v2026-12-30/sc64.3dsx"
+      "size": 5647564,
+      "download_url": "https://github.com/Tamamo-no-Bae/StarCraft64-3DS/releases/download/v2026-12-31/sc64.3dsx"
     }
   ]
 }

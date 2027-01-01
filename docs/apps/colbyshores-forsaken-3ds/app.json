@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
   "description": "Native Nintendo 3DS port of Forsaken (1998) and Forsaken Remastered: 60 fps stereoscopic 3D on Old and New 3DS, citro3d renderer, HD textures, Remastered levels and N64 bosses, online play, in-game updater.",
   "html_url": "https://github.com/colbyshores/forsaken-3ds",
-  "stars": 6,
+  "stars": 7,
   "topics": [
     "3ds-homebrew",
     "citro3d",
@@ -17,17 +17,17 @@
     "stereoscopic-3d"
   ],
   "release": {
-    "tag_name": "v1.21.8",
-    "name": "v1.21.8",
-    "published_at": "2026-12-19T02:40:51Z",
-    "html_url": "https://github.com/colbyshores/forsaken-3ds/releases/tag/v1.21.8"
+    "tag_name": "v1.21.12",
+    "name": "v1.21.12",
+    "published_at": "2026-12-31T15:59:18Z",
+    "html_url": "https://github.com/colbyshores/forsaken-3ds/releases/tag/v1.21.12"
   },
   "assets": [
     {
-      "name": "forsaken3ds-1.21.8.cia",
+      "name": "forsaken3ds.cia",
       "format": "cia",
-      "size": 289899456,
-      "download_url": "https://github.com/colbyshores/forsaken-3ds/releases/download/v1.21.8/forsaken3ds-1.21.8.cia"
+      "size": 289919936,
+      "download_url": "https://github.com/colbyshores/forsaken-3ds/releases/download/v1.21.12/forsaken3ds.cia"
     }
   ]
 }

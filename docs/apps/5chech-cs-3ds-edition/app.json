@@ -1,0 +1,41 @@
+{
+  "slug": "5chech-cs-3ds-edition",
+  "name": "CS-3DS-Edition",
+  "owner": "5chech",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/187994534?v=4",
+  "description": "Counter-Strike 1.6 on New Nintendo 3DS at 60 FPS, with map loads as fast as 5s. Offline bots, local Wi-Fi and stereoscopic 3D.",
+  "html_url": "https://github.com/5chech/CS-3DS-Edition",
+  "stars": 1,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "counter-strike",
+    "counter-strike-1-6",
+    "counterstrike",
+    "cs16",
+    "devkitpro-3ds",
+    "first-person-shooter",
+    "game-port",
+    "homebrew",
+    "multiplayer",
+    "new-3ds",
+    "nintendo-3ds",
+    "nintendo-3ds-games",
+    "nintendo-3ds-homebrew",
+    "xash3d"
+  ],
+  "release": {
+    "tag_name": "1.0.0",
+    "name": "CS 3DS Edition 1.0.0",
+    "published_at": "2026-12-31T00:23:03Z",
+    "html_url": "https://github.com/5chech/CS-3DS-Edition/releases/tag/1.0.0"
+  },
+  "assets": [
+    {
+      "name": "CS-3DS-Edition.cia",
+      "format": "cia",
+      "size": 18875328,
+      "download_url": "https://github.com/5chech/CS-3DS-Edition/releases/download/1.0.0/CS-3DS-Edition.cia"
+    }
+  ]
+}

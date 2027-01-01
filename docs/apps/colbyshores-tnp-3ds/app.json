@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
   "description": "Take No Prisoners (Raven Software, 1998) rebuilt in C as a native port for Nintendo 3DS and Linux. The goal: the whole game, playing as the original does, on Old and New 3DS. Stereoscopic 3D, coloured light, touch-screen map and inventory, remade HD textures, Wi-Fi multiplayer with PC, self-updating. Needs your own copy of the PC game.",
   "html_url": "https://github.com/colbyshores/tnp-3ds",
-  "stars": 1,
+  "stars": 2,
   "topics": [
     "3ds-homebrew",
     "citro3d",
@@ -21,17 +21,17 @@
     "take-no-prisoners"
   ],
   "release": {
-    "tag_name": "v1.00",
-    "name": "Take No Prisoners 1.00",
-    "published_at": "2026-12-26T14:25:55Z",
-    "html_url": "https://github.com/colbyshores/tnp-3ds/releases/tag/v1.00"
+    "tag_name": "v1.03",
+    "name": "Take No Prisoners 1.03",
+    "published_at": "2026-12-31T07:12:39Z",
+    "html_url": "https://github.com/colbyshores/tnp-3ds/releases/tag/v1.03"
   },
   "assets": [
     {
       "name": "tnp.cia",
       "format": "cia",
-      "size": 1819584,
-      "download_url": "https://github.com/colbyshores/tnp-3ds/releases/download/v1.00/tnp.cia"
+      "size": 291701696,
+      "download_url": "https://github.com/colbyshores/tnp-3ds/releases/download/v1.03/tnp.cia"
     }
   ]
 }

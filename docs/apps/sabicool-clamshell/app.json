@@ -15,23 +15,23 @@
     "spaced-repetition"
   ],
   "release": {
-    "tag_name": "v1.2.1",
-    "name": "Clamshell v1.2.1",
-    "published_at": "2026-12-16T12:28:16Z",
-    "html_url": "https://github.com/Sabicool/clamshell/releases/tag/v1.2.1"
+    "tag_name": "v1.2.3",
+    "name": "Clamshell v1.2.3",
+    "published_at": "2026-12-31T10:54:15Z",
+    "html_url": "https://github.com/Sabicool/clamshell/releases/tag/v1.2.3"
   },
   "assets": [
     {
       "name": "clamshell.3dsx",
       "format": "3dsx",
-      "size": 21951476,
-      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.3dsx"
+      "size": 21956828,
+      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.3/clamshell.3dsx"
     },
     {
       "name": "clamshell.cia",
       "format": "cia",
-      "size": 13931456,
-      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.1/clamshell.cia"
+      "size": 13935552,
+      "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.3/clamshell.cia"
     }
   ]
 }
