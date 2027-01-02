@@ -1,0 +1,35 @@
+{
+  "slug": "auseong325-design-3ds-fliptune",
+  "name": "3DS-Fliptune",
+  "owner": "auseong325-design",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/334982640?v=4",
+  "description": "3DS Fliptune 1.1.27 for the Nintendo 3DS and 2DS families. 374 music extensions on original models, 383 on New models, 36 themes, 58 languages, lyrics and Wi-Fi sync with Windows. 닌텐도 3DS용 음악 플레이어.",
+  "html_url": "https://github.com/auseong325-design/3DS-Fliptune",
+  "stars": 7,
+  "topics": [
+    "3ds",
+    "3ds-homebrew",
+    "flac",
+    "homebrew",
+    "korean",
+    "mp3-player",
+    "music-player",
+    "new-3ds",
+    "nintendo-3ds",
+    "rust"
+  ],
+  "release": {
+    "tag_name": "v1.1.27",
+    "name": "3DS Fliptune 1.1.27",
+    "published_at": "2027-01-01T04:57:27Z",
+    "html_url": "https://github.com/auseong325-design/3DS-Fliptune/releases/tag/v1.1.27"
+  },
+  "assets": [
+    {
+      "name": "fliptune.cia",
+      "format": "cia",
+      "size": 99861440,
+      "download_url": "https://github.com/auseong325-design/3DS-Fliptune/releases/download/v1.1.27/fliptune.cia"
+    }
+  ]
+}

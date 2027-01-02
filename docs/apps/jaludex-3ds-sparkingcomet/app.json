@@ -5,7 +5,7 @@
   "owner_avatar": "https://avatars.githubusercontent.com/u/53153684?v=4",
   "description": "Native Nintendo 3DS  port/demake of DBZ Budokai Tenkaichi 3",
   "html_url": "https://github.com/Jaludex/3ds-SparkingComet",
-  "stars": 4,
+  "stars": 7,
   "topics": [
     "3ds",
     "3ds-homebrew",
@@ -15,17 +15,17 @@
     "port"
   ],
   "release": {
-    "tag_name": "v0.2.2",
-    "name": "3ds-SparkingComet v0.2.2",
-    "published_at": "2026-12-27T07:48:08Z",
-    "html_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/tag/v0.2.2"
+    "tag_name": "v0.3.0",
+    "name": "3ds-SparkingComet v0.3.0",
+    "published_at": "2027-01-02T00:19:18Z",
+    "html_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/tag/v0.3.0"
   },
   "assets": [
     {
-      "name": "3ds-SparkingComet-0.2.2-o3ds.3dsx",
+      "name": "3ds-SparkingComet-0.3.0-o3ds.3dsx",
       "format": "3dsx",
-      "size": 1940800,
-      "download_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/download/v0.2.2/3ds-SparkingComet-0.2.2-o3ds.3dsx"
+      "size": 2407772,
+      "download_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/download/v0.3.0/3ds-SparkingComet-0.3.0-o3ds.3dsx"
     }
   ]
 }

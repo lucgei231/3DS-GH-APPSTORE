@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T05:17:07Z",
+  "generated_at": "2027-01-02T04:46:41Z",
   "source": "GitHub repository topics, pinned repositories, and latest releases",
   "apps": [
     {
@@ -86,7 +86,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49733679?v=4",
       "description": "An easy to use app for installing and updating 3DS homebrew",
       "html_url": "https://github.com/Universal-Team/Universal-Updater",
-      "stars": 1374,
+      "stars": 1375,
       "topics": [
         "3ds",
         "cpp",
@@ -288,7 +288,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "html_url": "https://github.com/ankushKun/3dsDL",
-      "stars": 323,
+      "stars": 322,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -411,7 +411,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/29783694?v=4",
       "description": "A fanmade Balatro clone for the 3DS",
       "html_url": "https://github.com/idkhan/Balatro3DS",
-      "stars": 252,
+      "stars": 255,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -522,7 +522,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/38209425?v=4",
       "description": "Record your whole Nintendo 3DS screen — games, HOME Menu and apps, both screens with sound — with a Luma3DS sysmodule. Converts recordings to MP4 on the console and sends them to your phone over Wi-Fi via QR code. Old & New 3DS.",
       "html_url": "https://github.com/BolgarMaxym97/3ds-recorder",
-      "stars": 187,
+      "stars": 189,
       "topics": [
         "3ds",
         "devkitpro",
@@ -562,7 +562,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/164041972?v=4",
       "description": "A mobile-inspired, multi-function Alarm clock built for Nintendo 3DS family",
       "html_url": "https://github.com/piracyiskey/3DS-Alarm-Clock",
-      "stars": 178,
+      "stars": 179,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -887,7 +887,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/50258860?v=4",
       "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
       "html_url": "https://github.com/ankushKun/sh23ds",
-      "stars": 129,
+      "stars": 131,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1018,7 +1018,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/178829537?v=4",
       "description": "repo for a cool music player that i made!",
       "html_url": "https://github.com/mkworldbigfan/Fruit-Tunes",
-      "stars": 83,
+      "stars": 85,
       "topics": [
         "2ds",
         "3ds",
@@ -1573,7 +1573,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/49660516?v=4",
       "description": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "html_url": "https://github.com/KaykCaputo/Whats3DS",
-      "stars": 39,
+      "stars": 40,
       "topics": [
         "3ds",
         "3ds-homebrew",
@@ -1772,6 +1772,48 @@
       ]
     },
     {
+      "slug": "xe-ga-slaythespire3ds",
+      "name": "SlayTheSpire3DS",
+      "owner": "Xe-ga",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/354566216?v=4",
+      "description": "Unofficial Slay the Spire port for Nintendo 3DS and 2DS. Build a CIA locally from your Windows Steam installation.",
+      "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS",
+      "stars": 36,
+      "topics": [
+        "3ds-homebrew",
+        "deckbuilder",
+        "homebrew",
+        "nintendo-3ds",
+        "slay-the-spire"
+      ],
+      "release": {
+        "tag_name": "v1.0.4",
+        "name": "StS3D 1.0.4 · Community Update + The Hermit | UPD 1.0.5",
+        "published_at": "2026-12-27T17:12:25Z",
+        "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/tag/v1.0.4"
+      },
+      "assets": [
+        {
+          "name": "StS3D-1.0.4-Update.cia",
+          "format": "cia",
+          "size": 916224,
+          "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.4/StS3D-1.0.4-Update.cia"
+        },
+        {
+          "name": "StS3D-1.0.5-Update.cia",
+          "format": "cia",
+          "size": 920832,
+          "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.4/StS3D-1.0.5-Update.cia"
+        },
+        {
+          "name": "StS3D-The-Hermit-DLC.cia",
+          "format": "cia",
+          "size": 6920448,
+          "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.4/StS3D-The-Hermit-DLC.cia"
+        }
+      ]
+    },
+    {
       "slug": "jeffrulz-openhcl",
       "name": "OpenHCL",
       "owner": "JeffRuLz",
@@ -1826,42 +1868,6 @@
           "format": "cia",
           "size": 1024960,
           "download_url": "https://github.com/flarn2006/GraphCalc3DS/releases/download/v1.5.1/GraphCalc3DS.cia"
-        }
-      ]
-    },
-    {
-      "slug": "xe-ga-slaythespire3ds",
-      "name": "SlayTheSpire3DS",
-      "owner": "Xe-ga",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/354566216?v=4",
-      "description": "Unofficial Slay the Spire port for Nintendo 3DS and 2DS. Build a CIA locally from your Windows Steam installation.",
-      "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS",
-      "stars": 34,
-      "topics": [
-        "3ds-homebrew",
-        "deckbuilder",
-        "homebrew",
-        "nintendo-3ds",
-        "slay-the-spire"
-      ],
-      "release": {
-        "tag_name": "v1.0.4",
-        "name": "StS3D 1.0.4 · Community Update + The Hermit",
-        "published_at": "2026-12-27T17:12:25Z",
-        "html_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/tag/v1.0.4"
-      },
-      "assets": [
-        {
-          "name": "StS3D-1.0.4-Update.cia",
-          "format": "cia",
-          "size": 916224,
-          "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.4/StS3D-1.0.4-Update.cia"
-        },
-        {
-          "name": "StS3D-The-Hermit-DLC.cia",
-          "format": "cia",
-          "size": 6920448,
-          "download_url": "https://github.com/Xe-ga/SlayTheSpire3DS/releases/download/v1.0.4/StS3D-The-Hermit-DLC.cia"
         }
       ]
     },
@@ -1966,6 +1972,45 @@
       ]
     },
     {
+      "slug": "ethanb100-sarecomp3ds",
+      "name": "SARecomp3DS",
+      "owner": "EthanB100",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/191284015?v=4",
+      "description": "Sonic Adventure (Dreamcast) on the New 3DS. Needs your own European disc.",
+      "html_url": "https://github.com/EthanB100/SARecomp3DS",
+      "stars": 29,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "dreamcast",
+        "game-port",
+        "new-3ds",
+        "nintendo-3ds",
+        "recomp",
+        "recompilation",
+        "retro-gaming",
+        "retrogaming",
+        "sonic",
+        "sonic-adventure",
+        "sonic-the-hedgehog",
+        "static-recompilation"
+      ],
+      "release": {
+        "tag_name": "v0.5.2",
+        "name": "Sonic Adventure 3DS v0.5.2",
+        "published_at": "2026-12-28T16:32:59Z",
+        "html_url": "https://github.com/EthanB100/SARecomp3DS/releases/tag/v0.5.2"
+      },
+      "assets": [
+        {
+          "name": "sarecomp3ds.cia",
+          "format": "cia",
+          "size": 38567360,
+          "download_url": "https://github.com/EthanB100/SARecomp3DS/releases/download/v0.5.2/sarecomp3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "njlent-tougelike-3ds-pub",
       "name": "tougelike-3ds-pub",
       "owner": "njlent",
@@ -2004,45 +2049,6 @@
           "format": "cia",
           "size": 52868032,
           "download_url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.75/tougelike.cia"
-        }
-      ]
-    },
-    {
-      "slug": "ethanb100-sarecomp3ds",
-      "name": "SARecomp3DS",
-      "owner": "EthanB100",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/191284015?v=4",
-      "description": "Sonic Adventure (Dreamcast) on the New 3DS. Needs your own European disc.",
-      "html_url": "https://github.com/EthanB100/SARecomp3DS",
-      "stars": 28,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "dreamcast",
-        "game-port",
-        "new-3ds",
-        "nintendo-3ds",
-        "recomp",
-        "recompilation",
-        "retro-gaming",
-        "retrogaming",
-        "sonic",
-        "sonic-adventure",
-        "sonic-the-hedgehog",
-        "static-recompilation"
-      ],
-      "release": {
-        "tag_name": "v0.5.2",
-        "name": "Sonic Adventure 3DS v0.5.2",
-        "published_at": "2026-12-28T16:32:59Z",
-        "html_url": "https://github.com/EthanB100/SARecomp3DS/releases/tag/v0.5.2"
-      },
-      "assets": [
-        {
-          "name": "sarecomp3ds.cia",
-          "format": "cia",
-          "size": 38567360,
-          "download_url": "https://github.com/EthanB100/SARecomp3DS/releases/download/v0.5.2/sarecomp3ds.cia"
         }
       ]
     },
@@ -2150,6 +2156,43 @@
       ]
     },
     {
+      "slug": "deathbygin-2009scape-3ds",
+      "name": "2009scape-3ds",
+      "owner": "deathbygin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+      "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
+      "html_url": "https://github.com/deathbygin/2009scape-3ds",
+      "stars": 24,
+      "topics": [
+        "2009scape",
+        "3ds",
+        "3ds-homebrew",
+        "rsps",
+        "runescape",
+        "runescape-client"
+      ],
+      "release": {
+        "tag_name": "v1.6-beta",
+        "name": "v1.6-beta",
+        "published_at": "2027-01-01T07:32:04Z",
+        "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.6-beta"
+      },
+      "assets": [
+        {
+          "name": "2009scape-3ds.3dsx",
+          "format": "3dsx",
+          "size": 2436100,
+          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.6-beta/2009scape-3ds.3dsx"
+        },
+        {
+          "name": "2009scape-3ds.cia",
+          "format": "cia",
+          "size": 2559936,
+          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.6-beta/2009scape-3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "hax0kartik-wolf4sdl-3ds",
       "name": "wolf4sdl-3ds",
       "owner": "hax0kartik",
@@ -2216,43 +2259,6 @@
       ]
     },
     {
-      "slug": "deathbygin-2009scape-3ds",
-      "name": "2009scape-3ds",
-      "owner": "deathbygin",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
-      "description": "A native New 3DS client for 2009scape and other 530-revision vanilla servers.",
-      "html_url": "https://github.com/deathbygin/2009scape-3ds",
-      "stars": 23,
-      "topics": [
-        "2009scape",
-        "3ds",
-        "3ds-homebrew",
-        "rsps",
-        "runescape",
-        "runescape-client"
-      ],
-      "release": {
-        "tag_name": "v1.5-beta",
-        "name": "v1.5-beta",
-        "published_at": "2026-12-31T21:22:24Z",
-        "html_url": "https://github.com/deathbygin/2009scape-3ds/releases/tag/v1.5-beta"
-      },
-      "assets": [
-        {
-          "name": "2009scape-3ds.3dsx",
-          "format": "3dsx",
-          "size": 2378780,
-          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.5-beta/2009scape-3ds.3dsx"
-        },
-        {
-          "name": "2009scape-3ds.cia",
-          "format": "cia",
-          "size": 2012096,
-          "download_url": "https://github.com/deathbygin/2009scape-3ds/releases/download/v1.5-beta/2009scape-3ds.cia"
-        }
-      ]
-    },
-    {
       "slug": "mbaliver-ladxhd-3ds",
       "name": "ladxhd-3ds",
       "owner": "MBaliver",
@@ -2278,6 +2284,44 @@
           "format": "cia",
           "size": 5042112,
           "download_url": "https://github.com/MBaliver/ladxhd-3ds/releases/download/v0.9.1/ladxhd3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "regularfoot-fez-3ds",
+      "name": "fez-3ds",
+      "owner": "regularfoot",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
+      "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
+      "html_url": "https://github.com/regularfoot/fez-3ds",
+      "stars": 21,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "citro3d",
+        "cpp",
+        "devkitpro",
+        "fez",
+        "game-port",
+        "homebrew",
+        "libctru",
+        "nintendo-3ds",
+        "nintendo3ds",
+        "port",
+        "stereoscopic-3d"
+      ],
+      "release": {
+        "tag_name": "v1.0.3",
+        "name": "FEZ³DS 1.0.3",
+        "published_at": "2026-12-28T11:33:25Z",
+        "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.3"
+      },
+      "assets": [
+        {
+          "name": "FEZ-Mini.cia",
+          "format": "cia",
+          "size": 950208,
+          "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.3/FEZ-Mini.cia"
         }
       ]
     },
@@ -2488,51 +2532,13 @@
       ]
     },
     {
-      "slug": "regularfoot-fez-3ds",
-      "name": "fez-3ds",
-      "owner": "regularfoot",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/12699757?v=4",
-      "description": "FEZ³DS — Unofficial native C++ port of FEZ for Nintendo 3DS with stereoscopic 3D. Requires your own PC copy of FEZ.",
-      "html_url": "https://github.com/regularfoot/fez-3ds",
-      "stars": 19,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "citro3d",
-        "cpp",
-        "devkitpro",
-        "fez",
-        "game-port",
-        "homebrew",
-        "libctru",
-        "nintendo-3ds",
-        "nintendo3ds",
-        "port",
-        "stereoscopic-3d"
-      ],
-      "release": {
-        "tag_name": "v1.0.3",
-        "name": "FEZ³DS 1.0.3",
-        "published_at": "2026-12-28T11:33:25Z",
-        "html_url": "https://github.com/regularfoot/fez-3ds/releases/tag/v1.0.3"
-      },
-      "assets": [
-        {
-          "name": "FEZ-Mini.cia",
-          "format": "cia",
-          "size": 950208,
-          "download_url": "https://github.com/regularfoot/fez-3ds/releases/download/v1.0.3/FEZ-Mini.cia"
-        }
-      ]
-    },
-    {
       "slug": "deathbygin-pixeldungeon-3ds",
       "name": "pixeldungeon-3ds",
       "owner": "deathbygin",
       "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
       "description": "Vibe-coded Pixel Dungeon port for Nintendo 3DS",
       "html_url": "https://github.com/deathbygin/pixeldungeon-3ds",
-      "stars": 18,
+      "stars": 19,
       "topics": [
         "3ds",
         "3ds-homebrew"
@@ -2555,42 +2561,6 @@
           "format": "cia",
           "size": 4346816,
           "download_url": "https://github.com/deathbygin/pixeldungeon-3ds/releases/download/release/PixelDungeon.cia"
-        }
-      ]
-    },
-    {
-      "slug": "lumarigames-tjap_3ds",
-      "name": "TJAP_3DS",
-      "owner": "LuMariGames",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/176740851?v=4",
-      "description": "TJAPlayer for 3DS Desu",
-      "html_url": "https://github.com/LuMariGames/TJAP_3DS",
-      "stars": 18,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "game",
-        "tja",
-        "tjaplayer"
-      ],
-      "release": {
-        "tag_name": "v2.4.5C",
-        "name": "TJAPlayer for 3DS v2.4.5(C)",
-        "published_at": "2026-12-25T06:41:28Z",
-        "html_url": "https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5C"
-      },
-      "assets": [
-        {
-          "name": "TJAP_3DS.3dsx",
-          "format": "3dsx",
-          "size": 10313100,
-          "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.3dsx"
-        },
-        {
-          "name": "TJAP_3DS.cia",
-          "format": "cia",
-          "size": 10466240,
-          "download_url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.cia"
         }
       ]
     },
@@ -2904,23 +2874,23 @@
         "sysmodule"
       ],
       "release": {
-        "tag_name": "v0.5.4",
-        "name": "Resume 0.5.4 (beta)",
-        "published_at": "2026-12-31T13:45:26Z",
-        "html_url": "https://github.com/Alexeido/resume-3ds/releases/tag/v0.5.4"
+        "tag_name": "v0.5.6",
+        "name": "Resume 0.5.6 (beta)",
+        "published_at": "2027-01-02T02:10:26Z",
+        "html_url": "https://github.com/Alexeido/resume-3ds/releases/tag/v0.5.6"
       },
       "assets": [
         {
           "name": "Resume.3dsx",
           "format": "3dsx",
-          "size": 4098484,
-          "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.4/Resume.3dsx"
+          "size": 4166208,
+          "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.6/Resume.3dsx"
         },
         {
           "name": "Resume.cia",
           "format": "cia",
-          "size": 4191168,
-          "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.4/Resume.cia"
+          "size": 4248512,
+          "download_url": "https://github.com/Alexeido/resume-3ds/releases/download/v0.5.6/Resume.cia"
         }
       ]
     },
@@ -3811,6 +3781,41 @@
       ]
     },
     {
+      "slug": "auseong325-design-3ds-fliptune",
+      "name": "3DS-Fliptune",
+      "owner": "auseong325-design",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/334982640?v=4",
+      "description": "3DS Fliptune 1.1.27 for the Nintendo 3DS and 2DS families. 374 music extensions on original models, 383 on New models, 36 themes, 58 languages, lyrics and Wi-Fi sync with Windows. 닌텐도 3DS용 음악 플레이어.",
+      "html_url": "https://github.com/auseong325-design/3DS-Fliptune",
+      "stars": 7,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "flac",
+        "homebrew",
+        "korean",
+        "mp3-player",
+        "music-player",
+        "new-3ds",
+        "nintendo-3ds",
+        "rust"
+      ],
+      "release": {
+        "tag_name": "v1.1.27",
+        "name": "3DS Fliptune 1.1.27",
+        "published_at": "2027-01-01T04:57:27Z",
+        "html_url": "https://github.com/auseong325-design/3DS-Fliptune/releases/tag/v1.1.27"
+      },
+      "assets": [
+        {
+          "name": "fliptune.cia",
+          "format": "cia",
+          "size": 99861440,
+          "download_url": "https://github.com/auseong325-design/3DS-Fliptune/releases/download/v1.1.27/fliptune.cia"
+        }
+      ]
+    },
+    {
       "slug": "colbyshores-forsaken-3ds",
       "name": "forsaken-3ds",
       "owner": "colbyshores",
@@ -3871,6 +3876,37 @@
           "format": "cia",
           "size": 1287104,
           "download_url": "https://github.com/frilxy/AM2R_3DS_CN/releases/download/v0.3.15/am2r-v0.3.15.cia"
+        }
+      ]
+    },
+    {
+      "slug": "jaludex-3ds-sparkingcomet",
+      "name": "3ds-SparkingComet",
+      "owner": "Jaludex",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/53153684?v=4",
+      "description": "Native Nintendo 3DS  port/demake of DBZ Budokai Tenkaichi 3",
+      "html_url": "https://github.com/Jaludex/3ds-SparkingComet",
+      "stars": 7,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "decompilation",
+        "dragon-ball",
+        "nintendo-3ds",
+        "port"
+      ],
+      "release": {
+        "tag_name": "v0.3.0",
+        "name": "3ds-SparkingComet v0.3.0",
+        "published_at": "2027-01-02T00:19:18Z",
+        "html_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/tag/v0.3.0"
+      },
+      "assets": [
+        {
+          "name": "3ds-SparkingComet-0.3.0-o3ds.3dsx",
+          "format": "3dsx",
+          "size": 2407772,
+          "download_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/download/v0.3.0/3ds-SparkingComet-0.3.0-o3ds.3dsx"
         }
       ]
     },
@@ -4675,37 +4711,6 @@
       ]
     },
     {
-      "slug": "jaludex-3ds-sparkingcomet",
-      "name": "3ds-SparkingComet",
-      "owner": "Jaludex",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/53153684?v=4",
-      "description": "Native Nintendo 3DS  port/demake of DBZ Budokai Tenkaichi 3",
-      "html_url": "https://github.com/Jaludex/3ds-SparkingComet",
-      "stars": 4,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "decompilation",
-        "dragon-ball",
-        "nintendo-3ds",
-        "port"
-      ],
-      "release": {
-        "tag_name": "v0.2.2",
-        "name": "3ds-SparkingComet v0.2.2",
-        "published_at": "2026-12-27T07:48:08Z",
-        "html_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/tag/v0.2.2"
-      },
-      "assets": [
-        {
-          "name": "3ds-SparkingComet-0.2.2-o3ds.3dsx",
-          "format": "3dsx",
-          "size": 1940800,
-          "download_url": "https://github.com/Jaludex/3ds-SparkingComet/releases/download/v0.2.2/3ds-SparkingComet-0.2.2-o3ds.3dsx"
-        }
-      ]
-    },
-    {
       "slug": "kejran-ctraft",
       "name": "ctraft",
       "owner": "kejran",
@@ -4915,6 +4920,43 @@
           "format": "cia",
           "size": 377280,
           "download_url": "https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS/releases/download/v1.2/gbemu-3ds.cia"
+        }
+      ]
+    },
+    {
+      "slug": "colbyshores-tnp-3ds",
+      "name": "tnp-3ds",
+      "owner": "colbyshores",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
+      "description": "Take No Prisoners (Raven Software, 1998) rebuilt in C as a native port for Nintendo 3DS and Linux. The goal: the whole game, playing as the original does, on Old and New 3DS. Stereoscopic 3D, coloured light, touch-screen map and inventory, remade HD textures, Wi-Fi multiplayer with PC, self-updating. Needs your own copy of the PC game.",
+      "html_url": "https://github.com/colbyshores/tnp-3ds",
+      "stars": 3,
+      "topics": [
+        "3ds-homebrew",
+        "citro3d",
+        "devkitpro",
+        "game-port",
+        "linux",
+        "multiplayer",
+        "native-port",
+        "nintendo-3ds",
+        "raven-software",
+        "reverse-engineering",
+        "stereoscopic-3d",
+        "take-no-prisoners"
+      ],
+      "release": {
+        "tag_name": "v1.03",
+        "name": "Take No Prisoners 1.03",
+        "published_at": "2026-12-31T07:12:39Z",
+        "html_url": "https://github.com/colbyshores/tnp-3ds/releases/tag/v1.03"
+      },
+      "assets": [
+        {
+          "name": "tnp.cia",
+          "format": "cia",
+          "size": 291701696,
+          "download_url": "https://github.com/colbyshores/tnp-3ds/releases/download/v1.03/tnp.cia"
         }
       ]
     },
@@ -5479,6 +5521,47 @@
       ]
     },
     {
+      "slug": "5chech-cs-3ds-edition",
+      "name": "CS-3DS-Edition",
+      "owner": "5chech",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/187994534?v=4",
+      "description": "Counter-Strike 1.6. Rebuilt for Nintendo New 3DS. 60 FPS, with map loads as fast as 5s. Offline bots, local Wi-Fi and stereoscopic 3D.",
+      "html_url": "https://github.com/5chech/CS-3DS-Edition",
+      "stars": 2,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "counter-strike",
+        "counter-strike-1-6",
+        "counterstrike",
+        "cs16",
+        "devkitpro-3ds",
+        "first-person-shooter",
+        "game-port",
+        "homebrew",
+        "multiplayer",
+        "new-3ds",
+        "nintendo-3ds",
+        "nintendo-3ds-games",
+        "nintendo-3ds-homebrew",
+        "xash3d"
+      ],
+      "release": {
+        "tag_name": "1.0.0",
+        "name": "CS 3DS Edition 1.0.0",
+        "published_at": "2026-12-31T00:23:03Z",
+        "html_url": "https://github.com/5chech/CS-3DS-Edition/releases/tag/1.0.0"
+      },
+      "assets": [
+        {
+          "name": "CS-3DS-Edition.cia",
+          "format": "cia",
+          "size": 18875328,
+          "download_url": "https://github.com/5chech/CS-3DS-Edition/releases/download/1.0.0/CS-3DS-Edition.cia"
+        }
+      ]
+    },
+    {
       "slug": "ad-archer-3ds-macapad",
       "name": "3ds-macapad",
       "owner": "AD-Archer",
@@ -5635,43 +5718,6 @@
           "format": "cia",
           "size": 6985984,
           "download_url": "https://github.com/BerYT8/Tridingine-3DSlib/releases/download/v0.1.2-alpha/orbit_game-v0.1.2-alpha.cia"
-        }
-      ]
-    },
-    {
-      "slug": "colbyshores-tnp-3ds",
-      "name": "tnp-3ds",
-      "owner": "colbyshores",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/5816559?v=4",
-      "description": "Take No Prisoners (Raven Software, 1998) rebuilt in C as a native port for Nintendo 3DS and Linux. The goal: the whole game, playing as the original does, on Old and New 3DS. Stereoscopic 3D, coloured light, touch-screen map and inventory, remade HD textures, Wi-Fi multiplayer with PC, self-updating. Needs your own copy of the PC game.",
-      "html_url": "https://github.com/colbyshores/tnp-3ds",
-      "stars": 2,
-      "topics": [
-        "3ds-homebrew",
-        "citro3d",
-        "devkitpro",
-        "game-port",
-        "linux",
-        "multiplayer",
-        "native-port",
-        "nintendo-3ds",
-        "raven-software",
-        "reverse-engineering",
-        "stereoscopic-3d",
-        "take-no-prisoners"
-      ],
-      "release": {
-        "tag_name": "v1.03",
-        "name": "Take No Prisoners 1.03",
-        "published_at": "2026-12-31T07:12:39Z",
-        "html_url": "https://github.com/colbyshores/tnp-3ds/releases/tag/v1.03"
-      },
-      "assets": [
-        {
-          "name": "tnp.cia",
-          "format": "cia",
-          "size": 291701696,
-          "download_url": "https://github.com/colbyshores/tnp-3ds/releases/download/v1.03/tnp.cia"
         }
       ]
     },
@@ -6541,47 +6587,6 @@
       ]
     },
     {
-      "slug": "5chech-cs-3ds-edition",
-      "name": "CS-3DS-Edition",
-      "owner": "5chech",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/187994534?v=4",
-      "description": "Counter-Strike 1.6 on New Nintendo 3DS at 60 FPS, with map loads as fast as 5s. Offline bots, local Wi-Fi and stereoscopic 3D.",
-      "html_url": "https://github.com/5chech/CS-3DS-Edition",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "counter-strike",
-        "counter-strike-1-6",
-        "counterstrike",
-        "cs16",
-        "devkitpro-3ds",
-        "first-person-shooter",
-        "game-port",
-        "homebrew",
-        "multiplayer",
-        "new-3ds",
-        "nintendo-3ds",
-        "nintendo-3ds-games",
-        "nintendo-3ds-homebrew",
-        "xash3d"
-      ],
-      "release": {
-        "tag_name": "1.0.0",
-        "name": "CS 3DS Edition 1.0.0",
-        "published_at": "2026-12-31T00:23:03Z",
-        "html_url": "https://github.com/5chech/CS-3DS-Edition/releases/tag/1.0.0"
-      },
-      "assets": [
-        {
-          "name": "CS-3DS-Edition.cia",
-          "format": "cia",
-          "size": 18875328,
-          "download_url": "https://github.com/5chech/CS-3DS-Edition/releases/download/1.0.0/CS-3DS-Edition.cia"
-        }
-      ]
-    },
-    {
       "slug": "akoi89-mhxx-english-fixup",
       "name": "mhxx-english-fixup",
       "owner": "Akoi89",
@@ -6855,6 +6860,37 @@
       ]
     },
     {
+      "slug": "deathbygin-2009scape-o3ds",
+      "name": "2009scape-O3DS",
+      "owner": "deathbygin",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114876188?v=4",
+      "description": "A native client for 2009scape on the original Nintendo 3DS and 2DS.",
+      "html_url": "https://github.com/deathbygin/2009scape-O3DS",
+      "stars": 1,
+      "topics": [
+        "2009scape",
+        "3ds",
+        "3ds-homebrew",
+        "rsps",
+        "runescape",
+        "runescape-client"
+      ],
+      "release": {
+        "tag_name": "v1.0-beta-o3d",
+        "name": "1.0-beta-o3d",
+        "published_at": "2027-01-01T18:45:14Z",
+        "html_url": "https://github.com/deathbygin/2009scape-O3DS/releases/tag/v1.0-beta-o3d"
+      },
+      "assets": [
+        {
+          "name": "2009scape-old3ds.cia",
+          "format": "cia",
+          "size": 2221504,
+          "download_url": "https://github.com/deathbygin/2009scape-O3DS/releases/download/v1.0-beta-o3d/2009scape-old3ds.cia"
+        }
+      ]
+    },
+    {
       "slug": "gogo-fogo-slothslot",
       "name": "SlothSlot",
       "owner": "Gogo-Fogo",
@@ -6987,6 +7023,54 @@
       ]
     },
     {
+      "slug": "kristoffer-trolle-redbeardracers",
+      "name": "RedbeardRacers",
+      "owner": "kristoffer-trolle",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/69323345?v=4",
+      "description": "Open-world pirate brick game: homebrew for Wii and Nintendo 3DS, plus Android TV and PC. Its own lightweight C engine. Made by a father and son.",
+      "html_url": "https://github.com/kristoffer-trolle/RedbeardRacers",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "3ds-homebrew",
+        "android-tv",
+        "c",
+        "devkitpro",
+        "game",
+        "game-engine",
+        "homebrew",
+        "lego-racers",
+        "low-poly",
+        "nintendo-3ds",
+        "open-world",
+        "pirates",
+        "racing-game",
+        "wii",
+        "wii-homebrew",
+        "windows"
+      ],
+      "release": {
+        "tag_name": "1.3.6",
+        "name": "Redbeard Racers 1.3.6",
+        "published_at": "2027-01-01T20:21:42Z",
+        "html_url": "https://github.com/kristoffer-trolle/RedbeardRacers/releases/tag/1.3.6"
+      },
+      "assets": [
+        {
+          "name": "3ds-brw.3dsx",
+          "format": "3dsx",
+          "size": 3219072,
+          "download_url": "https://github.com/kristoffer-trolle/RedbeardRacers/releases/download/1.3.6/3ds-brw.3dsx"
+        },
+        {
+          "name": "n3ds-brw.3dsx",
+          "format": "3dsx",
+          "size": 3226360,
+          "download_url": "https://github.com/kristoffer-trolle/RedbeardRacers/releases/download/1.3.6/n3ds-brw.3dsx"
+        }
+      ]
+    },
+    {
       "slug": "lafiabrew-3ds_pokedash",
       "name": "3ds_pokedash",
       "owner": "lafiabrew",
@@ -7092,6 +7176,36 @@
           "format": "cia",
           "size": 1340352,
           "download_url": "https://github.com/larm504/SDLPoP-3DS/releases/download/v1.1/prince.cia"
+        }
+      ]
+    },
+    {
+      "slug": "leodelasaguas-tnmn3ds",
+      "name": "TNMN3DS",
+      "owner": "leodelasaguas",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/297946235?v=4",
+      "description": "That's Not My Neighbor para Nintendo 3DS - port fan no oficial y gratuito",
+      "html_url": "https://github.com/leodelasaguas/TNMN3DS",
+      "stars": 1,
+      "topics": [
+        "3ds",
+        "fan-port",
+        "homebrew",
+        "nintendo-3ds",
+        "thats-not-my-neighbor"
+      ],
+      "release": {
+        "tag_name": "v0.9.0",
+        "name": "v0.9.0 - Tutorial y Campaña completos",
+        "published_at": "2026-12-29T05:34:26Z",
+        "html_url": "https://github.com/leodelasaguas/TNMN3DS/releases/tag/v0.9.0"
+      },
+      "assets": [
+        {
+          "name": "TNMN3DS.cia",
+          "format": "cia",
+          "size": 49288128,
+          "download_url": "https://github.com/leodelasaguas/TNMN3DS/releases/download/v0.9.0/TNMN3DS.cia"
         }
       ]
     },
@@ -7448,133 +7562,35 @@
       ]
     },
     {
-      "slug": "sabicool-clamshell",
-      "name": "clamshell",
-      "owner": "Sabicool",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/43723884?v=4",
-      "description": "Anki-compatible flashcard client for the New Nintendo 3DS: FSRS scheduling identical to Anki, sync with AnkiWeb or a self-hosted Anki server",
-      "html_url": "https://github.com/Sabicool/clamshell",
+      "slug": "roperario233-rgss1-3ds",
+      "name": "rgss1-3ds",
+      "owner": "roperario233",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/207406560?v=4",
+      "description": "An RGSS1 (RPG Maker XP) runtime for the New 3DS, written AI-assisted against a complete To the Moon port. Engine only: bring your own game.",
+      "html_url": "https://github.com/roperario233/rgss1-3ds",
       "stars": 1,
       "topics": [
         "3ds",
-        "3ds-homebrew",
-        "anki",
-        "flashcards",
-        "fsrs",
-        "spaced-repetition"
-      ],
-      "release": {
-        "tag_name": "v1.2.3",
-        "name": "Clamshell v1.2.3",
-        "published_at": "2026-12-31T10:54:15Z",
-        "html_url": "https://github.com/Sabicool/clamshell/releases/tag/v1.2.3"
-      },
-      "assets": [
-        {
-          "name": "clamshell.3dsx",
-          "format": "3dsx",
-          "size": 21956828,
-          "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.3/clamshell.3dsx"
-        },
-        {
-          "name": "clamshell.cia",
-          "format": "cia",
-          "size": 13935552,
-          "download_url": "https://github.com/Sabicool/clamshell/releases/download/v1.2.3/clamshell.cia"
-        }
-      ]
-    },
-    {
-      "slug": "sharper-dev-sh-3ds-info",
-      "name": "SH-3DS-Info",
-      "owner": "Sharper-Dev",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/173608664?v=4",
-      "description": "Simple Nintendo 3DS homebrew that shows the system info and test input.",
-      "html_url": "https://github.com/Sharper-Dev/SH-3DS-Info",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
+        "citro2d",
         "homebrew",
-        "info",
-        "input",
-        "lua",
-        "system"
-      ],
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "v1.0.0",
-        "published_at": "2026-06-12T22:45:19Z",
-        "html_url": "https://github.com/Sharper-Dev/SH-3DS-Info/releases/tag/v1.0.0"
-      },
-      "assets": [
-        {
-          "name": "SH.3DS.Info.cia",
-          "format": "cia",
-          "size": 1893312,
-          "download_url": "https://github.com/Sharper-Dev/SH-3DS-Info/releases/download/v1.0.0/SH.3DS.Info.cia"
-        }
-      ]
-    },
-    {
-      "slug": "tamamo-no-bae-warcraftii-3ds",
-      "name": "WarcraftII-3DS",
-      "owner": "Tamamo-no-Bae",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/36137602?v=4",
-      "description": "Unofficial Nintendo 3DS port of Warcraft II: The Dark Saga (PlayStation), with touch controls and a two-screen layout. Needs your own copy of the game.",
-      "html_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "3ds-homebrew",
-        "homebrew",
+        "mruby",
         "nintendo-3ds",
-        "warcraft"
+        "port",
+        "rgss",
+        "rpg-maker-xp"
       ],
       "release": {
-        "tag_name": "v2026-12-20",
-        "name": "Warcraft II for 3DS 2026-12-20",
-        "published_at": "2026-12-22T14:01:13Z",
-        "html_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS/releases/tag/v2026-12-20"
+        "tag_name": "v0.20",
+        "name": "RGSS1 3DS v0.20 - the engine only (bring your own game)",
+        "published_at": "2026-10-23T20:12:15Z",
+        "html_url": "https://github.com/roperario233/rgss1-3ds/releases/tag/v0.20"
       },
       "assets": [
         {
-          "name": "wc2_3ds.3dsx",
-          "format": "3dsx",
-          "size": 830312,
-          "download_url": "https://github.com/Tamamo-no-Bae/WarcraftII-3DS/releases/download/v2026-12-20/wc2_3ds.3dsx"
-        }
-      ]
-    },
-    {
-      "slug": "thetalldutchie-humongous-classics-3ds",
-      "name": "Humongous-Classics-3DS",
-      "owner": "thetalldutchie",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1344250?v=4",
-      "description": "An unofficial Nintendo 3DS launcher for your own Humongous Entertainment games. Powered by ScummVM, with a 3D carousel, 2D gameplay and an offline SD card builder.",
-      "html_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS",
-      "stars": 1,
-      "topics": [
-        "3ds",
-        "homebrew",
-        "humongous-entertainment",
-        "luma",
-        "nintendo",
-        "nintendo-3ds",
-        "port"
-      ],
-      "release": {
-        "tag_name": "v1.2.1",
-        "name": "Humongous Classics 3DS v1.2.1 · One launcher for your PC adventures",
-        "published_at": "2026-12-27T19:30:25Z",
-        "html_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS/releases/tag/v1.2.1"
-      },
-      "assets": [
-        {
-          "name": "Humongous-Classics-v1.2.1.cia",
+          "name": "ttm3ds-engine.cia",
           "format": "cia",
-          "size": 29479872,
-          "download_url": "https://github.com/thetalldutchie/Humongous-Classics-3DS/releases/download/v1.2.1/Humongous-Classics-v1.2.1.cia"
+          "size": 2106304,
+          "download_url": "https://github.com/roperario233/rgss1-3ds/releases/download/v0.20/ttm3ds-engine.cia"
         }
       ]
     }

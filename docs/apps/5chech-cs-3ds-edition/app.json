@@ -3,9 +3,9 @@
   "name": "CS-3DS-Edition",
   "owner": "5chech",
   "owner_avatar": "https://avatars.githubusercontent.com/u/187994534?v=4",
-  "description": "Counter-Strike 1.6 on New Nintendo 3DS at 60 FPS, with map loads as fast as 5s. Offline bots, local Wi-Fi and stereoscopic 3D.",
+  "description": "Counter-Strike 1.6. Rebuilt for Nintendo New 3DS. 60 FPS, with map loads as fast as 5s. Offline bots, local Wi-Fi and stereoscopic 3D.",
   "html_url": "https://github.com/5chech/CS-3DS-Edition",
-  "stars": 1,
+  "stars": 2,
   "topics": [
     "3ds",
     "3ds-homebrew",
